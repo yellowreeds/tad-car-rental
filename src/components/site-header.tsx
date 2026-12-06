@@ -16,7 +16,6 @@ export function SiteHeader({ lang, dict }: { lang: Locale; dict: Dictionary }) {
         <nav className="ml-2 hidden gap-6 text-[15px] font-semibold md:flex">
           <Link href={`/${lang}/cars`} className="hover:underline">{dict.nav.cars}</Link>
           <Link href={`/${lang}#record`} className="hover:underline">{dict.nav.record}</Link>
-          <Link href={`/${lang}/credits`} className="hover:underline">{dict.nav.credits}</Link>
         </nav>
         <div className="ml-auto flex items-center gap-4 text-sm">
           <Suspense fallback={<span className="w-14" />}>
