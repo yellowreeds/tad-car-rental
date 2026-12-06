@@ -57,7 +57,11 @@ export const carSchema = z.object({
     tires: z.array(z.object({ pos: z.enum(["FL", "FR", "RL", "RR"]), mm: z.number(), kmLeft: z.number() })),
   }),
   // Statutory-inspection summary: only the panels that were repaired or replaced are listed.
+  specSheet: z.array(z.object({ title: localized, items: z.array(localized) })), // standard equipment, by group
+  packages: z.array(localized.extend({ priceKrw: z.number().int() })),
   inspection: z.object({
+    inspectedOn: z.string(),
+    opinion: localized.nullable(),
     exterior: z.partialRecord(z.enum(panelIds), z.enum(["sheet-metal", "replaced"])),
     frame: z.object({ sheetMetal: z.number().int(), replaced: z.number().int() }),
   }),
@@ -70,7 +74,18 @@ export const carSchema = z.object({
   photo: photoSchema.optional(),
 });
 
+export const termsSchema = z.object({
+  placeholder: z.boolean(),
+  services: z.array(localized),
+  maintenance: z.object({ none: localized, basic: localized, premium: localized }),
+  purchaseOption: z.object({ available: z.boolean(), note: localized }),
+  accessories: z.array(localized),
+  insurance: z.array(localized),
+  documents: z.object({ individual: z.array(localized), business: z.array(localized) }),
+});
+
 export type Car = z.infer<typeof carSchema>;
+export type Terms = z.infer<typeof termsSchema>;
 export type CarStatus = Car["status"];
 
 // URL search params are untrusted input: anything invalid is dropped, not thrown.

@@ -1,12 +1,18 @@
 import { Camera, CarFront, CreditCard, Flame, Gauge, MonitorUp, Navigation, Radar, Repeat, Sun, Waves, Wind, type LucideIcon } from "lucide-react";
 import { fill, type Dictionary, type Locale } from "@/i18n/dictionaries";
 import { optionIds, panelIds, type Car } from "@/lib/schema";
+import { HintToggle } from "./hint-toggle";
+import { InspectionRecord } from "./inspection-record";
 import { PanelDiagram } from "./panel-diagram";
+import { RecordDialog } from "./record-dialog";
 
-export function Section({ id, title, children }: { id: string; title: string; children: React.ReactNode }) {
+export function Section({ id, title, hint, children }: { id: string; title: string; hint?: { label: string; text: string }; children: React.ReactNode }) {
   return (
-    <section id={id} aria-labelledby={`${id}-h`} className="py-7 first:pt-0">
-      <h2 id={`${id}-h`} className="mb-4 text-lg font-extrabold tracking-tight text-brand-ink">{title}</h2>
+    <section id={id} aria-labelledby={`${id}-h`} className="scroll-mt-36 border-t border-border py-10 first:border-0 first:pt-0">
+      <div className="mb-5 flex flex-wrap items-center gap-2">
+        <h2 id={`${id}-h`} className="text-xl font-extrabold tracking-tight text-brand-ink">{title}</h2>
+        {hint && <HintToggle label={hint.label} text={hint.text} />}
+      </div>
       {children}
     </section>
   );
@@ -35,7 +41,7 @@ export function BasicInfo({ car, lang, dict }: P) {
   ];
   return (
     <Section id="basic" title={d.specs}>
-      <dl className="grid grid-cols-2 gap-x-6 gap-y-4">
+      <dl className="grid grid-cols-2 gap-x-6 gap-y-5 sm:grid-cols-3 lg:grid-cols-4">
         {rows.map(([k, v]) => (
           <div key={k}>
             <dt className="text-sm text-muted-foreground">{k}</dt>
@@ -53,11 +59,11 @@ const optionIcon: Record<(typeof optionIds)[number], LucideIcon> = {
 };
 
 // Fitted options are solid and coloured; missing ones are dashed and faint (and say so to screen readers).
-export function Options({ car, dict }: P) {
+export function Options({ car, lang, dict }: P) {
   const o = dict.detail.options;
   return (
     <Section id="options" title={o.title}>
-      <ul className="grid grid-cols-3 gap-2 sm:grid-cols-5">
+      <ul className="grid grid-cols-3 gap-2 sm:grid-cols-5 lg:grid-cols-9">
         {optionIds.map((id) => {
           const Icon = optionIcon[id];
           const has = car.options.includes(id);
@@ -73,6 +79,34 @@ export function Options({ car, dict }: P) {
           );
         })}
       </ul>
+      {car.packages.length > 0 && (
+        <div className="mt-6">
+          <h3 className="mb-2 font-bold text-brand-ink">{fill(dict.detail.packagesTitle, { amount: car.packages.reduce((t, p) => t + p.priceKrw, 0).toLocaleString(lang) })}</h3>
+          <ul className="divide-y divide-border rounded-md border border-border">
+            {car.packages.map((p) => (
+              <li key={p.en} className="flex justify-between gap-4 px-4 py-3 text-sm"><span>{p[lang]}</span><span className="tnum font-semibold">₩{p.priceKrw.toLocaleString(lang)}</span></li>
+            ))}
+          </ul>
+        </div>
+      )}
+    </Section>
+  );
+}
+
+// Amazoncar's spec sheet: the model's standard equipment, group by group.
+export function SpecSheet({ car, lang, dict }: P) {
+  const s = dict.detail.specSheet;
+  return (
+    <Section id="spec" title={s.title}>
+      <dl className="grid gap-x-8 gap-y-6 sm:grid-cols-3">
+        {car.specSheet.map((g) => (
+          <div key={g.title.en}>
+            <dt className="mb-1.5 font-bold text-brand-ink">{g.title[lang]}</dt>
+            <dd><ul className="list-disc space-y-1 pl-5 text-sm text-brand-ink/85">{g.items.map((t) => <li key={t.en}>{t[lang]}</li>)}</ul></dd>
+          </div>
+        ))}
+      </dl>
+      <p className="mt-4 text-xs text-muted-foreground">{s.placeholder}</p>
     </Section>
   );
 }
@@ -97,7 +131,7 @@ export function Care({ car, lang, dict }: P) {
       </dl>
 
       <h3 className="mb-3 mt-6 font-bold text-brand-ink">{c.tires}</h3>
-      <ul className="grid grid-cols-2 gap-3">
+      <ul className="grid grid-cols-2 gap-3 sm:grid-cols-4">
         {car.care.tires.map((t) => (
           <li key={t.pos} className="rounded-md border border-border p-3">
             <p className="text-sm text-muted-foreground">{c.positions[t.pos]}</p>
@@ -123,7 +157,7 @@ export function Care({ car, lang, dict }: P) {
   );
 }
 
-export function Inspection({ car, dict }: P) {
+export function Inspection({ car, lang, dict }: P) {
   const i = dict.detail.inspection;
   const exteriorSheet = Object.values(car.inspection.exterior).filter((v) => v === "sheet-metal").length;
   const exteriorReplaced = Object.values(car.inspection.exterior).filter((v) => v === "replaced").length;
@@ -136,8 +170,8 @@ export function Inspection({ car, dict }: P) {
     </li>
   );
   return (
-    <Section id="inspection" title={i.title}>
-      <div className="grid grid-cols-[8.5rem_1fr] items-center gap-5">
+    <Section id="inspection" title={i.title} hint={{ label: dict.detail.hints.open, text: dict.detail.hints.inspection }}>
+      <div className="grid items-center gap-6 sm:grid-cols-[9rem_minmax(0,1fr)] lg:grid-cols-[9rem_minmax(0,1fr)_minmax(0,18rem)]">
         <div className="text-center text-xs font-semibold text-muted-foreground">
           <p>{i.front}</p>
           <PanelDiagram exterior={car.inspection.exterior} className="mx-auto my-1 h-auto w-full" />
@@ -159,14 +193,17 @@ export function Inspection({ car, dict }: P) {
             <p className="mt-3 text-sm text-muted-foreground">{i.clean}</p>
           )}
         </div>
+        <div className="rounded-md border border-border p-4 sm:col-span-2 lg:col-span-1">
+          <h3 className="mb-2 font-bold text-brand-ink">{i.frame}</h3>
+          <ul className="space-y-1.5 text-sm">
+            {legend("bg-brand-blue", i.sheetMetal, car.inspection.frame.sheetMetal)}
+            {legend("bg-brand-magenta", i.replaced, car.inspection.frame.replaced)}
+          </ul>
+        </div>
       </div>
-      <div className="mt-5 rounded-md border border-border p-4">
-        <h3 className="mb-2 font-bold text-brand-ink">{i.frame}</h3>
-        <ul className="space-y-1.5 text-sm">
-          {legend("bg-brand-blue", i.sheetMetal, car.inspection.frame.sheetMetal)}
-          {legend("bg-brand-magenta", i.replaced, car.inspection.frame.replaced)}
-        </ul>
-      </div>
+      <RecordDialog labels={{ open: dict.detail.recordDialog.open, title: dict.detail.recordDialog.title, print: dict.detail.recordDialog.print, close: dict.detail.recordDialog.close }}>
+        <InspectionRecord car={car} lang={lang} dict={dict} />
+      </RecordDialog>
     </Section>
   );
 }
@@ -183,7 +220,7 @@ export function Insurance({ car, lang, dict }: P) {
     </li>
   );
   return (
-    <Section id="insurance" title={s.title}>
+    <Section id="insurance" title={s.title} hint={{ label: dict.detail.hints.open, text: dict.detail.hints.insurance }}>
       <ul className="grid grid-cols-3 divide-x divide-border rounded-md border border-border">
         {cell(CarFront, s.ownDamage, ins.ownDamageCount ? fill(s.times, { n: ins.ownDamageCount }) : s.none, ins.ownDamageCount ? fill(s.amount, { amount: ins.ownDamageAmountKrw.toLocaleString(lang) }) : undefined)}
         {cell(Waves, s.flood, ins.flood ? fill(s.times, { n: 1 }) : s.none)}

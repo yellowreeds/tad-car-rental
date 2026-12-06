@@ -133,6 +133,11 @@
       "frame": {
         "sheetMetal": 0,
         "replaced": 0
+      },
+      "inspectedOn": "2026-11-15",
+      "opinion": {
+        "ko": "프런트 범퍼 교환 외 특이사항 없음.",
+        "en": "Front bumper replaced; nothing else of note."
       }
     },
     "insurance": {
@@ -140,7 +145,81 @@
       "ownDamageAmountKrw": 2311742,
       "flood": false,
       "ownerChanges": 0
-    }
+    },
+    "packages": [
+      {
+        "ko": "컴포트 패키지",
+        "en": "Comfort package",
+        "priceKrw": 1160000
+      },
+      {
+        "ko": "셀렉티브 슬림 패키지",
+        "en": "Selective slim package",
+        "priceKrw": 790000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "앞좌석·측면 에어백",
+            "en": "Front and side airbags"
+          },
+          {
+            "ko": "ABS·차체자세제어장치(ESC)",
+            "en": "ABS and electronic stability control"
+          },
+          {
+            "ko": "타이어 공기압 경보",
+            "en": "Tyre pressure monitoring"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "전 좌석 파워윈도우",
+            "en": "Power windows"
+          },
+          {
+            "ko": "스마트키",
+            "en": "Smart key"
+          },
+          {
+            "ko": "자동 에어컨",
+            "en": "Automatic air conditioning"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "인포테인먼트",
+          "en": "Infotainment"
+        },
+        "items": [
+          {
+            "ko": "블루투스 핸즈프리",
+            "en": "Bluetooth hands-free"
+          },
+          {
+            "ko": "USB 충전 단자",
+            "en": "USB charging port"
+          },
+          {
+            "ko": "스티어링 휠 오디오 리모컨",
+            "en": "Steering-wheel audio controls"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "c002",
@@ -258,6 +337,11 @@
       "frame": {
         "sheetMetal": 0,
         "replaced": 0
+      },
+      "inspectedOn": "2026-11-15",
+      "opinion": {
+        "ko": "앞·뒤 왼쪽 도어 판금 외 특이사항 없음.",
+        "en": "Front and rear left doors repaired; nothing else of note."
       }
     },
     "insurance": {
@@ -265,7 +349,70 @@
       "ownDamageAmountKrw": 0,
       "flood": false,
       "ownerChanges": 0
-    }
+    },
+    "packages": [],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "앞좌석·측면 에어백",
+            "en": "Front and side airbags"
+          },
+          {
+            "ko": "ABS·차체자세제어장치(ESC)",
+            "en": "ABS and electronic stability control"
+          },
+          {
+            "ko": "타이어 공기압 경보",
+            "en": "Tyre pressure monitoring"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "전 좌석 파워윈도우",
+            "en": "Power windows"
+          },
+          {
+            "ko": "스마트키",
+            "en": "Smart key"
+          },
+          {
+            "ko": "자동 에어컨",
+            "en": "Automatic air conditioning"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "인포테인먼트",
+          "en": "Infotainment"
+        },
+        "items": [
+          {
+            "ko": "블루투스 핸즈프리",
+            "en": "Bluetooth hands-free"
+          },
+          {
+            "ko": "USB 충전 단자",
+            "en": "USB charging port"
+          },
+          {
+            "ko": "스티어링 휠 오디오 리모컨",
+            "en": "Steering-wheel audio controls"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "c003",
@@ -357,14 +504,90 @@
       "frame": {
         "sheetMetal": 0,
         "replaced": 0
-      }
+      },
+      "inspectedOn": "2026-11-15",
+      "opinion": null
     },
     "insurance": {
       "ownDamageCount": 0,
       "ownDamageAmountKrw": 0,
       "flood": false,
       "ownerChanges": 0
-    }
+    },
+    "packages": [
+      {
+        "ko": "컨비니언스",
+        "en": "Convenience",
+        "priceKrw": 1100000
+      },
+      {
+        "ko": "스타일",
+        "en": "Style",
+        "priceKrw": 700000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "앞좌석·측면 에어백",
+            "en": "Front and side airbags"
+          },
+          {
+            "ko": "ABS·차체자세제어장치(ESC)",
+            "en": "ABS and electronic stability control"
+          },
+          {
+            "ko": "타이어 공기압 경보",
+            "en": "Tyre pressure monitoring"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "전 좌석 파워윈도우",
+            "en": "Power windows"
+          },
+          {
+            "ko": "스마트키",
+            "en": "Smart key"
+          },
+          {
+            "ko": "자동 에어컨",
+            "en": "Automatic air conditioning"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "인포테인먼트",
+          "en": "Infotainment"
+        },
+        "items": [
+          {
+            "ko": "블루투스 핸즈프리",
+            "en": "Bluetooth hands-free"
+          },
+          {
+            "ko": "USB 충전 단자",
+            "en": "USB charging port"
+          },
+          {
+            "ko": "스티어링 휠 오디오 리모컨",
+            "en": "Steering-wheel audio controls"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "c004",
@@ -472,6 +695,11 @@
       "frame": {
         "sheetMetal": 0,
         "replaced": 0
+      },
+      "inspectedOn": "2026-11-15",
+      "opinion": {
+        "ko": "리어 범퍼 판금 외 특이사항 없음.",
+        "en": "Rear bumper repaired; nothing else of note."
       }
     },
     "insurance": {
@@ -479,7 +707,70 @@
       "ownDamageAmountKrw": 880000,
       "flood": false,
       "ownerChanges": 0
-    }
+    },
+    "packages": [],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "앞좌석·측면 에어백",
+            "en": "Front and side airbags"
+          },
+          {
+            "ko": "ABS·차체자세제어장치(ESC)",
+            "en": "ABS and electronic stability control"
+          },
+          {
+            "ko": "타이어 공기압 경보",
+            "en": "Tyre pressure monitoring"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "전 좌석 파워윈도우",
+            "en": "Power windows"
+          },
+          {
+            "ko": "스마트키",
+            "en": "Smart key"
+          },
+          {
+            "ko": "자동 에어컨",
+            "en": "Automatic air conditioning"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "인포테인먼트",
+          "en": "Infotainment"
+        },
+        "items": [
+          {
+            "ko": "블루투스 핸즈프리",
+            "en": "Bluetooth hands-free"
+          },
+          {
+            "ko": "USB 충전 단자",
+            "en": "USB charging port"
+          },
+          {
+            "ko": "스티어링 휠 오디오 리모컨",
+            "en": "Steering-wheel audio controls"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "c005",
@@ -572,14 +863,85 @@
       "frame": {
         "sheetMetal": 0,
         "replaced": 0
-      }
+      },
+      "inspectedOn": "2026-11-15",
+      "opinion": null
     },
     "insurance": {
       "ownDamageCount": 0,
       "ownDamageAmountKrw": 0,
       "flood": false,
       "ownerChanges": 0
-    }
+    },
+    "packages": [
+      {
+        "ko": "드라이브 와이즈",
+        "en": "Drive Wise",
+        "priceKrw": 1200000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "앞좌석·측면 에어백",
+            "en": "Front and side airbags"
+          },
+          {
+            "ko": "ABS·차체자세제어장치(ESC)",
+            "en": "ABS and electronic stability control"
+          },
+          {
+            "ko": "타이어 공기압 경보",
+            "en": "Tyre pressure monitoring"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "전 좌석 파워윈도우",
+            "en": "Power windows"
+          },
+          {
+            "ko": "스마트키",
+            "en": "Smart key"
+          },
+          {
+            "ko": "자동 에어컨",
+            "en": "Automatic air conditioning"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "인포테인먼트",
+          "en": "Infotainment"
+        },
+        "items": [
+          {
+            "ko": "블루투스 핸즈프리",
+            "en": "Bluetooth hands-free"
+          },
+          {
+            "ko": "USB 충전 단자",
+            "en": "USB charging port"
+          },
+          {
+            "ko": "스티어링 휠 오디오 리모컨",
+            "en": "Steering-wheel audio controls"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "c006",
@@ -679,14 +1041,79 @@
       "frame": {
         "sheetMetal": 0,
         "replaced": 0
-      }
+      },
+      "inspectedOn": "2026-11-15",
+      "opinion": null
     },
     "insurance": {
       "ownDamageCount": 0,
       "ownDamageAmountKrw": 0,
       "flood": false,
       "ownerChanges": 0
-    }
+    },
+    "packages": [],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "앞좌석·측면 에어백",
+            "en": "Front and side airbags"
+          },
+          {
+            "ko": "ABS·차체자세제어장치(ESC)",
+            "en": "ABS and electronic stability control"
+          },
+          {
+            "ko": "타이어 공기압 경보",
+            "en": "Tyre pressure monitoring"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "전 좌석 파워윈도우",
+            "en": "Power windows"
+          },
+          {
+            "ko": "스마트키",
+            "en": "Smart key"
+          },
+          {
+            "ko": "자동 에어컨",
+            "en": "Automatic air conditioning"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "인포테인먼트",
+          "en": "Infotainment"
+        },
+        "items": [
+          {
+            "ko": "블루투스 핸즈프리",
+            "en": "Bluetooth hands-free"
+          },
+          {
+            "ko": "USB 충전 단자",
+            "en": "USB charging port"
+          },
+          {
+            "ko": "스티어링 휠 오디오 리모컨",
+            "en": "Steering-wheel audio controls"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "c007",
@@ -778,14 +1205,79 @@
       "frame": {
         "sheetMetal": 0,
         "replaced": 0
-      }
+      },
+      "inspectedOn": "2026-11-15",
+      "opinion": null
     },
     "insurance": {
       "ownDamageCount": 0,
       "ownDamageAmountKrw": 0,
       "flood": false,
       "ownerChanges": 0
-    }
+    },
+    "packages": [],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "앞좌석·측면 에어백",
+            "en": "Front and side airbags"
+          },
+          {
+            "ko": "ABS·차체자세제어장치(ESC)",
+            "en": "ABS and electronic stability control"
+          },
+          {
+            "ko": "타이어 공기압 경보",
+            "en": "Tyre pressure monitoring"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "전 좌석 파워윈도우",
+            "en": "Power windows"
+          },
+          {
+            "ko": "스마트키",
+            "en": "Smart key"
+          },
+          {
+            "ko": "자동 에어컨",
+            "en": "Automatic air conditioning"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "인포테인먼트",
+          "en": "Infotainment"
+        },
+        "items": [
+          {
+            "ko": "블루투스 핸즈프리",
+            "en": "Bluetooth hands-free"
+          },
+          {
+            "ko": "USB 충전 단자",
+            "en": "USB charging port"
+          },
+          {
+            "ko": "스티어링 휠 오디오 리모컨",
+            "en": "Steering-wheel audio controls"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "c008",
@@ -876,14 +1368,79 @@
       "frame": {
         "sheetMetal": 0,
         "replaced": 0
-      }
+      },
+      "inspectedOn": "2026-11-15",
+      "opinion": null
     },
     "insurance": {
       "ownDamageCount": 0,
       "ownDamageAmountKrw": 0,
       "flood": false,
       "ownerChanges": 0
-    }
+    },
+    "packages": [],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "앞좌석·측면 에어백",
+            "en": "Front and side airbags"
+          },
+          {
+            "ko": "ABS·차체자세제어장치(ESC)",
+            "en": "ABS and electronic stability control"
+          },
+          {
+            "ko": "타이어 공기압 경보",
+            "en": "Tyre pressure monitoring"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "전 좌석 파워윈도우",
+            "en": "Power windows"
+          },
+          {
+            "ko": "스마트키",
+            "en": "Smart key"
+          },
+          {
+            "ko": "자동 에어컨",
+            "en": "Automatic air conditioning"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "인포테인먼트",
+          "en": "Infotainment"
+        },
+        "items": [
+          {
+            "ko": "블루투스 핸즈프리",
+            "en": "Bluetooth hands-free"
+          },
+          {
+            "ko": "USB 충전 단자",
+            "en": "USB charging port"
+          },
+          {
+            "ko": "스티어링 휠 오디오 리모컨",
+            "en": "Steering-wheel audio controls"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "c009",
@@ -996,14 +1553,85 @@
       "frame": {
         "sheetMetal": 0,
         "replaced": 0
-      }
+      },
+      "inspectedOn": "2026-11-15",
+      "opinion": null
     },
     "insurance": {
       "ownDamageCount": 0,
       "ownDamageAmountKrw": 0,
       "flood": false,
       "ownerChanges": 0
-    }
+    },
+    "packages": [
+      {
+        "ko": "스타일",
+        "en": "Style",
+        "priceKrw": 700000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "앞좌석·측면 에어백",
+            "en": "Front and side airbags"
+          },
+          {
+            "ko": "ABS·차체자세제어장치(ESC)",
+            "en": "ABS and electronic stability control"
+          },
+          {
+            "ko": "타이어 공기압 경보",
+            "en": "Tyre pressure monitoring"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "전 좌석 파워윈도우",
+            "en": "Power windows"
+          },
+          {
+            "ko": "스마트키",
+            "en": "Smart key"
+          },
+          {
+            "ko": "자동 에어컨",
+            "en": "Automatic air conditioning"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "인포테인먼트",
+          "en": "Infotainment"
+        },
+        "items": [
+          {
+            "ko": "블루투스 핸즈프리",
+            "en": "Bluetooth hands-free"
+          },
+          {
+            "ko": "USB 충전 단자",
+            "en": "USB charging port"
+          },
+          {
+            "ko": "스티어링 휠 오디오 리모컨",
+            "en": "Steering-wheel audio controls"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "c010",
@@ -1107,6 +1735,11 @@
       "frame": {
         "sheetMetal": 0,
         "replaced": 0
+      },
+      "inspectedOn": "2026-11-15",
+      "opinion": {
+        "ko": "앞 오른쪽 도어 판금 외 특이사항 없음.",
+        "en": "Front right door repaired; nothing else of note."
       }
     },
     "insurance": {
@@ -1114,7 +1747,58 @@
       "ownDamageAmountKrw": 0,
       "flood": false,
       "ownerChanges": 0
-    }
+    },
+    "packages": [],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "운전석 에어백",
+            "en": "Driver airbag"
+          },
+          {
+            "ko": "ABS",
+            "en": "ABS"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "파워윈도우",
+            "en": "Power windows"
+          },
+          {
+            "ko": "에어컨",
+            "en": "Air conditioning"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "인포테인먼트",
+          "en": "Infotainment"
+        },
+        "items": [
+          {
+            "ko": "라디오",
+            "en": "Radio"
+          },
+          {
+            "ko": "USB 단자",
+            "en": "USB port"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "c011",
@@ -1205,14 +1889,79 @@
       "frame": {
         "sheetMetal": 0,
         "replaced": 0
-      }
+      },
+      "inspectedOn": "2026-11-15",
+      "opinion": null
     },
     "insurance": {
       "ownDamageCount": 0,
       "ownDamageAmountKrw": 0,
       "flood": false,
       "ownerChanges": 0
-    }
+    },
+    "packages": [],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "앞좌석·측면 에어백",
+            "en": "Front and side airbags"
+          },
+          {
+            "ko": "ABS·차체자세제어장치(ESC)",
+            "en": "ABS and electronic stability control"
+          },
+          {
+            "ko": "타이어 공기압 경보",
+            "en": "Tyre pressure monitoring"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "전 좌석 파워윈도우",
+            "en": "Power windows"
+          },
+          {
+            "ko": "스마트키",
+            "en": "Smart key"
+          },
+          {
+            "ko": "자동 에어컨",
+            "en": "Automatic air conditioning"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "인포테인먼트",
+          "en": "Infotainment"
+        },
+        "items": [
+          {
+            "ko": "블루투스 핸즈프리",
+            "en": "Bluetooth hands-free"
+          },
+          {
+            "ko": "USB 충전 단자",
+            "en": "USB charging port"
+          },
+          {
+            "ko": "스티어링 휠 오디오 리모컨",
+            "en": "Steering-wheel audio controls"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "c012",
@@ -1314,13 +2063,66 @@
       "frame": {
         "sheetMetal": 0,
         "replaced": 0
-      }
+      },
+      "inspectedOn": "2026-11-15",
+      "opinion": null
     },
     "insurance": {
       "ownDamageCount": 0,
       "ownDamageAmountKrw": 0,
       "flood": false,
       "ownerChanges": 0
-    }
+    },
+    "packages": [],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "운전석 에어백",
+            "en": "Driver airbag"
+          },
+          {
+            "ko": "ABS",
+            "en": "ABS"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "파워윈도우",
+            "en": "Power windows"
+          },
+          {
+            "ko": "에어컨",
+            "en": "Air conditioning"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "인포테인먼트",
+          "en": "Infotainment"
+        },
+        "items": [
+          {
+            "ko": "라디오",
+            "en": "Radio"
+          },
+          {
+            "ko": "USB 단자",
+            "en": "USB port"
+          }
+        ]
+      }
+    ]
   }
 ]

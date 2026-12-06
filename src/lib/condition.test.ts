@@ -3,7 +3,7 @@ import { test } from "node:test";
 import { conditionSummary } from "./condition.ts";
 import type { Car } from "./schema.ts";
 
-const car = (inspection: Car["inspection"], history: Car["history"] = []) => ({ inspection, history }) as unknown as Car;
+const car = (inspection: Pick<Car["inspection"], "exterior" | "frame">, history: Car["history"] = []) => ({ inspection, history }) as unknown as Car;
 
 test("counts exterior and frame work together", () => {
   const s = conditionSummary(car({ exterior: { hood: "replaced", doorFL: "sheet-metal", doorRL: "sheet-metal" }, frame: { sheetMetal: 1, replaced: 0 } }));

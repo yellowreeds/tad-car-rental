@@ -2,8 +2,9 @@
 import "server-only";
 import cars from "../../data/cars.json";
 import photos from "../../data/photos.json";
+import terms from "../../data/terms.json";
 import { z } from "zod";
-import { carSchema, photoSchema, type Car, type Filters } from "./schema";
+import { carSchema, photoSchema, termsSchema, type Car, type Filters } from "./schema";
 
 const photoById = z.record(z.string(), photoSchema).parse(photos);
 const all: Car[] = carSchema.array().parse(cars).map((c) => ({ ...c, photo: photoById[c.id] }));
@@ -45,4 +46,16 @@ export async function getBrands() {
     m.set(c.brand.en, b);
   }
   return [...m.values()].sort((a, b) => b.count - a.count || a.en.localeCompare(b.en));
+}
+
+export async function getTerms() {
+  return termsSchema.parse(terms);
+}
+
+// Same model first, then the closest by body type, fuel and monthly fee. The car itself is never listed.
+export async function getSimilarCars(car: Car, limit = 4): Promise<Car[]> {
+  const score = (c: Car) =>
+    (c.brand.en === car.brand.en ? 2 : 0) + (c.model.en === car.model.en ? 4 : 0) + (c.bodyType === car.bodyType ? 2 : 0) +
+    (c.fuel === car.fuel ? 1 : 0) - Math.abs(c.monthlyFeeKrw - car.monthlyFeeKrw) / 200000 + (c.status === "available" ? 0.5 : 0);
+  return all.filter((c) => c.id !== car.id).sort((a, b) => score(b) - score(a)).slice(0, limit);
 }

@@ -191,7 +191,57 @@
     },
     "sticky": {
       "view": "Request a consultation"
-    }
+    },
+    "nav": {
+      "info": "Overview",
+      "options": "Options",
+      "spec": "Specifications",
+      "care": "Maintenance",
+      "inspection": "Inspection",
+      "insurance": "Insurance",
+      "contract": "Contract terms",
+      "record": "Record",
+      "similar": "Similar cars"
+    },
+    "actions": {
+      "share": "Share",
+      "copied": "Link copied",
+      "save": "Save",
+      "saved": "Saved"
+    },
+    "notice": {
+      "rented": "This car is currently rented.",
+      "maintenance": "This car is in maintenance.",
+      "similar": "See similar cars"
+    },
+    "specSheet": {
+      "title": "Specification sheet",
+      "placeholder": "Sample list for the prototype. TAD replaces it with the model's real equipment."
+    },
+    "packagesTitle": "Installed packages (total ₩{amount})",
+    "recordDialog": {
+      "open": "View the full inspection record",
+      "title": "Vehicle inspection record",
+      "print": "Print",
+      "close": "Close",
+      "basic": "Basic information",
+      "panels": "Panel work",
+      "history": "Dated history",
+      "opinion": "Inspector's note",
+      "inspectedOn": "Inspected on",
+      "noOpinion": "No notable findings.",
+      "sample": "Prototype data. It will be replaced by the official record."
+    },
+    "similar": {
+      "title": "Similar cars"
+    },
+    "hints": {
+      "open": "What does this mean?",
+      "noAccident": "No accident entry in this car's dated history.",
+      "inspection": "Panels that the inspection found repaired or replaced. Repairs are sheet-metal work; replaced means a new panel.",
+      "insurance": "Claims filed with insurers. Incidents that were never claimed are not shown."
+    },
+    "listedFee": "36 months · 10,000 km a year"
   },
   "promo": {
     "title": "Every car's history, in the open",
@@ -244,5 +294,87 @@
     "doorFR": "Front-right door",
     "doorRL": "Rear-left door",
     "doorRR": "Rear-right door"
+  },
+  "quote": {
+    "title": "Rental quote",
+    "product": {
+      "rent": "Long-term rental",
+      "lease": "Lease"
+    },
+    "chooseTerm": "Choose a rental period",
+    "months": "{n} months",
+    "vat": "* VAT included",
+    "check": "Check quote",
+    "monthly": "Monthly fee",
+    "prepayment": "Prepayment",
+    "deposit": "Deposit",
+    "buyout": "Buy-out price at the end",
+    "estimate": "Prototype estimate. TAD confirms the final price.",
+    "config": {
+      "title": "Contract conditions",
+      "placeholder": "Sample terms for the prototype. TAD replaces them with the real terms.",
+      "product": "Product",
+      "term": "Rental period",
+      "maintenance": "Maintenance service",
+      "purchaseOption": "Purchase option",
+      "purchaseYes": "Available",
+      "mileage": "Yearly mileage",
+      "mileageOwn": "Enter your own",
+      "mileageNotes": [
+        "A shorter yearly mileage costs less.",
+        "You can quote in steps of 1,000 km.",
+        "From 10,000 km up to 50,000 km."
+      ],
+      "deposit": "Deposit",
+      "depositNote": "The deposit is refunded when the contract ends. Adding ₩1,000,000 lowers the monthly fee by about ₩5,130.",
+      "prepay": "Prepayment",
+      "prepayNote": "The prepayment is used up a little each month, so it lowers the monthly fee. A minimum initial payment may apply depending on credit.",
+      "age": "Driver age",
+      "ageFrom": "{n} or older",
+      "liability": "Property damage cover",
+      "liabilityValue": "₩{n}00M",
+      "deductible": "Own-damage excess",
+      "deductibleValue": "₩{n}0,000",
+      "accessories": "Included items",
+      "insuranceTitle": "Insurance terms",
+      "region": "Delivery region",
+      "documents": "Documents for the contract",
+      "docIndividual": "Individual",
+      "docBusiness": "Business",
+      "services": "Basic services",
+      "none": "Basic plan"
+    },
+    "regions": {
+      "seoul": "Seoul",
+      "incheonGyeonggi": "Incheon · Gyeonggi",
+      "gangwon": "Gangwon",
+      "daejeon": "Daejeon · Sejong · Chungcheong",
+      "gwangju": "Gwangju · Jeolla",
+      "daegu": "Daegu · Gyeongbuk",
+      "busan": "Busan · Ulsan · Gyeongnam"
+    },
+    "maintenanceLabel": {
+      "none": "Basic plan",
+      "basic": "Standard",
+      "premium": "Premium"
+    },
+    "summary": {
+      "car": "Car",
+      "price": "Car price",
+      "product": "Product",
+      "term": "Period",
+      "km": "Yearly mileage",
+      "region": "Delivery region"
+    },
+    "print": "Print the quote",
+    "close": "Close"
+  },
+  "quick": {
+    "open": "Quick menu",
+    "recent": "Recently viewed",
+    "saved": "Saved cars",
+    "top": "Back to top",
+    "emptyRecent": "No cars viewed yet.",
+    "emptySaved": "No saved cars yet."
   }
 }

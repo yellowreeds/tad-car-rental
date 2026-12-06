@@ -165,3 +165,11 @@ form[data-pending] .results { opacity: .45; }
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
 }
+
+/* Quote sheet and inspection record print on their own. */
+@media print {
+  body * { visibility: hidden; }
+  dialog.printable[open], dialog.printable[open] * { visibility: visible; }
+  dialog.printable[open] { position: absolute; inset: 0; margin: 0; width: 100%; max-width: none; max-height: none; }
+  .no-print { display: none !important; }
+}

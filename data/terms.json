@@ -1,0 +1,88 @@
+{
+  "placeholder": true,
+  "services": [
+    {
+      "ko": "교통사고 발생 시 사고처리 업무 대행",
+      "en": "Help with accident handling"
+    },
+    {
+      "ko": "사고대차서비스 (피해사고는 보험대차)",
+      "en": "Courtesy car after an accident (insurance car for not-at-fault accidents)"
+    },
+    {
+      "ko": "차량 정비 관련 전화 상담 상시 제공",
+      "en": "Phone advice on maintenance, always available"
+    }
+  ],
+  "maintenance": {
+    "none": {
+      "ko": "정비 서비스 미포함 (기본식)",
+      "en": "No maintenance service (basic plan)"
+    },
+    "basic": {
+      "ko": "실속정비: 법정검사, 사고정비, 긴급출동, 엔진오일 세트 교체 연 1회",
+      "en": "Standard: statutory inspection, accident repair, roadside help, engine oil set once a year"
+    },
+    "premium": {
+      "ko": "고급형: 실속정비 + 엔진오일 세트 연 2회, 소모품 3종 교체, 고장정비, 정비대차",
+      "en": "Premium: standard plus oil set twice a year, three consumables, breakdown repair, courtesy car"
+    }
+  },
+  "purchaseOption": {
+    "available": true,
+    "note": {
+      "ko": "매입옵션 유무에 따른 대여요금 변동 없음",
+      "en": "The monthly fee does not change with the purchase option"
+    }
+  },
+  "accessories": [
+    {
+      "ko": "전면/측후면 썬팅 포함",
+      "en": "Window tinting included"
+    },
+    {
+      "ko": "2채널 블랙박스 포함",
+      "en": "2-channel dashcam included"
+    }
+  ],
+  "insurance": [
+    {
+      "ko": "대인: 무제한",
+      "en": "Bodily injury: unlimited"
+    },
+    {
+      "ko": "자손: 1억원 / 부상 1.5천만원",
+      "en": "Self-injury: ₩100M / injury ₩15M"
+    },
+    {
+      "ko": "무보험차 상해: 2억원 (1인당)",
+      "en": "Uninsured motorist: ₩200M per person"
+    }
+  ],
+  "documents": {
+    "individual": [
+      {
+        "ko": "신분증",
+        "en": "ID card"
+      },
+      {
+        "ko": "운전면허증",
+        "en": "Driver's licence"
+      }
+    ],
+    "business": [
+      {
+        "ko": "사업자등록증",
+        "en": "Business registration certificate"
+      },
+      {
+        "ko": "대표자 신분증",
+        "en": "Representative's ID"
+      },
+      {
+        "ko": "운전면허증",
+        "en": "Driver's licence"
+      }
+    ]
+  }
+}
