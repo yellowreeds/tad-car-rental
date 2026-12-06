@@ -20,6 +20,10 @@ import { fill, getDictionary, hasLocale, locales } from "@/i18n/dictionaries";
 import { conditionSummary } from "@/lib/condition";
 import { getCar, getCars, getSimilarCars, getTerms } from "@/lib/data";
 
+// The whole page is built from the car id (and every id is prerendered below), so there is no shared
+// App Shell to prefetch. Without this, `next dev` flags `params` read outside Suspense.
+export const instant = false;
+
 export async function generateStaticParams() {
   const cars = await getCars();
   return locales.flatMap((lang) => cars.map((c) => ({ lang, id: c.id })));
