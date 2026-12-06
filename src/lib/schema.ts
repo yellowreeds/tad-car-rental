@@ -10,6 +10,9 @@ export const historyEventSchema = z.object({
   parts: z.array(localized).optional(),
 });
 
+export const panelIds = ["hood", "roof", "trunk", "frontBumper", "rearBumper", "fenderFL", "fenderFR", "quarterRL", "quarterRR", "doorFL", "doorFR", "doorRL", "doorRR"] as const;
+export const optionIds = ["navigation", "hipass", "rearCamera", "heatedSeat", "ventilatedSeat", "sunroof", "smartCruise", "hud", "blindSpot"] as const;
+
 export const photoSchema = z.object({
   file: z.string(),
   title: z.string(),
@@ -37,6 +40,33 @@ export const carSchema = z.object({
   status: z.enum(["available", "rented", "maintenance"]),
   location: z.object({ region: localized, lat: z.number(), lng: z.number() }),
   history: z.array(historyEventSchema),
+  spec: z.object({
+    engineCc: z.number().nullable(), // null for electric cars
+    transmission: z.enum(["auto", "manual"]),
+    drive: z.enum(["2wd", "4wd"]),
+    seats: z.number(),
+    interiorColor: localized,
+    firstRegistered: z.string(),
+  }),
+  options: z.array(z.enum(optionIds)),
+  care: z.object({
+    oilChanged: z.string().nullable(), // "YYYY-MM"; null for electric cars
+    acFilterChanged: z.string().nullable(),
+    battery12v: z.string().nullable(),
+    airQuality: z.enum(["good", "fresh", "veryFresh"]),
+    tires: z.array(z.object({ pos: z.enum(["FL", "FR", "RL", "RR"]), mm: z.number(), kmLeft: z.number() })),
+  }),
+  // Statutory-inspection summary: only the panels that were repaired or replaced are listed.
+  inspection: z.object({
+    exterior: z.partialRecord(z.enum(panelIds), z.enum(["sheet-metal", "replaced"])),
+    frame: z.object({ sheetMetal: z.number().int(), replaced: z.number().int() }),
+  }),
+  insurance: z.object({
+    ownDamageCount: z.number().int(),
+    ownDamageAmountKrw: z.number().int(),
+    flood: z.boolean(),
+    ownerChanges: z.number().int(),
+  }),
   photo: photoSchema.optional(),
 });
 

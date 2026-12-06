@@ -109,12 +109,89 @@
       "mileage": "Mileage",
       "fuel": "Fuel",
       "bodyType": "Body type",
-      "color": "Colour",
+      "color": "Exterior colour",
+      "interiorColor": "Interior colour",
       "location": "Location",
-      "priceNew": "New-car price"
+      "priceNew": "New-car price",
+      "engine": "Engine",
+      "transmission": "Gearbox",
+      "drive": "Drive",
+      "seats": "Seats",
+      "firstRegistered": "First registered"
     },
     "record": "Vehicle record",
-    "parts": "Parts"
+    "parts": "Parts",
+    "transmission": {
+      "auto": "Automatic",
+      "manual": "Manual"
+    },
+    "drive": {
+      "2wd": "2WD",
+      "4wd": "4WD"
+    },
+    "seats": "{n} seats",
+    "electric": "Electric",
+    "options": {
+      "title": "Options",
+      "navigation": "Navigation",
+      "hipass": "Hi-pass",
+      "rearCamera": "Rear camera",
+      "heatedSeat": "Heated seats",
+      "ventilatedSeat": "Ventilated seats",
+      "sunroof": "Sunroof",
+      "smartCruise": "Smart cruise control",
+      "hud": "Head-up display",
+      "blindSpot": "Blind-spot warning",
+      "absent": "not fitted"
+    },
+    "care": {
+      "title": "Maintenance status",
+      "oil": "Engine oil",
+      "acFilter": "A/C filter",
+      "battery": "12V battery",
+      "replaced": "Replaced {date}",
+      "none": "Not applicable",
+      "tires": "Tyre tread",
+      "tireLeft": "about {km} left",
+      "positions": {
+        "FL": "Front left",
+        "FR": "Front right",
+        "RL": "Rear left",
+        "RR": "Rear right"
+      },
+      "tireNote": "Tread depth differs by tyre type and by how the car is driven.",
+      "air": "Cabin air",
+      "levels": {
+        "good": "Good",
+        "fresh": "Fresh",
+        "veryFresh": "Very fresh"
+      }
+    },
+    "inspection": {
+      "title": "Inspection summary",
+      "exterior": "Exterior panels",
+      "frame": "Main frame",
+      "sheetMetal": "Sheet-metal repair",
+      "replaced": "Replaced",
+      "count": "{n}",
+      "clean": "No repaired or replaced panels",
+      "diagram": "Panels that were repaired or replaced are coloured.",
+      "front": "Front",
+      "rear": "Rear"
+    },
+    "insurance": {
+      "title": "Insurance history",
+      "ownDamage": "Own-car damage",
+      "flood": "Flood claims",
+      "ownerChange": "Owner changes",
+      "none": "None",
+      "times": "{n} time(s)",
+      "amount": "(total ₩{amount})",
+      "note": "Based on claims filed with insurers. Incidents that were never claimed are not shown, so read this together with the inspection summary."
+    },
+    "sticky": {
+      "view": "Request a consultation"
+    }
   },
   "promo": {
     "title": "Every car's history, in the open",
@@ -152,5 +229,20 @@
     ],
     "ctaTitle": "Find the car that fits you",
     "ctaBody": "Search by brand, fuel and monthly fee, then open any car to read its record."
+  },
+  "panels": {
+    "hood": "Hood",
+    "roof": "Roof",
+    "trunk": "Trunk lid",
+    "frontBumper": "Front bumper",
+    "rearBumper": "Rear bumper",
+    "fenderFL": "Front-left fender",
+    "fenderFR": "Front-right fender",
+    "quarterRL": "Rear-left quarter panel",
+    "quarterRR": "Rear-right quarter panel",
+    "doorFL": "Front-left door",
+    "doorFR": "Front-right door",
+    "doorRL": "Rear-left door",
+    "doorRR": "Rear-right door"
   }
 }

@@ -75,7 +75,72 @@
         }
       }
     ],
-    "colorHex": "#1b1d24"
+    "colorHex": "#1b1d24",
+    "spec": {
+      "engineCc": 3470,
+      "transmission": "auto",
+      "drive": "2wd",
+      "seats": 5,
+      "interiorColor": {
+        "ko": "블랙",
+        "en": "Black"
+      },
+      "firstRegistered": "2023-06-05"
+    },
+    "options": [
+      "navigation",
+      "hipass",
+      "rearCamera",
+      "heatedSeat",
+      "ventilatedSeat",
+      "sunroof",
+      "smartCruise",
+      "hud",
+      "blindSpot"
+    ],
+    "care": {
+      "oilChanged": "2026-04",
+      "acFilterChanged": "2026-04",
+      "battery12v": null,
+      "airQuality": "veryFresh",
+      "tires": [
+        {
+          "pos": "FL",
+          "mm": 6.1,
+          "kmLeft": 34000
+        },
+        {
+          "pos": "FR",
+          "mm": 6.1,
+          "kmLeft": 34000
+        },
+        {
+          "pos": "RL",
+          "mm": 5.4,
+          "kmLeft": 29000
+        },
+        {
+          "pos": "RR",
+          "mm": 5.4,
+          "kmLeft": 29000
+        }
+      ]
+    },
+    "inspection": {
+      "exterior": {
+        "frontBumper": "replaced"
+      },
+      "frame": {
+        "sheetMetal": 0,
+        "replaced": 0
+      }
+    },
+    "insurance": {
+      "ownDamageCount": 1,
+      "ownDamageAmountKrw": 2311742,
+      "flood": false,
+      "ownerChanges": 0
+    }
   },
   {
     "id": "c002",
@@ -140,7 +205,67 @@
         }
       }
     ],
-    "colorHex": "#f2f2f2"
+    "colorHex": "#f2f2f2",
+    "spec": {
+      "engineCc": 1341,
+      "transmission": "auto",
+      "drive": "2wd",
+      "seats": 5,
+      "interiorColor": {
+        "ko": "블랙",
+        "en": "Black"
+      },
+      "firstRegistered": "2022-10-14"
+    },
+    "options": [
+      "navigation",
+      "hipass",
+      "rearCamera"
+    ],
+    "care": {
+      "oilChanged": "2026-02",
+      "acFilterChanged": "2026-02",
+      "battery12v": null,
+      "airQuality": "fresh",
+      "tires": [
+        {
+          "pos": "FL",
+          "mm": 3.8,
+          "kmLeft": 16000
+        },
+        {
+          "pos": "FR",
+          "mm": 3.8,
+          "kmLeft": 16000
+        },
+        {
+          "pos": "RL",
+          "mm": 3.1,
+          "kmLeft": 11000
+        },
+        {
+          "pos": "RR",
+          "mm": 3.1,
+          "kmLeft": 11000
+        }
+      ]
+    },
+    "inspection": {
+      "exterior": {
+        "doorFL": "sheet-metal",
+        "doorRL": "sheet-metal"
+      },
+      "frame": {
+        "sheetMetal": 0,
+        "replaced": 0
+      }
+    },
+    "insurance": {
+      "ownDamageCount": 0,
+      "ownDamageAmountKrw": 0,
+      "flood": false,
+      "ownerChanges": 0
+    }
   },
   {
     "id": "c003",
@@ -177,7 +302,69 @@
       "lng": 126.7052
     },
     "history": [],
-    "colorHex": "#f4f1ea"
+    "colorHex": "#f4f1ea",
+    "spec": {
+      "engineCc": 1598,
+      "transmission": "auto",
+      "drive": "2wd",
+      "seats": 9,
+      "interiorColor": {
+        "ko": "베이지",
+        "en": "Beige"
+      },
+      "firstRegistered": "2025-01-20"
+    },
+    "options": [
+      "navigation",
+      "hipass",
+      "rearCamera",
+      "heatedSeat",
+      "ventilatedSeat",
+      "sunroof",
+      "smartCruise",
+      "blindSpot"
+    ],
+    "care": {
+      "oilChanged": "2026-09",
+      "acFilterChanged": "2026-09",
+      "battery12v": null,
+      "airQuality": "veryFresh",
+      "tires": [
+        {
+          "pos": "FL",
+          "mm": 7.6,
+          "kmLeft": 45000
+        },
+        {
+          "pos": "FR",
+          "mm": 7.6,
+          "kmLeft": 45000
+        },
+        {
+          "pos": "RL",
+          "mm": 7.4,
+          "kmLeft": 44000
+        },
+        {
+          "pos": "RR",
+          "mm": 7.4,
+          "kmLeft": 44000
+        }
+      ]
+    },
+    "inspection": {
+      "exterior": {},
+      "frame": {
+        "sheetMetal": 0,
+        "replaced": 0
+      }
+    },
+    "insurance": {
+      "ownDamageCount": 0,
+      "ownDamageAmountKrw": 0,
+      "flood": false,
+      "ownerChanges": 0
+    }
   },
   {
     "id": "c004",
@@ -230,7 +417,69 @@
         ]
       }
     ],
-    "colorHex": "#b8bcc4"
+    "colorHex": "#b8bcc4",
+    "spec": {
+      "engineCc": 1598,
+      "transmission": "auto",
+      "drive": "2wd",
+      "seats": 5,
+      "interiorColor": {
+        "ko": "블랙",
+        "en": "Black"
+      },
+      "firstRegistered": "2024-02-27"
+    },
+    "options": [
+      "navigation",
+      "hipass",
+      "rearCamera",
+      "heatedSeat",
+      "smartCruise",
+      "blindSpot"
+    ],
+    "care": {
+      "oilChanged": "2026-05",
+      "acFilterChanged": "2026-05",
+      "battery12v": null,
+      "airQuality": "good",
+      "tires": [
+        {
+          "pos": "FL",
+          "mm": 6.2,
+          "kmLeft": 35000
+        },
+        {
+          "pos": "FR",
+          "mm": 6.2,
+          "kmLeft": 35000
+        },
+        {
+          "pos": "RL",
+          "mm": 5.8,
+          "kmLeft": 31000
+        },
+        {
+          "pos": "RR",
+          "mm": 5.8,
+          "kmLeft": 31000
+        }
+      ]
+    },
+    "inspection": {
+      "exterior": {
+        "rearBumper": "sheet-metal"
+      },
+      "frame": {
+        "sheetMetal": 0,
+        "replaced": 0
+      }
+    },
+    "insurance": {
+      "ownDamageCount": 1,
+      "ownDamageAmountKrw": 880000,
+      "flood": false,
+      "ownerChanges": 0
+    }
   },
   {
     "id": "c005",
@@ -267,7 +516,70 @@
       "lat": 37.4979,
       "lng": 127.0276
     },
-    "history": []
+    "history": [],
+    "spec": {
+      "engineCc": 1598,
+      "transmission": "auto",
+      "drive": "4wd",
+      "seats": 7,
+      "interiorColor": {
+        "ko": "브라운",
+        "en": "Brown"
+      },
+      "firstRegistered": "2025-03-11"
+    },
+    "options": [
+      "navigation",
+      "hipass",
+      "rearCamera",
+      "heatedSeat",
+      "ventilatedSeat",
+      "sunroof",
+      "smartCruise",
+      "hud",
+      "blindSpot"
+    ],
+    "care": {
+      "oilChanged": "2026-08",
+      "acFilterChanged": "2026-08",
+      "battery12v": null,
+      "airQuality": "veryFresh",
+      "tires": [
+        {
+          "pos": "FL",
+          "mm": 7,
+          "kmLeft": 41000
+        },
+        {
+          "pos": "FR",
+          "mm": 7,
+          "kmLeft": 41000
+        },
+        {
+          "pos": "RL",
+          "mm": 7,
+          "kmLeft": 41000
+        },
+        {
+          "pos": "RR",
+          "mm": 7,
+          "kmLeft": 41000
+        }
+      ]
+    },
+    "inspection": {
+      "exterior": {},
+      "frame": {
+        "sheetMetal": 0,
+        "replaced": 0
+      }
+    },
+    "insurance": {
+      "ownDamageCount": 0,
+      "ownDamageAmountKrw": 0,
+      "flood": false,
+      "ownerChanges": 0
+    }
   },
   {
     "id": "c006",
@@ -313,7 +625,68 @@
           "en": "No own-car damage, no flood, no owner change"
         }
       }
-    ]
+    ],
+    "spec": {
+      "engineCc": 1598,
+      "transmission": "auto",
+      "drive": "4wd",
+      "seats": 7,
+      "interiorColor": {
+        "ko": "블랙",
+        "en": "Black"
+      },
+      "firstRegistered": "2024-05-02"
+    },
+    "options": [
+      "navigation",
+      "hipass",
+      "rearCamera",
+      "heatedSeat",
+      "ventilatedSeat",
+      "smartCruise",
+      "blindSpot"
+    ],
+    "care": {
+      "oilChanged": "2026-03",
+      "acFilterChanged": "2026-03",
+      "battery12v": null,
+      "airQuality": "fresh",
+      "tires": [
+        {
+          "pos": "FL",
+          "mm": 5.4,
+          "kmLeft": 29000
+        },
+        {
+          "pos": "FR",
+          "mm": 5.4,
+          "kmLeft": 29000
+        },
+        {
+          "pos": "RL",
+          "mm": 4.9,
+          "kmLeft": 25000
+        },
+        {
+          "pos": "RR",
+          "mm": 4.9,
+          "kmLeft": 25000
+        }
+      ]
+    },
+    "inspection": {
+      "exterior": {},
+      "frame": {
+        "sheetMetal": 0,
+        "replaced": 0
+      }
+    },
+    "insurance": {
+      "ownDamageCount": 0,
+      "ownDamageAmountKrw": 0,
+      "flood": false,
+      "ownerChanges": 0
+    }
   },
   {
     "id": "c007",
@@ -350,7 +723,69 @@
       "lat": 37.5665,
       "lng": 126.978
     },
-    "history": []
+    "history": [],
+    "spec": {
+      "engineCc": null,
+      "transmission": "auto",
+      "drive": "4wd",
+      "seats": 5,
+      "interiorColor": {
+        "ko": "화이트",
+        "en": "White"
+      },
+      "firstRegistered": "2024-04-09"
+    },
+    "options": [
+      "navigation",
+      "hipass",
+      "rearCamera",
+      "heatedSeat",
+      "ventilatedSeat",
+      "sunroof",
+      "smartCruise",
+      "blindSpot"
+    ],
+    "care": {
+      "oilChanged": null,
+      "acFilterChanged": "2026-06",
+      "battery12v": null,
+      "airQuality": "veryFresh",
+      "tires": [
+        {
+          "pos": "FL",
+          "mm": 6.4,
+          "kmLeft": 36000
+        },
+        {
+          "pos": "FR",
+          "mm": 6.4,
+          "kmLeft": 36000
+        },
+        {
+          "pos": "RL",
+          "mm": 6,
+          "kmLeft": 33000
+        },
+        {
+          "pos": "RR",
+          "mm": 6,
+          "kmLeft": 33000
+        }
+      ]
+    },
+    "inspection": {
+      "exterior": {},
+      "frame": {
+        "sheetMetal": 0,
+        "replaced": 0
+      }
+    },
+    "insurance": {
+      "ownDamageCount": 0,
+      "ownDamageAmountKrw": 0,
+      "flood": false,
+      "ownerChanges": 0
+    }
   },
   {
     "id": "c008",
@@ -387,7 +822,68 @@
       "lat": 35.1595,
       "lng": 126.8526
     },
-    "history": []
+    "history": [],
+    "spec": {
+      "engineCc": null,
+      "transmission": "auto",
+      "drive": "2wd",
+      "seats": 5,
+      "interiorColor": {
+        "ko": "그레이",
+        "en": "Gray"
+      },
+      "firstRegistered": "2025-06-17"
+    },
+    "options": [
+      "navigation",
+      "hipass",
+      "rearCamera",
+      "heatedSeat",
+      "smartCruise",
+      "blindSpot",
+      "hud"
+    ],
+    "care": {
+      "oilChanged": null,
+      "acFilterChanged": "2026-10",
+      "battery12v": null,
+      "airQuality": "veryFresh",
+      "tires": [
+        {
+          "pos": "FL",
+          "mm": 7.8,
+          "kmLeft": 46000
+        },
+        {
+          "pos": "FR",
+          "mm": 7.8,
+          "kmLeft": 46000
+        },
+        {
+          "pos": "RL",
+          "mm": 7.8,
+          "kmLeft": 46000
+        },
+        {
+          "pos": "RR",
+          "mm": 7.8,
+          "kmLeft": 46000
+        }
+      ]
+    },
+    "inspection": {
+      "exterior": {},
+      "frame": {
+        "sheetMetal": 0,
+        "replaced": 0
+      }
+    },
+    "insurance": {
+      "ownDamageCount": 0,
+      "ownDamageAmountKrw": 0,
+      "flood": false,
+      "ownerChanges": 0
+    }
   },
   {
     "id": "c009",
@@ -444,7 +940,70 @@
           }
         ]
       }
-    ]
+    ],
+    "spec": {
+      "engineCc": 1598,
+      "transmission": "auto",
+      "drive": "2wd",
+      "seats": 5,
+      "interiorColor": {
+        "ko": "블랙",
+        "en": "Black"
+      },
+      "firstRegistered": "2025-02-03"
+    },
+    "options": [
+      "navigation",
+      "hipass",
+      "rearCamera",
+      "heatedSeat",
+      "ventilatedSeat",
+      "sunroof",
+      "smartCruise",
+      "hud",
+      "blindSpot"
+    ],
+    "care": {
+      "oilChanged": "2026-10",
+      "acFilterChanged": "2026-10",
+      "battery12v": null,
+      "airQuality": "fresh",
+      "tires": [
+        {
+          "pos": "FL",
+          "mm": 7.1,
+          "kmLeft": 41000
+        },
+        {
+          "pos": "FR",
+          "mm": 7.1,
+          "kmLeft": 41000
+        },
+        {
+          "pos": "RL",
+          "mm": 6.9,
+          "kmLeft": 40000
+        },
+        {
+          "pos": "RR",
+          "mm": 6.9,
+          "kmLeft": 40000
+        }
+      ]
+    },
+    "inspection": {
+      "exterior": {},
+      "frame": {
+        "sheetMetal": 0,
+        "replaced": 0
+      }
+    },
+    "insurance": {
+      "ownDamageCount": 0,
+      "ownDamageAmountKrw": 0,
+      "flood": false,
+      "ownerChanges": 0
+    }
   },
   {
     "id": "c010",
@@ -497,7 +1056,65 @@
           }
         ]
       }
-    ]
+    ],
+    "spec": {
+      "engineCc": 998,
+      "transmission": "auto",
+      "drive": "2wd",
+      "seats": 5,
+      "interiorColor": {
+        "ko": "블랙",
+        "en": "Black"
+      },
+      "firstRegistered": "2023-04-12"
+    },
+    "options": [
+      "navigation",
+      "rearCamera"
+    ],
+    "care": {
+      "oilChanged": "2026-01",
+      "acFilterChanged": "2026-01",
+      "battery12v": null,
+      "airQuality": "good",
+      "tires": [
+        {
+          "pos": "FL",
+          "mm": 4.4,
+          "kmLeft": 21000
+        },
+        {
+          "pos": "FR",
+          "mm": 4.4,
+          "kmLeft": 21000
+        },
+        {
+          "pos": "RL",
+          "mm": 3.9,
+          "kmLeft": 17000
+        },
+        {
+          "pos": "RR",
+          "mm": 3.9,
+          "kmLeft": 17000
+        }
+      ]
+    },
+    "inspection": {
+      "exterior": {
+        "doorFR": "sheet-metal"
+      },
+      "frame": {
+        "sheetMetal": 0,
+        "replaced": 0
+      }
+    },
+    "insurance": {
+      "ownDamageCount": 0,
+      "ownDamageAmountKrw": 0,
+      "flood": false,
+      "ownerChanges": 0
+    }
   },
   {
     "id": "c011",
@@ -534,7 +1151,68 @@
       "lat": 37.5133,
       "lng": 127.1001
     },
-    "history": []
+    "history": [],
+    "spec": {
+      "engineCc": 1598,
+      "transmission": "auto",
+      "drive": "2wd",
+      "seats": 11,
+      "interiorColor": {
+        "ko": "그레이",
+        "en": "Gray"
+      },
+      "firstRegistered": "2024-07-08"
+    },
+    "options": [
+      "navigation",
+      "hipass",
+      "rearCamera",
+      "heatedSeat",
+      "smartCruise",
+      "blindSpot",
+      "sunroof"
+    ],
+    "care": {
+      "oilChanged": "2026-07",
+      "acFilterChanged": "2026-07",
+      "battery12v": null,
+      "airQuality": "fresh",
+      "tires": [
+        {
+          "pos": "FL",
+          "mm": 6,
+          "kmLeft": 33000
+        },
+        {
+          "pos": "FR",
+          "mm": 6,
+          "kmLeft": 33000
+        },
+        {
+          "pos": "RL",
+          "mm": 5.7,
+          "kmLeft": 31000
+        },
+        {
+          "pos": "RR",
+          "mm": 5.7,
+          "kmLeft": 31000
+        }
+      ]
+    },
+    "inspection": {
+      "exterior": {},
+      "frame": {
+        "sheetMetal": 0,
+        "replaced": 0
+      }
+    },
+    "insurance": {
+      "ownDamageCount": 0,
+      "ownDamageAmountKrw": 0,
+      "flood": false,
+      "ownerChanges": 0
+    }
   },
   {
     "id": "c012",
@@ -587,6 +1265,62 @@
           }
         ]
       }
-    ]
+    ],
+    "spec": {
+      "engineCc": 2497,
+      "transmission": "manual",
+      "drive": "2wd",
+      "seats": 3,
+      "interiorColor": {
+        "ko": "그레이",
+        "en": "Gray"
+      },
+      "firstRegistered": "2023-06-05"
+    },
+    "options": [
+      "navigation",
+      "rearCamera"
+    ],
+    "care": {
+      "oilChanged": "2026-02",
+      "acFilterChanged": "2026-02",
+      "battery12v": null,
+      "airQuality": "good",
+      "tires": [
+        {
+          "pos": "FL",
+          "mm": 5,
+          "kmLeft": 26000
+        },
+        {
+          "pos": "FR",
+          "mm": 5,
+          "kmLeft": 26000
+        },
+        {
+          "pos": "RL",
+          "mm": 4.2,
+          "kmLeft": 20000
+        },
+        {
+          "pos": "RR",
+          "mm": 4.2,
+          "kmLeft": 20000
+        }
+      ]
+    },
+    "inspection": {
+      "exterior": {},
+      "frame": {
+        "sheetMetal": 0,
+        "replaced": 0
+      }
+    },
+    "insurance": {
+      "ownDamageCount": 0,
+      "ownDamageAmountKrw": 0,
+      "flood": false,
+      "ownerChanges": 0
+    }
   }
 ]

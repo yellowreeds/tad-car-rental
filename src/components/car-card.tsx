@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { fill, type Dictionary, type Locale } from "@/i18n/dictionaries";
+import { conditionSummary } from "@/lib/condition";
 import type { Car } from "@/lib/schema";
 import { CarArt } from "./car-art";
 
@@ -9,9 +10,7 @@ export const statusStyle = { available: "bg-brand-blue text-white", rented: "bg-
 // A marketplace catalogue card: real model photo, status, specs, condition chips, monthly fee.
 export function CarCard({ car, lang, dict, priority = false }: { car: Car; lang: Locale; dict: Dictionary; priority?: boolean }) {
   const n = (v: number) => v.toLocaleString(lang);
-  const count = (t: string) => car.history.filter((h) => h.type === t).length;
-  const accidents = count("accident");
-  const panels = count("panel");
+  const { accidents, panelWork: panels } = conditionSummary(car);
   const c = dict.card;
   return (
     <li>

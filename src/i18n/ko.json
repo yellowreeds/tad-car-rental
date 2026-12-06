@@ -109,12 +109,89 @@
       "mileage": "주행거리",
       "fuel": "연료",
       "bodyType": "차량 종류",
-      "color": "색상",
+      "color": "외장색상",
+      "interiorColor": "내장색상",
       "location": "차량 위치",
-      "priceNew": "신차 가격"
+      "priceNew": "신차 가격",
+      "engine": "배기량",
+      "transmission": "변속기",
+      "drive": "구동방식",
+      "seats": "인승",
+      "firstRegistered": "최초등록일"
     },
     "record": "차량 이력",
-    "parts": "부품"
+    "parts": "부품",
+    "transmission": {
+      "auto": "오토",
+      "manual": "수동"
+    },
+    "drive": {
+      "2wd": "2륜구동",
+      "4wd": "4륜구동"
+    },
+    "seats": "{n}인승",
+    "electric": "전기차",
+    "options": {
+      "title": "옵션정보",
+      "navigation": "네비게이션",
+      "hipass": "하이패스",
+      "rearCamera": "후방카메라",
+      "heatedSeat": "열선시트",
+      "ventilatedSeat": "통풍시트",
+      "sunroof": "썬루프",
+      "smartCruise": "스마트 크루즈 컨트롤",
+      "hud": "헤드업 디스플레이",
+      "blindSpot": "후측방 경보시스템",
+      "absent": "미장착"
+    },
+    "care": {
+      "title": "차량 관리 현황",
+      "oil": "엔진오일",
+      "acFilter": "에어컨 필터",
+      "battery": "배터리 (12V)",
+      "replaced": "{date} 교체",
+      "none": "해당 없음",
+      "tires": "타이어 마모도",
+      "tireLeft": "약 {km} 주행 가능",
+      "positions": {
+        "FL": "앞 왼쪽",
+        "FR": "앞 오른쪽",
+        "RL": "뒤 왼쪽",
+        "RR": "뒤 오른쪽"
+      },
+      "tireNote": "타이어 종류와 운전 습관에 따라 홈 깊이는 다를 수 있습니다.",
+      "air": "실내 공기 쾌적도",
+      "levels": {
+        "good": "양호",
+        "fresh": "쾌적",
+        "veryFresh": "매우쾌적"
+      }
+    },
+    "inspection": {
+      "title": "성능점검 요약",
+      "exterior": "외부패널",
+      "frame": "주요골격",
+      "sheetMetal": "판금",
+      "replaced": "교환",
+      "count": "{n}건",
+      "clean": "판금·교환한 패널이 없습니다",
+      "diagram": "판금·교환한 패널은 색으로 표시됩니다.",
+      "front": "앞",
+      "rear": "뒤"
+    },
+    "insurance": {
+      "title": "보험이력조회",
+      "ownDamage": "내차피해",
+      "flood": "침수 보험사고",
+      "ownerChange": "소유자 변경",
+      "none": "없음",
+      "times": "{n}회",
+      "amount": "(총 {amount}원)",
+      "note": "보험사에 접수된 이력 기준입니다. 보험 미접수 건은 표시되지 않으므로 성능점검 요약과 함께 확인하세요."
+    },
+    "sticky": {
+      "view": "상담신청"
+    }
   },
   "promo": {
     "title": "모든 차량의 이력을 공개합니다",
@@ -152,5 +229,20 @@
     ],
     "ctaTitle": "나에게 맞는 차량을 찾아보세요",
     "ctaBody": "제조사, 연료, 월 대여료로 검색하고 차량을 열어 이력을 확인하세요."
+  },
+  "panels": {
+    "hood": "후드",
+    "roof": "루프",
+    "trunk": "트렁크 리드",
+    "frontBumper": "프런트 범퍼",
+    "rearBumper": "리어 범퍼",
+    "fenderFL": "앞 왼쪽 휀더",
+    "fenderFR": "앞 오른쪽 휀더",
+    "quarterRL": "뒤 왼쪽 쿼터패널",
+    "quarterRR": "뒤 오른쪽 쿼터패널",
+    "doorFL": "앞 왼쪽 도어",
+    "doorFR": "앞 오른쪽 도어",
+    "doorRL": "뒤 왼쪽 도어",
+    "doorRR": "뒤 오른쪽 도어"
   }
 }
