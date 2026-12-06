@@ -7,14 +7,14 @@ import { LogoMark } from "./logo";
 
 export function SiteHeader({ lang, dict }: { lang: Locale; dict: Dictionary }) {
   return (
-    <header className="on-dark sticky top-0 z-40 bg-brand-blue text-white">
+    <header className="on-dark sticky top-0 z-40 border-b border-white/15 bg-brand-blue text-white">
       <div className="mx-auto flex h-16 max-w-7xl items-center gap-6 px-4">
         <Link href={`/${lang}`} aria-label={`TAD ${dict.brand.name}`} className="flex items-center gap-3">
           <LogoMark light className="h-7" />
           <span className="hidden text-sm font-semibold sm:block">{dict.brand.name}</span>
         </Link>
         <nav className="ml-2 hidden gap-6 text-[15px] font-semibold md:flex">
-          <Link href={`/${lang}#cars`} className="hover:underline">{dict.nav.cars}</Link>
+          <Link href={`/${lang}/cars`} className="hover:underline">{dict.nav.cars}</Link>
           <Link href={`/${lang}#record`} className="hover:underline">{dict.nav.record}</Link>
           <Link href={`/${lang}/credits`} className="hover:underline">{dict.nav.credits}</Link>
         </nav>

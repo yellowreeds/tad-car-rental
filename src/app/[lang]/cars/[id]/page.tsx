@@ -43,7 +43,7 @@ export default async function CarPage({ params }: PageProps<"/[lang]/cars/[id]">
     <>
       <SiteHeader lang={lang} dict={dict} />
       <main id="main" className="mx-auto w-full max-w-7xl flex-1 px-4 pb-20 pt-6">
-        <Link href={`/${lang}#cars`} className="text-sm font-semibold text-muted-foreground hover:text-primary">‹ {d.back}</Link>
+        <Link href={`/${lang}/cars`} className="text-sm font-semibold text-muted-foreground hover:text-primary">‹ {d.back}</Link>
 
         <div className="mt-4 grid items-start gap-6 lg:grid-cols-[3fr_2fr]">
           <figure>

@@ -155,6 +155,8 @@ body { letter-spacing: -0.01em; }
 .btn { display: inline-flex; height: 2.75rem; align-items: center; justify-content: center; gap: .5rem; border-radius: 6px; padding: 0 1.25rem; font-weight: 600; color: #fff; background: var(--brand-magenta); transition: background-color .15s, transform .15s; }
 .btn:hover { background: #9c1a5d; }
 .btn:active { transform: scale(.98); }
+.btn-ghost { background: transparent; box-shadow: inset 0 0 0 1.5px rgb(255 255 255 / .75); }
+.btn-ghost:hover { background: rgb(255 255 255 / .12); }
 
 /* Results dim while a live filter is loading. */
 .results { transition: opacity .2s ease; }

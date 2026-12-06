@@ -11,17 +11,6 @@
   "cta": {
     "consult": "Request a consultation"
   },
-  "hero": {
-    "title": "Long-term rental with the whole story shown",
-    "subtitle": "All {count} of our cars come with their insurance, panel, accident and maintenance record, so you know what you are renting before you call.",
-    "browse": "Browse cars",
-    "points": [
-      "Insurance history",
-      "Panel repairs",
-      "Accident history",
-      "Maintenance record"
-    ]
-  },
   "filters": {
     "search": "Search",
     "searchPlaceholder": "Search brand or model",
@@ -140,5 +129,28 @@
     "title": "Photo credits",
     "body": "Car photos come from Wikimedia Commons and are used under their licences. They show the model, not the individual car.",
     "source": "Source"
+  },
+  "landing": {
+    "title": "Long-term rental with the whole story shown",
+    "subtitle": "TAD, Top Auto Direct, is a long-term rental and lease company in Busan. Every car comes with its insurance, panel, accident and maintenance record.",
+    "browse": "Browse cars",
+    "call": "Call 1522-6373",
+    "aboutTitle": "What Top Auto Direct does",
+    "facts": [
+      {
+        "t": "Long-term rental and lease",
+        "d": "You drive the car for a monthly fee through long-term rental or lease, with no car to buy outright."
+      },
+      {
+        "t": "Every car's history shown",
+        "d": "Insurance, panel, accident and maintenance records are listed by date for each car, so you see what happened before you call."
+      },
+      {
+        "t": "Based in Busan",
+        "d": "The office is in Gangseo-gu, Busan. Call the main line, 1522-6373, to ask about a car."
+      }
+    ],
+    "ctaTitle": "Find the car that fits you",
+    "ctaBody": "Search by brand, fuel and monthly fee, then open any car to read its record."
   }
 }

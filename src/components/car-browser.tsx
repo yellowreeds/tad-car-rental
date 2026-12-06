@@ -31,7 +31,7 @@ export function CarBrowser({ lang, dict, values, brands, count, children }: {
     const qs = new URLSearchParams();
     for (const [k, v] of new FormData(form.current!)) if (typeof v === "string" && v) qs.set(k, v);
     const q = qs.toString();
-    start(() => router.replace(`/${lang}${q ? `?${q}` : ""}`, { scroll: false }));
+    start(() => router.replace(`/${lang}/cars${q ? `?${q}` : ""}`, { scroll: false }));
   };
   const reset = () => {
     form.current?.querySelectorAll<HTMLInputElement | HTMLSelectElement>("input, select").forEach((el) => {
@@ -63,7 +63,7 @@ export function CarBrowser({ lang, dict, values, brands, count, children }: {
   return (
     <form
       ref={form}
-      action={`/${lang}`}
+      action={`/${lang}/cars`}
       data-pending={pending ? "" : undefined}
       onChange={(e) => {
         clearTimeout(timer.current);

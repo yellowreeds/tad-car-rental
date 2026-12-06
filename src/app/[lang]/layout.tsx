@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { fill, getDictionary, hasLocale, locales } from "@/i18n/dictionaries";
+import { getDictionary, hasLocale, locales } from "@/i18n/dictionaries";
 import "../globals.css";
 
 export function generateStaticParams() {
@@ -12,7 +12,7 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
   if (!hasLocale(lang)) return {};
   const dict = getDictionary(lang);
   const title = `TAD ${dict.brand.name}`;
-  const description = fill(dict.hero.subtitle, { count: 12 });
+  const description = dict.landing.subtitle;
   return { title, description, openGraph: { title, description, locale: lang === "ko" ? "ko_KR" : "en_US", type: "website" } };
 }
 
