@@ -10,6 +10,16 @@ export const historyEventSchema = z.object({
   parts: z.array(localized).optional(),
 });
 
+export const photoSchema = z.object({
+  file: z.string(),
+  title: z.string(),
+  author: z.string(),
+  license: z.string(),
+  licenseUrl: z.string().nullable(),
+  source: z.string(),
+  attribution: z.string(),
+});
+
 export const carSchema = z.object({
   id: z.string(),
   plate: z.string(),
@@ -27,6 +37,7 @@ export const carSchema = z.object({
   status: z.enum(["available", "rented", "maintenance"]),
   location: z.object({ region: localized, lat: z.number(), lng: z.number() }),
   history: z.array(historyEventSchema),
+  photo: photoSchema.optional(),
 });
 
 export type Car = z.infer<typeof carSchema>;
@@ -39,6 +50,8 @@ const opt = <T extends z.ZodTypeAny>(t: T) => t.optional().catch(undefined);
 
 export const filtersSchema = z.object({
   q: opt(z.string().trim().max(50)),
+  brand: opt(z.string().trim().max(30)),
+  status: opt(carSchema.shape.status),
   fuel: opt(carSchema.shape.fuel),
   bodyType: opt(carSchema.shape.bodyType),
   maxFee: opt(z.enum(feeBands).transform(Number)),

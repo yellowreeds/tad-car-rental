@@ -9,6 +9,13 @@ test("valid filters pass, fee band becomes a number", () => {
 });
 
 test("untrusted values are dropped, never thrown", () => {
-  const f = filtersSchema.parse({ fuel: "rocket", maxFee: "999", sort: "x", q: ["a", "b"], bodyType: ["suv"] });
+  const f = filtersSchema.parse({ status: "gone", brand: ["a"], fuel: "rocket", maxFee: "999", sort: "x", q: ["a", "b"], bodyType: ["suv"] });
   assert.deepEqual(Object.values(f).filter((v) => v !== undefined), []);
+});
+
+test("brand and status pass when valid", () => {
+  assert.deepEqual(
+    Object.fromEntries(Object.entries(filtersSchema.parse({ brand: "Kia", status: "available" })).filter(([, v]) => v !== undefined)),
+    { brand: "Kia", status: "available" },
+  );
 });

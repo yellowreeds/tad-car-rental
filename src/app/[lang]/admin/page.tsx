@@ -18,10 +18,10 @@ export default async function AdminPage({ params }: PageProps<"/[lang]/admin">) 
     <>
       <SiteHeader lang={lang} dict={dict} />
       <main id="main" className="mx-auto w-full max-w-7xl flex-1 px-4 py-10">
-        <h1 className="t-section text-brand-ink">{dict.admin.title}</h1>
+        <h1 className="text-2xl font-extrabold tracking-tight text-brand-ink sm:text-3xl">{dict.admin.title}</h1>
         <dl className="mt-6 grid gap-4 sm:grid-cols-4">
           {stats.map(([label, value]) => (
-            <div key={label} className="rounded-[28px] bg-card p-6 shadow-[0_1px_2px_rgb(18_22_58/0.05),0_10px_30px_-14px_rgb(18_22_58/0.2)]">
+            <div key={label} className="rounded-lg border border-border bg-card p-5">
               <dt className="text-sm font-medium text-muted-foreground">{label}</dt>
               <dd className="tnum text-4xl font-bold tracking-tight text-primary">{value}</dd>
             </div>

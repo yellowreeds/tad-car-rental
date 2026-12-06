@@ -1,0 +1,122 @@
+{
+  "c001": {
+    "file": "/cars/c001.jpg",
+    "title": "Genesis G80 (RG3)",
+    "reference": "Q138771339",
+    "source": "https://commons.wikimedia.org/wiki/File:000Genesis_G80_(RG3).jpg",
+    "author": "Benespit",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Genesis G80 (RG3), Benespit (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "c002": {
+    "file": "/cars/c002.jpg",
+    "title": "Chevrolet Trailblazer",
+    "reference": "Q1071321",
+    "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_TrailBlazer_--_06-05-2010.jpg",
+    "author": "IFCAR",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "attribution": "Chevrolet Trailblazer, IFCAR (Public domain), via Wikimedia Commons"
+  },
+  "c003": {
+    "file": "/cars/c003.jpg",
+    "title": "Kia Carnival",
+    "reference": "Q488173",
+    "source": "https://commons.wikimedia.org/wiki/File:Kia_Carnival_Hybrid_KA4_PE_HEV_Snow_White_Pearl_(5)_(cropped).jpg",
+    "author": "Damian B Oh",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Kia Carnival, Damian B Oh (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "c007": {
+    "file": "/cars/c007.jpg",
+    "title": "Tesla Model Y",
+    "reference": "Q42298250",
+    "source": "https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_(Facelift)_%E2%80%93_f_05052026.jpg",
+    "author": "© M 93",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "attribution": "Tesla Model Y, © M 93 (CC BY-SA 3.0 de), via Wikimedia Commons"
+  },
+  "c008": {
+    "file": "/cars/c008.jpg",
+    "title": "Kia EV3",
+    "reference": "Q125545236",
+    "source": "https://commons.wikimedia.org/wiki/File:Kia_EV3_Earth_%E2%80%93_f_21042025.jpg",
+    "author": "© M 93",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "attribution": "Kia EV3, © M 93 (CC BY-SA 3.0 de), via Wikimedia Commons"
+  },
+  "c009": {
+    "file": "/cars/c009.jpg",
+    "title": "Hyundai Grandeur",
+    "reference": "Q483860",
+    "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Grandeur_GN7_Yugi_Bronze_Metallic_(15)_(cropped).jpg",
+    "author": "Damian B Oh",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Hyundai Grandeur, Damian B Oh (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "c005": {
+    "file": "/cars/c005.jpg",
+    "title": "Hyundai Palisade",
+    "reference": "Q55735991",
+    "source": "https://commons.wikimedia.org/wiki/File:2025_Hyundai_Palisade_Calligraphy_Hybrid_Front.jpg",
+    "author": "LuvsMG481",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Hyundai Palisade, LuvsMG481 (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "c006": {
+    "file": "/cars/c006.jpg",
+    "title": "Kia Sorento",
+    "reference": "Q489836",
+    "source": "https://commons.wikimedia.org/wiki/File:Kia_Sorento_2.2_CRDi_DCT_AWD_Platinum_(IV,_Facelift)_%E2%80%93_f_14102025.jpg",
+    "author": "© M 93",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "attribution": "Kia Sorento, © M 93 (CC BY-SA 3.0 de), via Wikimedia Commons"
+  },
+  "c010": {
+    "file": "/cars/c010.jpg",
+    "title": "Kia morning",
+    "reference": "Q494465",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Kia_Picanto_(JA)_IAA_2025_DSC_1271.jpg",
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Kia morning, Alexander Migl (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "c012": {
+    "file": "/cars/c012.jpg",
+    "title": "Hyundai Porter",
+    "reference": "Q488820",
+    "source": "https://commons.wikimedia.org/wiki/File:00_hyundai_porter_003.jpg",
+    "author": "Benespit",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Hyundai Porter, Benespit (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "c011": {
+    "file": "/cars/c011.jpg",
+    "title": "Hyundai Staria",
+    "reference": "Q106069882",
+    "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Staria_IMG_5951_(cropped).jpg",
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Hyundai Staria, Alexander Migl (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "c004": {
+    "file": "/cars/c004.jpg",
+    "title": "Hyundai Avante (Elantra)",
+    "reference": "Q482530",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Hyundai_Elantra_Luxury_in_Atlas_White,_front_left,_2024-08-11.jpg",
+    "author": "Elise240SX",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Hyundai Avante (Elantra), Elise240SX (CC BY-SA 4.0), via Wikimedia Commons"
+  }
+}

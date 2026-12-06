@@ -5,7 +5,8 @@
   },
   "nav": {
     "cars": "차량",
-    "record": "차량 이력"
+    "record": "차량 이력",
+    "credits": "사진 출처"
   },
   "cta": {
     "consult": "상담신청"
@@ -23,14 +24,18 @@
   },
   "filters": {
     "search": "검색",
-    "searchPlaceholder": "브랜드 또는 모델 (예: 제네시스, 카니발)",
+    "searchPlaceholder": "차량 모델, 브랜드를 입력하세요",
     "fuel": "연료",
     "bodyType": "차량 종류",
     "maxFee": "월 대여료",
     "sort": "정렬",
     "all": "전체",
     "apply": "검색",
-    "reset": "초기화"
+    "reset": "초기화",
+    "brand": "제조사",
+    "status": "대여 상태",
+    "availableOnly": "대여 가능 차량만",
+    "show": "필터"
   },
   "fuel": {
     "gasoline": "가솔린",
@@ -69,7 +74,8 @@
     "noAccident": "무사고",
     "accident": "사고 {n}건",
     "panel": "판금·교환 {n}건",
-    "won": "원"
+    "won": "원",
+    "photoNote": "참고 사진"
   },
   "results": {
     "title": "전체 차량",
@@ -95,7 +101,8 @@
     "address": "부산광역시 강서구 유통단지1로 76, 7동 201호 (우)46721",
     "phone": "대표번호",
     "admin": "관리자",
-    "rights": "모든 권리 보유."
+    "rights": "모든 권리 보유.",
+    "credits": "사진 출처"
   },
   "admin": {
     "title": "차량 현황",
@@ -119,5 +126,19 @@
     },
     "record": "차량 이력",
     "parts": "부품"
+  },
+  "promo": {
+    "title": "모든 차량의 이력을 공개합니다",
+    "body": "보험·판금·사고·정비 이력을 차량마다 확인하세요.",
+    "cta": "차량 이력 보기"
+  },
+  "photo": {
+    "note": "같은 모델의 참고 사진입니다. 이 차량과 연식·트림·색상이 다를 수 있습니다.",
+    "credit": "사진"
+  },
+  "credits": {
+    "title": "사진 출처",
+    "body": "차량 사진은 Wikimedia Commons에서 가져온 것으로 각 라이선스에 따라 사용합니다. 개별 차량이 아닌 모델의 사진입니다.",
+    "source": "원본"
   }
 }

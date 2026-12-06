@@ -10,7 +10,7 @@ export function LocaleSwitch({ lang, label }: { lang: Locale; label: string }) {
   const other = lang === "ko" ? "en" : "ko";
   const href = `/${other}${hasLocale(seg) && rest.length ? "/" + rest.join("/") : ""}${qs ? `?${qs}` : ""}`;
   return (
-    <Link href={href} hrefLang={other} className="font-medium text-muted-foreground transition-colors hover:text-primary">
+    <Link href={href} hrefLang={other} className="font-semibold text-white/85 hover:text-white hover:underline">
       {label}
     </Link>
   );

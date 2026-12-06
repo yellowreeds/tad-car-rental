@@ -1,24 +1,33 @@
 import Link from "next/link";
 import { Suspense } from "react";
+import { Phone } from "lucide-react";
 import type { Dictionary, Locale } from "@/i18n/dictionaries";
 import { LocaleSwitch } from "./locale-switch";
-import { Logo } from "./logo";
+import { LogoMark } from "./logo";
 
 export function SiteHeader({ lang, dict }: { lang: Locale; dict: Dictionary }) {
   return (
-    <header className="glass sticky top-0 z-40 border-b border-black/10">
-      <div className="mx-auto flex h-14 max-w-7xl items-center justify-between gap-4 px-4 text-sm">
-        <Link href={`/${lang}`} aria-label={`TAD ${dict.brand.name}`}>
-          <Logo name={dict.brand.name} />
+    <header className="on-dark sticky top-0 z-40 bg-brand-blue text-white">
+      <div className="mx-auto flex h-16 max-w-7xl items-center gap-6 px-4">
+        <Link href={`/${lang}`} aria-label={`TAD ${dict.brand.name}`} className="flex items-center gap-3">
+          <LogoMark light className="h-7" />
+          <span className="hidden text-sm font-semibold sm:block">{dict.brand.name}</span>
         </Link>
-        <nav className="flex items-center gap-5 sm:gap-7">
-          <Link href={`/${lang}#cars`} className="hidden font-medium transition-colors hover:text-primary md:block">{dict.nav.cars}</Link>
-          <Link href={`/${lang}#record`} className="hidden font-medium transition-colors hover:text-primary md:block">{dict.nav.record}</Link>
+        <nav className="ml-2 hidden gap-6 text-[15px] font-semibold md:flex">
+          <Link href={`/${lang}#cars`} className="hover:underline">{dict.nav.cars}</Link>
+          <Link href={`/${lang}#record`} className="hover:underline">{dict.nav.record}</Link>
+          <Link href={`/${lang}/credits`} className="hover:underline">{dict.nav.credits}</Link>
+        </nav>
+        <div className="ml-auto flex items-center gap-4 text-sm">
           <Suspense fallback={<span className="w-14" />}>
             <LocaleSwitch lang={lang} label={dict.language} />
           </Suspense>
-          <a href="tel:15226373" className="btn !h-9 !px-4 text-sm">{dict.cta.consult}</a>
-        </nav>
+          <a href="tel:15226373" className="hidden items-center gap-1.5 font-semibold sm:flex">
+            <Phone className="size-4" aria-hidden />
+            <span className="tnum">1522-6373</span>
+          </a>
+          <a href="tel:15226373" className="btn !h-10">{dict.cta.consult}</a>
+        </div>
       </div>
     </header>
   );

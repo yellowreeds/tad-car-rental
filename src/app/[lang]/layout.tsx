@@ -1,12 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Inter, Noto_Sans_KR } from "next/font/google";
 import { fill, getDictionary, hasLocale, locales } from "@/i18n/dictionaries";
 import "../globals.css";
-
-// Apple devices use their own system fonts first; these two cover everyone else.
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
-const kr = Noto_Sans_KR({ subsets: ["latin"], variable: "--font-kr", display: "swap" });
 
 export function generateStaticParams() {
   return locales.map((lang) => ({ lang }));
@@ -25,7 +20,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
   const { lang } = await params;
   if (!hasLocale(lang)) notFound();
   return (
-    <html lang={lang} className={`${inter.variable} ${kr.variable} h-full antialiased`}>
+    <html lang={lang} className={`h-full antialiased`}>
       <body className="min-h-full flex flex-col font-sans">
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-white focus:px-4 focus:py-2 focus:font-semibold">
           {lang === "ko" ? "본문으로 건너뛰기" : "Skip to content"}

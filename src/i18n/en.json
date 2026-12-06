@@ -5,7 +5,8 @@
   },
   "nav": {
     "cars": "Cars",
-    "record": "Vehicle record"
+    "record": "Vehicle record",
+    "credits": "Photo credits"
   },
   "cta": {
     "consult": "Request a consultation"
@@ -23,14 +24,18 @@
   },
   "filters": {
     "search": "Search",
-    "searchPlaceholder": "Brand or model, e.g. Genesis, Carnival",
+    "searchPlaceholder": "Search brand or model",
     "fuel": "Fuel",
     "bodyType": "Body type",
     "maxFee": "Monthly fee",
     "sort": "Sort",
     "all": "All",
     "apply": "Search",
-    "reset": "Reset"
+    "reset": "Reset",
+    "brand": "Brand",
+    "status": "Availability",
+    "availableOnly": "Available cars only",
+    "show": "Filters"
   },
   "fuel": {
     "gasoline": "Gasoline",
@@ -69,11 +74,12 @@
     "noAccident": "No accidents",
     "accident": "{n} accident record",
     "panel": "{n} panel repair or replacement",
-    "won": "KRW"
+    "won": "KRW",
+    "photoNote": "Model photo"
   },
   "results": {
-    "title": "Our cars",
-    "count": "Results: {count}",
+    "title": "All cars",
+    "count": "{count} cars",
     "empty": "No cars match your search."
   },
   "record": {
@@ -95,7 +101,8 @@
     "address": "7-dong 201, 76 Yutongdanji 1-ro, Gangseo-gu, Busan 46721",
     "phone": "Main line",
     "admin": "Admin",
-    "rights": "All rights reserved."
+    "rights": "All rights reserved.",
+    "credits": "Photo credits"
   },
   "admin": {
     "title": "Fleet overview",
@@ -119,5 +126,19 @@
     },
     "record": "Vehicle record",
     "parts": "Parts"
+  },
+  "promo": {
+    "title": "Every car's history, in the open",
+    "body": "Insurance, panel, accident and maintenance records, listed car by car.",
+    "cta": "See a vehicle record"
+  },
+  "photo": {
+    "note": "A reference photo of this model. It may differ in year, trim or colour from this car.",
+    "credit": "Photo"
+  },
+  "credits": {
+    "title": "Photo credits",
+    "body": "Car photos come from Wikimedia Commons and are used under their licences. They show the model, not the individual car.",
+    "source": "Source"
   }
 }

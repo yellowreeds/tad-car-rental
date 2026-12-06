@@ -5,12 +5,12 @@ import { RecordSheet } from "./record-sheet";
 export function RecordShowcase({ car, lang, dict }: { car: Car; lang: Locale; dict: Dictionary }) {
   const r = dict.record;
   return (
-    <section id="record" className="scroll-mt-14 bg-card">
-      <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 py-24 lg:grid-cols-[5fr_6fr] lg:py-32">
+    <section id="record" className="scroll-mt-16 border-t border-border bg-muted">
+      <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-16 lg:grid-cols-[5fr_6fr]">
         <div>
-          <h2 className="t-section max-w-md text-brand-ink">{r.title}</h2>
-          <p className="t-lead mt-5 max-w-md text-brand-ink/75">{r.body}</p>
-          <a href="tel:15226373" className="btn mt-8">{r.cta}</a>
+          <h2 className="max-w-md text-balance text-2xl font-extrabold leading-snug tracking-tight text-brand-ink sm:text-3xl">{r.title}</h2>
+          <p className="mt-4 max-w-md leading-relaxed text-brand-ink/80">{r.body}</p>
+          <a href="tel:15226373" className="btn mt-6">{r.cta}</a>
         </div>
         <RecordSheet car={car} lang={lang} dict={dict} caption={r.sample} />
       </div>
