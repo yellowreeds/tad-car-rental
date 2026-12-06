@@ -37,13 +37,19 @@
       {
         "date": "2023-06-05",
         "type": "usage",
-        "description": "장기렌트 (법인)"
+        "description": {
+          "ko": "장기렌트 (법인)",
+          "en": "Long-term rental (corporate)"
+        }
       },
       {
         "date": "2025-02-13",
         "type": "panel",
         "costKrw": 2311742,
-        "description": "프런트 범퍼 교환",
+        "description": {
+          "ko": "프런트 범퍼 교환",
+          "en": "Front bumper replaced"
+        },
         "parts": [
           "라디에이터그릴",
           "프런트범퍼커버",
@@ -54,9 +60,13 @@
         "date": "2026-04-03",
         "type": "repair",
         "costKrw": 350888,
-        "description": "재렌트 상품화 정비"
+        "description": {
+          "ko": "재렌트 상품화 정비",
+          "en": "Re-rental reconditioning service"
+        }
       }
-    ]
+    ],
+    "colorHex": "#1b1d24"
   },
   {
     "id": "c002",
@@ -97,7 +107,10 @@
         "date": "2024-08-20",
         "type": "panel",
         "costKrw": 540000,
-        "description": "도어 판금 2건",
+        "description": {
+          "ko": "도어 판금 2건",
+          "en": "Door panel repair (2 panels)"
+        },
         "parts": [
           "프런트도어",
           "리어도어"
@@ -106,9 +119,13 @@
       {
         "date": "2025-11-02",
         "type": "insurance",
-        "description": "내차피해 없음, 침수 없음, 소유자 변경 없음"
+        "description": {
+          "ko": "내차피해 없음, 침수 없음, 소유자 변경 없음",
+          "en": "No own-car damage, no flood, no owner change"
+        }
       }
-    ]
+    ],
+    "colorHex": "#f2f2f2"
   },
   {
     "id": "c003",
@@ -144,7 +161,8 @@
       "lat": 37.4563,
       "lng": 126.7052
     },
-    "history": []
+    "history": [],
+    "colorHex": "#f4f1ea"
   },
   {
     "id": "c004",
@@ -185,9 +203,358 @@
         "date": "2025-05-14",
         "type": "accident",
         "costKrw": 880000,
-        "description": "후방 추돌 경미, 리어범퍼 수리",
+        "description": {
+          "ko": "후방 추돌 경미, 리어범퍼 수리",
+          "en": "Minor rear collision, rear bumper repaired"
+        },
         "parts": [
           "리어범퍼"
+        ]
+      }
+    ],
+    "colorHex": "#b8bcc4"
+  },
+  {
+    "id": "c005",
+    "plate": "54가1182",
+    "brand": {
+      "ko": "현대",
+      "en": "Hyundai"
+    },
+    "model": {
+      "ko": "팰리세이드 LX3",
+      "en": "Palisade LX3"
+    },
+    "trim": {
+      "ko": "하이브리드 1.6 터보 캘리그래피",
+      "en": "Hybrid 1.6 Turbo Calligraphy"
+    },
+    "year": 2025,
+    "mileageKm": 18200,
+    "fuel": "hybrid",
+    "bodyType": "suv",
+    "color": {
+      "ko": "그린",
+      "en": "Green"
+    },
+    "colorHex": "#2f4a3c",
+    "priceNewKrw": 61200000,
+    "monthlyFeeKrw": 554950,
+    "status": "available",
+    "location": {
+      "region": {
+        "ko": "서울",
+        "en": "Seoul"
+      },
+      "lat": 37.4979,
+      "lng": 127.0276
+    },
+    "history": []
+  },
+  {
+    "id": "c006",
+    "plate": "12허5530",
+    "brand": {
+      "ko": "기아",
+      "en": "Kia"
+    },
+    "model": {
+      "ko": "더 뉴 쏘렌토 MQ4",
+      "en": "The New Sorento MQ4"
+    },
+    "trim": {
+      "ko": "하이브리드 1.6 터보 프레스티지",
+      "en": "Hybrid 1.6 Turbo Prestige"
+    },
+    "year": 2024,
+    "mileageKm": 38800,
+    "fuel": "hybrid",
+    "bodyType": "suv",
+    "color": {
+      "ko": "그레이",
+      "en": "Gray"
+    },
+    "colorHex": "#6b6e75",
+    "priceNewKrw": 46500000,
+    "monthlyFeeKrw": 432740,
+    "status": "rented",
+    "location": {
+      "region": {
+        "ko": "수원",
+        "en": "Suwon"
+      },
+      "lat": 37.2636,
+      "lng": 127.0286
+    },
+    "history": [
+      {
+        "date": "2025-09-10",
+        "type": "insurance",
+        "description": {
+          "ko": "내차피해 없음, 침수 없음, 소유자 변경 없음",
+          "en": "No own-car damage, no flood, no owner change"
+        }
+      }
+    ]
+  },
+  {
+    "id": "c007",
+    "plate": "77호3301",
+    "brand": {
+      "ko": "테슬라",
+      "en": "Tesla"
+    },
+    "model": {
+      "ko": "모델 Y",
+      "en": "Model Y"
+    },
+    "trim": {
+      "ko": "롱레인지 AWD",
+      "en": "Long Range AWD"
+    },
+    "year": 2024,
+    "mileageKm": 22100,
+    "fuel": "electric",
+    "bodyType": "suv",
+    "color": {
+      "ko": "퀵실버",
+      "en": "Quicksilver"
+    },
+    "colorHex": "#8d9199",
+    "priceNewKrw": 62990000,
+    "monthlyFeeKrw": 637340,
+    "status": "available",
+    "location": {
+      "region": {
+        "ko": "서울",
+        "en": "Seoul"
+      },
+      "lat": 37.5665,
+      "lng": 126.978
+    },
+    "history": []
+  },
+  {
+    "id": "c008",
+    "plate": "93바2210",
+    "brand": {
+      "ko": "기아",
+      "en": "Kia"
+    },
+    "model": {
+      "ko": "EV3",
+      "en": "EV3"
+    },
+    "trim": {
+      "ko": "롱레인지 에어",
+      "en": "Long Range Air"
+    },
+    "year": 2025,
+    "mileageKm": 8400,
+    "fuel": "electric",
+    "bodyType": "suv",
+    "color": {
+      "ko": "세이지 그린",
+      "en": "Sage Green"
+    },
+    "colorHex": "#8fa391",
+    "priceNewKrw": 45000000,
+    "monthlyFeeKrw": 433510,
+    "status": "available",
+    "location": {
+      "region": {
+        "ko": "광주",
+        "en": "Gwangju"
+      },
+      "lat": 35.1595,
+      "lng": 126.8526
+    },
+    "history": []
+  },
+  {
+    "id": "c009",
+    "plate": "60하9047",
+    "brand": {
+      "ko": "현대",
+      "en": "Hyundai"
+    },
+    "model": {
+      "ko": "더 뉴 그랜저 GN7",
+      "en": "The New Grandeur GN7"
+    },
+    "trim": {
+      "ko": "하이브리드 1.6 터보 캘리그래피",
+      "en": "Hybrid 1.6 Turbo Calligraphy"
+    },
+    "year": 2025,
+    "mileageKm": 15600,
+    "fuel": "hybrid",
+    "bodyType": "sedan",
+    "color": {
+      "ko": "블랙",
+      "en": "Black"
+    },
+    "colorHex": "#15161b",
+    "priceNewKrw": 52000000,
+    "monthlyFeeKrw": 564740,
+    "status": "maintenance",
+    "location": {
+      "region": {
+        "ko": "대구",
+        "en": "Daegu"
+      },
+      "lat": 35.8714,
+      "lng": 128.6014
+    },
+    "history": [
+      {
+        "date": "2026-10-28",
+        "type": "repair",
+        "costKrw": 420000,
+        "description": {
+          "ko": "정기 점검 및 소모품 교체",
+          "en": "Scheduled service, consumables replaced"
+        },
+        "parts": [
+          "브레이크 패드",
+          "에어컨 필터"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c010",
+    "plate": "21라7745",
+    "brand": {
+      "ko": "기아",
+      "en": "Kia"
+    },
+    "model": {
+      "ko": "더 뉴 모닝",
+      "en": "The New Morning"
+    },
+    "trim": {
+      "ko": "가솔린 1.0 프레스티지",
+      "en": "Gasoline 1.0 Prestige"
+    },
+    "year": 2023,
+    "mileageKm": 41000,
+    "fuel": "gasoline",
+    "bodyType": "compact",
+    "color": {
+      "ko": "옐로",
+      "en": "Yellow"
+    },
+    "colorHex": "#f0b400",
+    "priceNewKrw": 15500000,
+    "monthlyFeeKrw": 222750,
+    "status": "available",
+    "location": {
+      "region": {
+        "ko": "인천",
+        "en": "Incheon"
+      },
+      "lat": 37.4563,
+      "lng": 126.7052
+    },
+    "history": [
+      {
+        "date": "2025-03-02",
+        "type": "panel",
+        "costKrw": 310000,
+        "description": {
+          "ko": "조수석 도어 판금 1건",
+          "en": "Passenger door panel repair (1 panel)"
+        },
+        "parts": [
+          "프런트도어"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c011",
+    "plate": "38도4410",
+    "brand": {
+      "ko": "현대",
+      "en": "Hyundai"
+    },
+    "model": {
+      "ko": "더 뉴 스타리아",
+      "en": "The New Staria"
+    },
+    "trim": {
+      "ko": "하이브리드 11인승 라운지",
+      "en": "Hybrid 11-seater Lounge"
+    },
+    "year": 2024,
+    "mileageKm": 27500,
+    "fuel": "hybrid",
+    "bodyType": "van",
+    "color": {
+      "ko": "화이트",
+      "en": "White"
+    },
+    "colorHex": "#eceae4",
+    "priceNewKrw": 47500000,
+    "monthlyFeeKrw": 473770,
+    "status": "rented",
+    "location": {
+      "region": {
+        "ko": "서울",
+        "en": "Seoul"
+      },
+      "lat": 37.5133,
+      "lng": 127.1001
+    },
+    "history": []
+  },
+  {
+    "id": "c012",
+    "plate": "85소1206",
+    "brand": {
+      "ko": "현대",
+      "en": "Hyundai"
+    },
+    "model": {
+      "ko": "포터 II",
+      "en": "Porter II"
+    },
+    "trim": {
+      "ko": "디젤 1.5톤 초장축",
+      "en": "Diesel 1.5t Super Long"
+    },
+    "year": 2023,
+    "mileageKm": 52000,
+    "fuel": "diesel",
+    "bodyType": "truck",
+    "color": {
+      "ko": "화이트",
+      "en": "White"
+    },
+    "colorHex": "#efefef",
+    "priceNewKrw": 28000000,
+    "monthlyFeeKrw": 342000,
+    "status": "available",
+    "location": {
+      "region": {
+        "ko": "부산",
+        "en": "Busan"
+      },
+      "lat": 35.1796,
+      "lng": 129.0756
+    },
+    "history": [
+      {
+        "date": "2025-07-21",
+        "type": "repair",
+        "costKrw": 690000,
+        "description": {
+          "ko": "적재함 도어 교체 수리",
+          "en": "Cargo door replaced"
+        },
+        "parts": [
+          "적재함 도어"
         ]
       }
     ]

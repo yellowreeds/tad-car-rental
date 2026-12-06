@@ -1,10 +1,16 @@
 {
-  "siteName": "Car Rental",
-  "nav": { "cars": "Cars", "admin": "Admin" },
+  "brand": { "mark": "TAD", "name": "Top Auto Direct" },
+  "nav": { "cars": "Cars", "record": "Vehicle record" },
+  "cta": { "consult": "Request a consultation", "call": "Call 1522-6373" },
   "hero": {
-    "title": "Find your next car",
-    "subtitle": "Search by brand, model, fuel and price. Every car shows its full history."
+    "title": "Long-term rental with the whole story shown",
+    "subtitle": "Every car comes with its insurance, panel, accident and maintenance record, so you know exactly what you are renting before you call.",
+    "browse": "Browse cars",
+    "consult": "Free consultation",
+    "panel": "On record for every car",
+    "points": ["Insurance history", "Panel repair and replacement", "Accident history", "Maintenance record"]
   },
+  "find": { "title": "Find a car" },
   "filters": {
     "search": "Search",
     "searchPlaceholder": "Brand or model, e.g. Genesis, Carnival",
@@ -21,8 +27,28 @@
   "maxFee": { "300000": "Up to ₩300,000", "400000": "Up to ₩400,000", "500000": "Up to ₩500,000", "700000": "Up to ₩700,000" },
   "sort": { "fee-asc": "Fee: low to high", "fee-desc": "Fee: high to low", "year-desc": "Newest first", "km-asc": "Lowest mileage" },
   "status": { "available": "Available", "rented": "Rented", "maintenance": "In maintenance" },
-  "card": { "perMonth": "₩{price} / month", "km": "{km} km", "location": "Location" },
-  "results": { "count": "Results: {count}", "empty": "No cars match your search." },
+  "card": {
+    "perMonth": "month",
+    "km": "{km} km",
+    "noAccident": "No accidents",
+    "accident": "{n} accident record",
+    "panel": "{n} panel repair or replacement"
+  },
+  "results": { "title": "Our cars", "count": "Results: {count}", "empty": "No cars match your search." },
+  "record": {
+    "title": "See the full record before you call",
+    "body": "Each car carries a dated list of what happened to it: who used it, what was repaired, which panels were replaced and what the insurance record shows.",
+    "sample": "Sample vehicle record",
+    "cost": "Cost",
+    "types": { "usage": "Usage", "insurance": "Insurance", "repair": "Repair", "panel": "Panel", "accident": "Accident" },
+    "none": "No entries"
+  },
+  "footer": {
+    "address": "7-dong 201, 76 Yutongdanji 1-ro, Gangseo-gu, Busan 46721",
+    "phone": "Main line",
+    "admin": "Admin",
+    "rights": "All rights reserved."
+  },
   "admin": {
     "title": "Fleet overview",
     "total": "Total cars",

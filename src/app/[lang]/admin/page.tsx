@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { getDictionary, hasLocale } from "@/i18n/dictionaries";
 import { getCars } from "@/lib/data";
@@ -9,19 +10,26 @@ export default async function AdminPage({ params }: PageProps<"/[lang]/admin">) 
   const dict = getDictionary(lang);
   const cars = await getCars();
   const count = (s: keyof typeof dict.status) => cars.filter((c) => c.status === s).length;
+  const stats = [
+    [dict.admin.total, cars.length],
+    ...(["available", "rented", "maintenance"] as const).map((s) => [dict.status[s], count(s)] as const),
+  ];
   return (
     <>
       <SiteHeader lang={lang} dict={dict} />
-      <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-8">
-        <h1 className="text-2xl font-bold">{dict.admin.title}</h1>
+      <main className="mx-auto w-full max-w-7xl flex-1 px-4 py-10">
+        <h1 className="text-3xl font-extrabold tracking-tight text-brand-ink">{dict.admin.title}</h1>
         <dl className="mt-6 grid gap-4 sm:grid-cols-4">
-          <div className="rounded-xl border p-4"><dt className="text-sm text-muted-foreground">{dict.admin.total}</dt><dd className="text-2xl font-bold">{cars.length}</dd></div>
-          {(["available", "rented", "maintenance"] as const).map((s) => (
-            <div key={s} className="rounded-xl border p-4"><dt className="text-sm text-muted-foreground">{dict.status[s]}</dt><dd className="text-2xl font-bold">{count(s)}</dd></div>
+          {stats.map(([label, value]) => (
+            <div key={label} className="rounded-lg border bg-card p-5">
+              <dt className="text-sm font-medium text-muted-foreground">{label}</dt>
+              <dd className="font-display tnum text-4xl font-bold text-primary">{value}</dd>
+            </div>
           ))}
         </dl>
         <p className="mt-8 text-muted-foreground">{dict.admin.placeholder}</p>
       </main>
+      <SiteFooter lang={lang} dict={dict} />
     </>
   );
 }

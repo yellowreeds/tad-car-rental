@@ -1,10 +1,16 @@
 {
-  "siteName": "카렌탈",
-  "nav": { "cars": "차량", "admin": "관리자" },
+  "brand": { "mark": "TAD", "name": "탑오토다이렉트" },
+  "nav": { "cars": "차량", "record": "차량 이력" },
+  "cta": { "consult": "상담신청", "call": "1522-6373" },
   "hero": {
-    "title": "나에게 맞는 차량을 찾아보세요",
-    "subtitle": "브랜드, 모델, 연료, 가격으로 검색하세요. 모든 차량의 이력을 확인할 수 있습니다."
+    "title": "이력까지 투명하게 보여주는 장기렌트",
+    "subtitle": "모든 차량의 보험·판금·사고·정비 이력을 함께 공개합니다. 문의하기 전에 어떤 차인지 정확히 확인하세요.",
+    "browse": "차량 보기",
+    "consult": "무료 상담",
+    "panel": "모든 차량에 기록된 정보",
+    "points": ["보험이력", "판금·교환 이력", "사고이력", "정비이력"]
   },
+  "find": { "title": "차량 찾기" },
   "filters": {
     "search": "검색",
     "searchPlaceholder": "브랜드 또는 모델 (예: 제네시스, 카니발)",
@@ -21,8 +27,28 @@
   "maxFee": { "300000": "30만 원 이하", "400000": "40만 원 이하", "500000": "50만 원 이하", "700000": "70만 원 이하" },
   "sort": { "fee-asc": "대여료 낮은순", "fee-desc": "대여료 높은순", "year-desc": "최신 연식순", "km-asc": "주행거리 짧은순" },
   "status": { "available": "대여 가능", "rented": "대여중", "maintenance": "정비중" },
-  "card": { "perMonth": "월 {price}원", "km": "{km}km", "location": "차량 위치" },
-  "results": { "count": "총 {count}대", "empty": "조건에 맞는 차량이 없습니다." },
+  "card": {
+    "perMonth": "월",
+    "km": "{km}km",
+    "noAccident": "무사고",
+    "accident": "사고 {n}건",
+    "panel": "판금·교환 {n}건"
+  },
+  "results": { "title": "전체 차량", "count": "총 {count}대", "empty": "조건에 맞는 차량이 없습니다." },
+  "record": {
+    "title": "문의하기 전에 차량 이력을 확인하세요",
+    "body": "모든 차량에 누가 썼는지, 무엇을 수리했는지, 어느 패널을 교환했는지, 보험 기록은 어떤지를 날짜순으로 정리해 둡니다.",
+    "sample": "차량 이력 샘플",
+    "cost": "비용",
+    "types": { "usage": "이용", "insurance": "보험", "repair": "정비", "panel": "판금·교환", "accident": "사고" },
+    "none": "기록 없음"
+  },
+  "footer": {
+    "address": "부산광역시 강서구 유통단지1로 76, 7동 201호 (우)46721",
+    "phone": "대표번호",
+    "admin": "관리자",
+    "rights": "모든 권리 보유."
+  },
   "admin": {
     "title": "차량 현황",
     "total": "전체 차량",

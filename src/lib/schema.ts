@@ -1,14 +1,14 @@
 import { z } from "zod";
 
+const localized = z.object({ ko: z.string(), en: z.string() });
+
 export const historyEventSchema = z.object({
   date: z.string(),
   type: z.enum(["usage", "insurance", "repair", "panel", "accident"]),
-  description: z.string(),
+  description: localized,
   costKrw: z.number().optional(),
   parts: z.array(z.string()).optional(),
 });
-
-const localized = z.object({ ko: z.string(), en: z.string() });
 
 export const carSchema = z.object({
   id: z.string(),
@@ -21,6 +21,7 @@ export const carSchema = z.object({
   fuel: z.enum(["gasoline", "diesel", "lpg", "hybrid", "electric"]),
   bodyType: z.enum(["compact", "sedan", "suv", "van", "truck"]),
   color: localized,
+  colorHex: z.string().regex(/^#[0-9a-f]{6}$/i),
   priceNewKrw: z.number(),
   monthlyFeeKrw: z.number(),
   status: z.enum(["available", "rented", "maintenance"]),
