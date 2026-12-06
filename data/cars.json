@@ -1,0 +1,79 @@
+[
+  {
+    "id": "c001",
+    "plate": "175하4859",
+    "brand": "제네시스",
+    "model": "G80 (RG3)",
+    "trim": "가솔린 3.5 터보",
+    "year": 2024,
+    "mileageKm": 46738,
+    "fuel": "gasoline",
+    "bodyType": "sedan",
+    "color": "블랙",
+    "priceNewKrw": 70880000,
+    "monthlyFeeKrw": 651860,
+    "status": "available",
+    "location": { "region": "서울", "lat": 37.5219, "lng": 126.9245 },
+    "history": [
+      { "date": "2023-06-05", "type": "usage", "description": "장기렌트 (법인)" },
+      { "date": "2025-02-13", "type": "panel", "costKrw": 2311742, "description": "프런트 범퍼 교환", "parts": ["라디에이터그릴", "프런트범퍼커버", "프런트범퍼레일"] },
+      { "date": "2026-04-03", "type": "repair", "costKrw": 350888, "description": "재렌트 상품화 정비" }
+    ]
+  },
+  {
+    "id": "c002",
+    "plate": "192호3599",
+    "brand": "쉐보레",
+    "model": "트레일블레이저",
+    "trim": "1.35 가솔린 프리미어",
+    "year": 2022,
+    "mileageKm": 61554,
+    "fuel": "gasoline",
+    "bodyType": "suv",
+    "color": "흰색",
+    "priceNewKrw": 27370000,
+    "monthlyFeeKrw": 252000,
+    "status": "rented",
+    "location": { "region": "부산", "lat": 35.1796, "lng": 129.0756 },
+    "history": [
+      { "date": "2024-08-20", "type": "panel", "costKrw": 540000, "description": "도어 판금 2건", "parts": ["프런트도어", "리어도어"] },
+      { "date": "2025-11-02", "type": "insurance", "description": "내차피해 없음, 침수 없음, 소유자 변경 없음" }
+    ]
+  },
+  {
+    "id": "c003",
+    "plate": "310하7712",
+    "brand": "기아",
+    "model": "더 뉴 카니발",
+    "trim": "하이브리드 1.6 터보 9인승",
+    "year": 2025,
+    "mileageKm": 12040,
+    "fuel": "hybrid",
+    "bodyType": "van",
+    "color": "화이트 펄",
+    "priceNewKrw": 41410000,
+    "monthlyFeeKrw": 460240,
+    "status": "maintenance",
+    "location": { "region": "인천", "lat": 37.4563, "lng": 126.7052 },
+    "history": []
+  },
+  {
+    "id": "c004",
+    "plate": "88바2041",
+    "brand": "현대",
+    "model": "아반떼 CN8",
+    "trim": "하이브리드 1.6 모던",
+    "year": 2024,
+    "mileageKm": 30210,
+    "fuel": "hybrid",
+    "bodyType": "sedan",
+    "color": "세라믹 실버",
+    "priceNewKrw": 26300000,
+    "monthlyFeeKrw": 385660,
+    "status": "available",
+    "location": { "region": "대전", "lat": 36.3504, "lng": 127.3845 },
+    "history": [
+      { "date": "2025-05-14", "type": "accident", "costKrw": 880000, "description": "후방 추돌 경미, 리어범퍼 수리", "parts": ["리어범퍼"] }
+    ]
+  }
+]
