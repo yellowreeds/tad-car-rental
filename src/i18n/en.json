@@ -1,0 +1,32 @@
+{
+  "siteName": "Car Rental",
+  "nav": { "cars": "Cars", "admin": "Admin" },
+  "hero": {
+    "title": "Find your next car",
+    "subtitle": "Search by brand, model, fuel and price. Every car shows its full history."
+  },
+  "filters": {
+    "search": "Search",
+    "searchPlaceholder": "Brand or model, e.g. Genesis, Carnival",
+    "fuel": "Fuel",
+    "bodyType": "Body type",
+    "maxFee": "Monthly fee",
+    "sort": "Sort",
+    "all": "All",
+    "apply": "Search",
+    "reset": "Reset"
+  },
+  "fuel": { "gasoline": "Gasoline", "diesel": "Diesel", "lpg": "LPG", "hybrid": "Hybrid", "electric": "Electric" },
+  "bodyType": { "compact": "Compact", "sedan": "Sedan", "suv": "SUV", "van": "Van / RV", "truck": "Truck" },
+  "maxFee": { "300000": "Up to ₩300,000", "400000": "Up to ₩400,000", "500000": "Up to ₩500,000", "700000": "Up to ₩700,000" },
+  "sort": { "fee-asc": "Fee: low to high", "fee-desc": "Fee: high to low", "year-desc": "Newest first", "km-asc": "Lowest mileage" },
+  "status": { "available": "Available", "rented": "Rented", "maintenance": "In maintenance" },
+  "card": { "perMonth": "₩{price} / month", "km": "{km} km", "location": "Location" },
+  "results": { "count": "Results: {count}", "empty": "No cars match your search." },
+  "admin": {
+    "title": "Fleet overview",
+    "total": "Total cars",
+    "placeholder": "Fleet table, stats and map are coming next."
+  },
+  "language": "한국어"
+}
