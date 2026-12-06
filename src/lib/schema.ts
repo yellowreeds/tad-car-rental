@@ -7,7 +7,7 @@ export const historyEventSchema = z.object({
   type: z.enum(["usage", "insurance", "repair", "panel", "accident"]),
   description: localized,
   costKrw: z.number().optional(),
-  parts: z.array(z.string()).optional(),
+  parts: z.array(localized).optional(),
 });
 
 export const carSchema = z.object({

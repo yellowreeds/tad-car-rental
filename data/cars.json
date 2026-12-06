@@ -51,9 +51,18 @@
           "en": "Front bumper replaced"
         },
         "parts": [
-          "라디에이터그릴",
-          "프런트범퍼커버",
-          "프런트범퍼레일"
+          {
+            "ko": "라디에이터그릴",
+            "en": "Radiator grille"
+          },
+          {
+            "ko": "프런트범퍼커버",
+            "en": "Front bumper cover"
+          },
+          {
+            "ko": "프런트범퍼레일",
+            "en": "Front bumper rail"
+          }
         ]
       },
       {
@@ -112,8 +121,14 @@
           "en": "Door panel repair (2 panels)"
         },
         "parts": [
-          "프런트도어",
-          "리어도어"
+          {
+            "ko": "프런트도어",
+            "en": "Front door"
+          },
+          {
+            "ko": "리어도어",
+            "en": "Rear door"
+          }
         ]
       },
       {
@@ -208,7 +223,10 @@
           "en": "Minor rear collision, rear bumper repaired"
         },
         "parts": [
-          "리어범퍼"
+          {
+            "ko": "리어범퍼",
+            "en": "Rear bumper"
+          }
         ]
       }
     ],
@@ -416,8 +434,14 @@
           "en": "Scheduled service, consumables replaced"
         },
         "parts": [
-          "브레이크 패드",
-          "에어컨 필터"
+          {
+            "ko": "브레이크 패드",
+            "en": "Brake pads"
+          },
+          {
+            "ko": "에어컨 필터",
+            "en": "A/C filter"
+          }
         ]
       }
     ]
@@ -467,7 +491,10 @@
           "en": "Passenger door panel repair (1 panel)"
         },
         "parts": [
-          "프런트도어"
+          {
+            "ko": "프런트도어",
+            "en": "Front door"
+          }
         ]
       }
     ]
@@ -554,7 +581,10 @@
           "en": "Cargo door replaced"
         },
         "parts": [
-          "적재함 도어"
+          {
+            "ko": "적재함 도어",
+            "en": "Cargo door"
+          }
         ]
       }
     ]

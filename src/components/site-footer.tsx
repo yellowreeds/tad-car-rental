@@ -4,7 +4,7 @@ import { LogoMark } from "./logo";
 
 export function SiteFooter({ lang, dict }: { lang: Locale; dict: Dictionary }) {
   return (
-    <footer className="bg-brand-deep text-white">
+    <footer className="on-dark bg-brand-deep text-white">
       <div className="mx-auto grid max-w-7xl gap-8 px-4 py-12 md:grid-cols-[1fr_auto]">
         <div className="space-y-4">
           <LogoMark light className="h-8" />
@@ -13,7 +13,7 @@ export function SiteFooter({ lang, dict }: { lang: Locale; dict: Dictionary }) {
         </div>
         <div className="space-y-2 md:text-right">
           <p className="text-sm text-white/80">{dict.footer.phone}</p>
-          <a href="tel:15226373" className="font-display tnum text-3xl font-bold hover:underline">1522-6373</a>
+          <a href="tel:15226373" className="tnum text-3xl font-bold tracking-tight hover:underline">1522-6373</a>
         </div>
       </div>
       <div className="border-t border-white/15">

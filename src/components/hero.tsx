@@ -1,64 +1,41 @@
 import Link from "next/link";
-import { CarFront, TriangleAlert, ShieldCheck, Wrench } from "lucide-react";
-import type { Dictionary, Locale } from "@/i18n/dictionaries";
+import { CarFront, ShieldCheck, TriangleAlert, Wrench } from "lucide-react";
+import { fill, type Dictionary, type Locale } from "@/i18n/dictionaries";
 import { CarArt } from "./car-art";
 
 const icons = [ShieldCheck, CarFront, TriangleAlert, Wrench];
 
-// The company card as a layout: cream half, royal-blue half, magenta ribbon of icon discs between.
-function Ribbon({ className }: { className: string }) {
-  return (
-    <div aria-hidden className={`bg-brand-magenta text-white ${className}`}>
-      {icons.map((Icon, i) => (
-        <span key={i} className="flex size-11 items-center justify-center rounded-full border-2 border-white/80">
-          <Icon className="size-5" />
-        </span>
-      ))}
-    </div>
-  );
-}
-
-export function Hero({ lang, dict }: { lang: Locale; dict: Dictionary }) {
+// One Apple-style opening: the words, then the car drives in, with the card's magenta ribbon under it.
+export function Hero({ lang, dict, count }: { lang: Locale; dict: Dictionary; count: number }) {
   const h = dict.hero;
   return (
-    <section className="relative grid lg:grid-cols-2">
-      <div className="bg-background px-4 pb-16 pt-12 lg:pb-28 lg:pt-20 lg:pl-[max(1rem,calc((100vw-80rem)/2+1rem))] lg:pr-24">
-        <h1 className="rise max-w-xl text-balance text-4xl font-extrabold leading-[1.15] tracking-tight text-brand-ink sm:text-5xl">
-          {h.title}
-        </h1>
-        <p className="rise mt-5 max-w-lg text-lg leading-relaxed text-muted-foreground [animation-delay:80ms]">{h.subtitle}</p>
-        <div className="rise mt-8 flex flex-wrap gap-3 [animation-delay:160ms]">
-          <Link
-            href={`/${lang}#cars`}
-            className="flex h-12 items-center rounded-md bg-primary px-7 font-semibold text-primary-foreground transition-colors hover:bg-brand-deep"
-          >
-            {h.browse}
-          </Link>
-          <a
-            href="tel:15226373"
-            className="flex h-12 items-center rounded-md border-2 border-brand-magenta px-7 font-semibold text-brand-magenta transition-colors hover:bg-brand-magenta hover:text-white"
-          >
-            {h.consult}
-          </a>
+    <section className="relative isolate flex min-h-[calc(100svh-3.5rem)] flex-col justify-between overflow-clip bg-background text-center">
+      <div className="mx-auto max-w-4xl px-4 pt-16 sm:pt-24">
+        <h1 className="t-display rise text-brand-ink">{h.title}</h1>
+        <p className="t-lead rise mx-auto mt-6 max-w-2xl text-brand-ink/75 [animation-delay:120ms]">{fill(h.subtitle, { count })}</p>
+        <div className="rise mt-8 flex flex-wrap items-center justify-center gap-x-8 gap-y-4 [animation-delay:240ms]">
+          <a href="tel:15226373" className="btn">{dict.cta.consult}</a>
+          <Link href={`/${lang}#cars`} className="link-arrow">{h.browse}</Link>
         </div>
       </div>
 
-      <Ribbon className="ribbon-cut flex items-center justify-around gap-4 px-4 py-5 lg:hidden" />
-
-      <div className="bg-brand-blue px-4 py-12 text-white lg:py-20 lg:pl-24 lg:pr-[max(1rem,calc((100vw-80rem)/2+1rem))]">
-        <CarArt car={{ bodyType: "sedan", colorHex: "#f6f3ea" }} className="rise mx-auto w-full max-w-lg drop-shadow-2xl" />
-        <p className="mt-6 text-sm font-semibold text-white/80">{h.panel}</p>
-        <ul className="mt-3 grid gap-x-6 gap-y-2 sm:grid-cols-2">
-          {h.points.map((p) => (
-            <li key={p} className="flex items-center gap-2 font-medium">
-              <span aria-hidden className="size-2 rounded-sm bg-brand-magenta" />
-              {p}
-            </li>
-          ))}
+      <div className="relative mt-10">
+        <div aria-hidden className="absolute inset-x-0 top-1/3 -z-10 mx-auto h-2/3 max-w-3xl rounded-full bg-brand-sky/15 blur-3xl" />
+        <div className="hero-car">
+          <CarArt car={{ bodyType: "sedan", colorHex: "#2432a3" }} reflect className="drive-in mx-auto w-full max-w-4xl px-4" />
+        </div>
+        <ul className="mx-auto -mt-10 grid max-w-4xl grid-cols-2 justify-items-start gap-x-6 gap-y-3 bg-brand-magenta px-8 py-5 text-sm font-semibold text-white [clip-path:polygon(28px_0,100%_0,calc(100%-28px)_100%,0_100%)] sm:flex sm:flex-nowrap sm:items-center sm:justify-center sm:gap-x-8 sm:px-10 sm:py-4">
+          {h.points.map((p, i) => {
+            const Icon = icons[i];
+            return (
+              <li key={p} className="flex items-center gap-2">
+                <Icon className="size-4" aria-hidden />
+                {p}
+              </li>
+            );
+          })}
         </ul>
       </div>
-
-      <Ribbon className="absolute left-1/2 top-14 bottom-14 hidden w-[84px] -translate-x-1/2 flex-col items-center justify-around [clip-path:polygon(0_0,100%_52px,100%_calc(100%-52px),0_100%)] lg:flex" />
     </section>
   );
 }

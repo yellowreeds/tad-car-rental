@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Chakra_Petch, Noto_Sans_KR } from "next/font/google";
-import { getDictionary, hasLocale, locales } from "@/i18n/dictionaries";
+import { Inter, Noto_Sans_KR } from "next/font/google";
+import { fill, getDictionary, hasLocale, locales } from "@/i18n/dictionaries";
 import "../globals.css";
 
-const body = Noto_Sans_KR({ subsets: ["latin"], variable: "--font-body", display: "swap" });
-// Squared, technical numerals close to the lettering on the company card.
-const display = Chakra_Petch({ subsets: ["latin"], weight: ["500", "600", "700"], variable: "--font-display-face", display: "swap" });
+// Apple devices use their own system fonts first; these two cover everyone else.
+const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
+const kr = Noto_Sans_KR({ subsets: ["latin"], variable: "--font-kr", display: "swap" });
 
 export function generateStaticParams() {
   return locales.map((lang) => ({ lang }));
@@ -16,15 +16,22 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
   const { lang } = await params;
   if (!hasLocale(lang)) return {};
   const dict = getDictionary(lang);
-  return { title: `TAD ${dict.brand.name}`, description: dict.hero.subtitle };
+  const title = `TAD ${dict.brand.name}`;
+  const description = fill(dict.hero.subtitle, { count: 12 });
+  return { title, description, openGraph: { title, description, locale: lang === "ko" ? "ko_KR" : "en_US", type: "website" } };
 }
 
 export default async function RootLayout({ children, params }: LayoutProps<"/[lang]">) {
   const { lang } = await params;
   if (!hasLocale(lang)) notFound();
   return (
-    <html lang={lang} className={`${body.variable} ${display.variable} h-full antialiased`}>
-      <body className="min-h-full flex flex-col font-sans">{children}</body>
+    <html lang={lang} className={`${inter.variable} ${kr.variable} h-full antialiased`}>
+      <body className="min-h-full flex flex-col font-sans">
+        <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-white focus:px-4 focus:py-2 focus:font-semibold">
+          {lang === "ko" ? "본문으로 건너뛰기" : "Skip to content"}
+        </a>
+        {children}
+      </body>
     </html>
   );
 }

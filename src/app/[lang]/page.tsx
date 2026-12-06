@@ -15,12 +15,12 @@ async function Browse({ lang, dict, searchParams }: { lang: Locale; dict: Dictio
   const cars = await getCars(filters);
   return (
     <>
+      <div id="cars" className="mb-8 flex scroll-mt-20 items-end justify-between gap-4">
+        <h2 className="t-section text-brand-ink">{dict.results.title}</h2>
+        <p className="text-sm font-medium text-brand-ink/65">{fill(dict.results.count, { count: cars.length })}</p>
+      </div>
       <CarFilters lang={lang} dict={dict} values={filters} />
-      <section id="cars" className="scroll-mt-20 pt-14">
-        <div className="mb-6 flex items-baseline justify-between gap-4">
-          <h2 className="text-2xl font-extrabold tracking-tight text-brand-ink sm:text-3xl">{dict.results.title}</h2>
-          <p className="text-sm font-medium text-muted-foreground">{fill(dict.results.count, { count: cars.length })}</p>
-        </div>
+      <section aria-label={dict.results.title} className="results mt-8">
         {cars.length ? (
           <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {cars.map((c) => (
@@ -28,7 +28,7 @@ async function Browse({ lang, dict, searchParams }: { lang: Locale; dict: Dictio
             ))}
           </ul>
         ) : (
-          <p className="rounded-lg border border-dashed border-input p-12 text-center text-muted-foreground">{dict.results.empty}</p>
+          <p className="rounded-[28px] border border-dashed border-input p-12 text-center text-brand-ink/65">{dict.results.empty}</p>
         )}
       </section>
     </>
@@ -40,13 +40,14 @@ export default async function Home({ params, searchParams }: PageProps<"/[lang]"
   if (!hasLocale(lang)) notFound();
   const dict = getDictionary(lang);
   const sample = await getCar("c001");
+  const count = (await getCars()).length;
   return (
     <>
       <SiteHeader lang={lang} dict={dict} />
-      <main className="flex-1">
-        <Hero lang={lang} dict={dict} />
-        <div className="relative z-10 mx-auto -mt-10 max-w-7xl px-4 pb-20">
-          <Suspense fallback={<div className="h-56 animate-pulse rounded-lg bg-muted" />}>
+      <main id="main" className="flex-1">
+        <Hero lang={lang} dict={dict} count={count} />
+        <div className="mx-auto max-w-7xl px-4 py-24">
+          <Suspense fallback={<div className="h-56 animate-pulse rounded-[28px] bg-muted" />}>
             <Browse lang={lang} dict={dict} searchParams={searchParams} />
           </Suspense>
         </div>
