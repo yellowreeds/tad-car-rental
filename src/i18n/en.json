@@ -430,14 +430,20 @@
   "picker": {
     "title": "From the car you want to a quote, fast",
     "category": "Type of car",
-    "origin": "Domestic or imported",
+    "origin": "Origin",
     "brandPrompt": "Choose the brand you are looking for.",
     "commercialTile": "Commercial vehicles",
     "fuel": "Fuel",
     "kind": "Type",
     "models": "Choose a model.",
     "viewAll": "See all results",
-    "none": "No matching vehicles yet. Please call us."
+    "none": "No matching vehicles yet. Please call us.",
+    "stepsLabel": "Steps",
+    "steps": [
+      "Choose",
+      "Pick a model",
+      "Get a quote"
+    ]
   },
   "error": {
     "title": "Something went wrong",
