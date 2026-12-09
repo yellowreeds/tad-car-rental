@@ -19,10 +19,7 @@ export function SiteFooter({ lang, dict }: { lang: Locale; dict: Dictionary }) {
       <div className="border-t border-white/15">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 px-4 py-4 text-xs text-white/70">
           <p>© TAD {dict.brand.name}. {dict.footer.rights}</p>
-          <span className="flex gap-5">
-            <Link href={`/${lang}/credits`} className="hover:text-white">{dict.footer.credits}</Link>
-            <Link href={`/${lang}/admin`} className="hover:text-white">{dict.footer.admin}</Link>
-          </span>
+          <Link href={`/${lang}/credits`} className="hover:text-white">{dict.footer.credits}</Link>
         </div>
       </div>
     </footer>

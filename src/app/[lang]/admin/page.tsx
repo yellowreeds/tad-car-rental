@@ -1,8 +1,12 @@
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { getDictionary, hasLocale } from "@/i18n/dictionaries";
 import { getCars, getCommercials } from "@/lib/data";
+
+// No login yet: keep it out of search results and off the public pages until it has one.
+export const metadata: Metadata = { robots: { index: false, follow: false } };
 
 export default async function AdminPage({ params }: PageProps<"/[lang]/admin">) {
   const { lang } = await params;

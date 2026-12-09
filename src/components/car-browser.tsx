@@ -84,7 +84,7 @@ export function CarBrowser({ lang, dict, category, values, brands, count, childr
       className="grid items-start gap-6 lg:grid-cols-[16.5rem_1fr] lg:gap-8"
     >
       <input type="hidden" name="category" value={category} />
-      <aside className="lg:sticky lg:top-20">
+      <aside className="lg:sticky lg:top-20 lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto">
         <button
           type="button"
           aria-expanded={open}
