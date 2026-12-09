@@ -61,6 +61,11 @@ export async function getSimilarCars(car: Car, limit = 4): Promise<Car[]> {
 export async function getModel(id: string) {
   return allModels.find((m) => m.id === id);
 }
+// Other models, closest first: same body type, same fuel, same brand.
+export async function getSimilarModels(model: NewModel, limit = 4) {
+  const score = (m: NewModel) => (m.bodyType === model.bodyType ? 2 : 0) + (m.fuel === model.fuel ? 1 : 0) + (m.brand.en === model.brand.en ? 1 : 0);
+  return allModels.filter((m) => m.id !== model.id).sort((a, b) => score(b) - score(a)).slice(0, limit);
+}
 export async function getCommercial(id: string) {
   return allCommercial.find((v) => v.id === id);
 }

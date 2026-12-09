@@ -79,22 +79,28 @@ export function Options({ car, lang, dict }: P) {
           );
         })}
       </ul>
-      {car.packages.length > 0 && (
-        <div className="mt-6">
-          <h3 className="mb-2 font-bold text-brand-ink">{fill(dict.detail.packagesTitle, { amount: car.packages.reduce((t, p) => t + p.priceKrw, 0).toLocaleString(lang) })}</h3>
-          <ul className="divide-y divide-border rounded-md border border-border">
-            {car.packages.map((p) => (
-              <li key={p.en} className="flex justify-between gap-4 px-4 py-3 text-sm"><span>{p[lang]}</span><span className="tnum font-semibold">₩{p.priceKrw.toLocaleString(lang)}</span></li>
-            ))}
-          </ul>
-        </div>
-      )}
+      <Packages packages={car.packages} lang={lang} dict={dict} />
     </Section>
   );
 }
 
+// Paid add-on packages with their total. Renders nothing when there are none.
+export function Packages({ packages, lang, dict }: { packages: Car["packages"]; lang: Locale; dict: Dictionary }) {
+  if (!packages.length) return null;
+  return (
+    <div className="mt-6 first:mt-0">
+      <h3 className="mb-2 font-bold text-brand-ink">{fill(dict.detail.packagesTitle, { amount: packages.reduce((t, p) => t + p.priceKrw, 0).toLocaleString(lang) })}</h3>
+      <ul className="divide-y divide-border rounded-md border border-border">
+        {packages.map((p) => (
+          <li key={p.en} className="flex justify-between gap-4 px-4 py-3 text-sm"><span>{p[lang]}</span><span className="tnum font-semibold">₩{p.priceKrw.toLocaleString(lang)}</span></li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
 // Amazoncar's spec sheet: the model's standard equipment, group by group.
-export function SpecSheet({ car, lang, dict }: P) {
+export function SpecSheet({ car, lang, dict }: { car: Pick<Car, "specSheet">; lang: Locale; dict: Dictionary }) {
   const s = dict.detail.specSheet;
   return (
     <Section id="spec" title={s.title}>

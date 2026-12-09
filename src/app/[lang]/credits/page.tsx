@@ -2,13 +2,13 @@ import { notFound } from "next/navigation";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { getDictionary, hasLocale } from "@/i18n/dictionaries";
-import { getCars } from "@/lib/data";
+import { getCars, getCommercials, getModels } from "@/lib/data";
 
 export default async function CreditsPage({ params }: PageProps<"/[lang]/credits">) {
   const { lang } = await params;
   if (!hasLocale(lang)) notFound();
   const dict = getDictionary(lang);
-  const cars = (await getCars()).filter((c) => c.photo);
+  const cars = [...(await getCars()), ...(await getModels()), ...(await getCommercials())].filter((c) => c.photo);
   return (
     <>
       <SiteHeader lang={lang} dict={dict} />

@@ -250,7 +250,14 @@
       "inspection": "Panels that the inspection found repaired or replaced. Repairs are sheet-metal work; replaced means a new panel.",
       "insurance": "Claims filed with insurers. Incidents that were never claimed are not shown."
     },
-    "listedFee": "36 months · 10,000 km a year"
+    "listedFee": "36 months · 10,000 km a year",
+    "model": {
+      "trim": "Trim",
+      "listedFee": "{trim} · 36 months · 10,000 km a year",
+      "note": "A quote for a new car that has not been delivered yet, so there is no inspection or insurance history.",
+      "deliveryNote": "Delivery time depends on the maker.",
+      "similar": "Other new cars"
+    }
   },
   "promo": {
     "title": "Every car's history, in the open",

@@ -9,7 +9,7 @@ const won = (v: number, lang: string) => `₩${v.toLocaleString(lang)}`;
 
 // Amazoncar's sticky right-hand panel: rent/lease, the fee for every period, and "check quote".
 export function QuotePanel() {
-  const { car, lang, dict, input, set, result, setOpen } = useQuote();
+  const { item, lang, dict, input, set, result, setOpen } = useQuote();
   const q = dict.quote;
   return (
     <div className="rounded-lg border border-border bg-card">
@@ -30,7 +30,7 @@ export function QuotePanel() {
                     <input type="radio" name="panel-term" checked={input.termMonths === t} onChange={() => set({ termMonths: t })} className="peer sr-only" />
                     <span className="tnum flex items-center justify-between rounded-md border border-input px-4 py-3 transition-colors hover:border-brand-blue peer-checked:border-brand-blue peer-checked:bg-secondary peer-checked:font-bold peer-checked:[&>span:last-child]:text-primary peer-focus-visible:outline-3 peer-focus-visible:outline-brand-sky">
                       <span>{fill(q.months, { n: t })}</span>
-                      <span>{won(quote(car, { ...input, termMonths: t }).monthlyKrw, lang)}</span>
+                      <span>{won(quote(item, { ...input, termMonths: t }).monthlyKrw, lang)}</span>
                     </span>
                   </label>
                 </li>

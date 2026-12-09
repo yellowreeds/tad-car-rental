@@ -1,9 +1,8 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { clampKm, defaultInput, quote } from "./quote.ts";
-import type { Car } from "./schema.ts";
 
-const car = { monthlyFeeKrw: 500000, priceNewKrw: 40_000_000, year: 2024, location: { region: { en: "Seoul" } } } as unknown as Car;
+const car = { monthlyFeeKrw: 500000, priceNewKrw: 40_000_000, year: 2024, region: "seoul" as const };
 
 test("default conditions give the listed monthly fee", () => {
   assert.equal(quote(car, defaultInput(car)).monthlyKrw, 500000);

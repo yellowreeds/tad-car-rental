@@ -44,10 +44,14 @@ const REGION_OF: Record<string, RegionId> = {
 
 export const regionOf = (car: Car): RegionId => REGION_OF[car.location.region.en] ?? "seoul";
 
-// What the car's listed monthly fee stands for.
-export const defaultInput = (car: Car): QuoteInput => ({
+// Anything that can be quoted: a fleet car, or one trim of a new-car model. `monthlyFeeKrw` is the fee under the default conditions.
+export type Quotable = { priceNewKrw: number; monthlyFeeKrw: number; year: number; region: RegionId };
+export const quotableCar = (car: Car): Quotable => ({ priceNewKrw: car.priceNewKrw, monthlyFeeKrw: car.monthlyFeeKrw, year: car.year, region: regionOf(car) });
+
+// What the listed monthly fee stands for.
+export const defaultInput = (car: Quotable): QuoteInput => ({
   product: "rent", termMonths: 36, yearlyKm: KM_MIN, depositPct: 0, prepayPct: 0,
-  driverAge: 26, liabilityEok: 1, deductibleMan: 30, maintenance: "none", region: regionOf(car),
+  driverAge: 26, liabilityEok: 1, deductibleMan: 30, maintenance: "none", region: car.region,
 });
 
 // Untrusted number from the "enter your own" box: whole thousands inside the allowed range.
@@ -55,14 +59,14 @@ export const clampKm = (v: number) => (Number.isFinite(v) ? Math.min(KM_MAX, Mat
 
 const round = (v: number, step: number) => Math.round(v / step) * step;
 
-export function quote(car: Car, i: QuoteInput) {
+export function quote(car: Quotable, i: QuoteInput) {
   const depositKrw = round((car.priceNewKrw * i.depositPct) / 100, 1000);
   const prepaymentKrw = round((car.priceNewKrw * i.prepayPct) / 100, 1000);
   let m = car.monthlyFeeKrw * TERM_FACTOR[i.termMonths] * (i.product === "lease" ? LEASE_FACTOR : 1);
   m *= 1 + 0.04 * ((clampKm(i.yearlyKm) - KM_MIN) / 5000);
   m *= AGE_FACTOR[i.driverAge];
   m += LIABILITY_ADD[i.liabilityEok] + DEDUCTIBLE_ADD[i.deductibleMan] + MAINTENANCE_ADD[i.maintenance];
-  if (i.region !== regionOf(car)) m += OTHER_REGION_FEE;
+  if (i.region !== car.region) m += OTHER_REGION_FEE;
   m -= depositKrw * DEPOSIT_RELIEF_PER_KRW + prepaymentKrw / i.termMonths;
   const carAge = Math.max(0, 2026 - car.year);
   const residual = Math.max(0.2, 0.7 - 0.045 * (i.termMonths / 12) - 0.025 * carAge);

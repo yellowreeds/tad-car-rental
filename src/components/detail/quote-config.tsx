@@ -24,15 +24,15 @@ const Bullets = ({ items }: { items: string[] }) => (
 
 // Amazoncar's label-left condition rows. Every control updates the same quote the sticky panel shows.
 export function QuoteConfig() {
-  const { car, lang, dict, terms, input, set } = useQuote();
+  const { item, lang, dict, terms, input, set } = useQuote();
   const q = dict.quote;
   const c = q.config;
   const [own, setOwn] = useState(!(kmOptions as readonly number[]).includes(input.yearlyKm));
   const [ownText, setOwnText] = useState(String(input.yearlyKm));
   const money = (v: number) => `₩${v.toLocaleString(lang)}`;
   const t = (l: { ko: string; en: string }) => l[lang];
-  const fee = (patch: Partial<typeof input>) => quote(car, { ...input, ...patch }).monthlyKrw;
-  const pctOpts = pctOptions.map((p) => ({ value: p, label: `${p}%`, sub: p ? money(Math.round((car.priceNewKrw * p) / 100 / 1000) * 1000) : undefined }));
+  const fee = (patch: Partial<typeof input>) => quote(item, { ...input, ...patch }).monthlyKrw;
+  const pctOpts = pctOptions.map((p) => ({ value: p, label: `${p}%`, sub: p ? money(Math.round((item.priceNewKrw * p) / 100 / 1000) * 1000) : undefined }));
   const commitOwn = () => {
     const km = clampKm(Number(ownText));
     setOwnText(String(km));
