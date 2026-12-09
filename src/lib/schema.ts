@@ -105,7 +105,7 @@ export const commercialSchema = z
     mileageKm: z.number(),
     fuel: carSchema.shape.fuel,
     vehicleType: z.enum(["truck", "tractor", "bus", "special"]),
-    tonnage: z.number(),
+    tonnage: z.number().optional(), // payload in tons; a bus has none
     cargoBox: localized,
     axles: z.number().int(),
     monthlyFeeKrw: z.number().int().optional(),
@@ -157,6 +157,7 @@ export const filtersSchema = z.object({
   status: opt(carSchema.shape.status),
   fuel: opt(carSchema.shape.fuel),
   bodyType: opt(carSchema.shape.bodyType),
+  vehicleType: opt(commercialSchema.shape.vehicleType),
   maxFee: opt(z.enum(feeBands).transform(Number)),
   sort: opt(z.enum(["fee-asc", "fee-desc", "year-desc", "km-asc"])),
 });

@@ -292,5 +292,114 @@
       "lat": 35.1796,
       "lng": 129.0756
     }
+  },
+  {
+    "id": "t009",
+    "plate": "84바2203",
+    "brand": {
+      "ko": "현대",
+      "en": "Hyundai"
+    },
+    "model": {
+      "ko": "포터 II 일렉트릭",
+      "en": "Porter II Electric"
+    },
+    "trim": {
+      "ko": "전기 1톤 장축",
+      "en": "Electric 1t Long"
+    },
+    "year": 2023,
+    "mileageKm": 41000,
+    "fuel": "electric",
+    "vehicleType": "truck",
+    "tonnage": 1,
+    "cargoBox": {
+      "ko": "카고 (장축)",
+      "en": "Cargo (long)"
+    },
+    "axles": 2,
+    "monthlyFeeKrw": 480000,
+    "salePriceKrw": 38000000,
+    "status": "available",
+    "location": {
+      "region": {
+        "ko": "부산",
+        "en": "Busan"
+      },
+      "lat": 35.1796,
+      "lng": 129.0756
+    }
+  },
+  {
+    "id": "t010",
+    "plate": "87아9051",
+    "brand": {
+      "ko": "벤츠",
+      "en": "Mercedes-Benz"
+    },
+    "model": {
+      "ko": "에코닉",
+      "en": "Econic"
+    },
+    "trim": {
+      "ko": "청소차 6x2",
+      "en": "Refuse truck 6x2"
+    },
+    "year": 2020,
+    "mileageKm": 187000,
+    "fuel": "diesel",
+    "vehicleType": "special",
+    "tonnage": 12,
+    "cargoBox": {
+      "ko": "압축 적재함 (청소차)",
+      "en": "Compactor body (refuse truck)"
+    },
+    "axles": 3,
+    "salePriceKrw": 142000000,
+    "status": "available",
+    "location": {
+      "region": {
+        "ko": "양산",
+        "en": "Yangsan"
+      },
+      "lat": 35.335,
+      "lng": 129.037
+    }
+  },
+  {
+    "id": "t011",
+    "plate": "70하3318",
+    "brand": {
+      "ko": "현대",
+      "en": "Hyundai"
+    },
+    "model": {
+      "ko": "카운티",
+      "en": "County"
+    },
+    "trim": {
+      "ko": "25인승",
+      "en": "25 seats"
+    },
+    "year": 2021,
+    "mileageKm": 152000,
+    "fuel": "diesel",
+    "vehicleType": "bus",
+    "cargoBox": {
+      "ko": "승합 (25인승)",
+      "en": "Passenger (25 seats)"
+    },
+    "axles": 2,
+    "monthlyFeeKrw": 1350000,
+    "salePriceKrw": 56000000,
+    "status": "rented",
+    "location": {
+      "region": {
+        "ko": "김해",
+        "en": "Gimhae"
+      },
+      "lat": 35.2285,
+      "lng": 128.8894
+    }
   }
 ]

@@ -608,5 +608,35 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "attribution": "Hyundai Mighty II, Chu (CC BY-SA 3.0), via Wikimedia Commons"
+  },
+  "t009": {
+    "file": "/cars/t009.jpg",
+    "title": "Hyundai Porter",
+    "reference": "Q488820",
+    "source": "https://commons.wikimedia.org/wiki/File:00_hyundai_porter_003.jpg",
+    "author": "Benespit",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Hyundai Porter, Benespit (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "t010": {
+    "file": "/cars/t010.jpg",
+    "title": "Mercedes-Benz Econic",
+    "reference": "Q1805834",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Econic_CU-Strasbourg_151.jpg",
+    "author": "Kevin.B",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Mercedes-Benz Econic, Kevin.B (CC BY-SA 3.0), via Wikimedia Commons"
+  },
+  "t011": {
+    "file": "/cars/t011.jpg",
+    "title": "Hyundai County",
+    "reference": "Q496896",
+    "source": "https://commons.wikimedia.org/wiki/File:Hyundai_County_New_Breeze_Black_Diplomatic_(1).jpg",
+    "author": "Damian B Oh",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Hyundai County, Damian B Oh (CC BY-SA 4.0), via Wikimedia Commons"
   }
 }

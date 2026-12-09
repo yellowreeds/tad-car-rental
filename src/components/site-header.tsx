@@ -2,10 +2,12 @@ import Link from "next/link";
 import { Suspense } from "react";
 import { Phone } from "lucide-react";
 import type { Dictionary, Locale } from "@/i18n/dictionaries";
+import { HeaderNav, MobileMenu, StaticNav } from "./header-nav";
 import { LocaleSwitch } from "./locale-switch";
 import { LogoMark } from "./logo";
 
 export function SiteHeader({ lang, dict }: { lang: Locale; dict: Dictionary }) {
+  const labels = { category: dict.category, record: dict.nav.record, menu: dict.nav.menu };
   return (
     <header className="on-dark sticky top-0 z-40 border-b border-white/15 bg-brand-blue text-white">
       <div className="mx-auto flex h-16 max-w-7xl items-center gap-6 px-4">
@@ -13,12 +15,9 @@ export function SiteHeader({ lang, dict }: { lang: Locale; dict: Dictionary }) {
           <LogoMark light className="h-7" />
           <span className="hidden text-sm font-semibold sm:block">{dict.brand.name}</span>
         </Link>
-        <nav className="ml-2 hidden gap-6 text-[15px] font-semibold md:flex">
-          {(["new", "used", "commercial"] as const).map((c) => (
-            <Link key={c} href={`/${lang}/cars?category=${c}`} className="hover:underline">{dict.category[c]}</Link>
-          ))}
-          <Link href={`/${lang}#record`} className="hover:underline">{dict.nav.record}</Link>
-        </nav>
+        <Suspense fallback={<StaticNav lang={lang} labels={labels} />}>
+          <HeaderNav lang={lang} labels={labels} />
+        </Suspense>
         <div className="ml-auto flex items-center gap-4 text-sm">
           <Suspense fallback={<span className="w-14" />}>
             <LocaleSwitch lang={lang} label={dict.language} />
@@ -28,6 +27,9 @@ export function SiteHeader({ lang, dict }: { lang: Locale; dict: Dictionary }) {
             <span className="tnum">1522-6373</span>
           </a>
           <a href="tel:15226373" className="btn !h-10">{dict.cta.consult}</a>
+          <Suspense fallback={<span className="size-10 md:hidden" />}>
+            <MobileMenu lang={lang} labels={labels} />
+          </Suspense>
         </div>
       </div>
     </header>

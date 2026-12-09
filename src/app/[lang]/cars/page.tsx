@@ -24,24 +24,34 @@ async function Browse({ lang, dict, searchParams }: { lang: Locale; dict: Dictio
       : category === "commercial"
         ? (await getCommercials(filters)).map((v, i) => <CommercialCard key={v.id} vehicle={v} lang={lang} dict={dict} priority={i < 3} />)
         : (await getCars(filters)).map((c, i) => <CarCard key={c.id} car={c} lang={lang} dict={dict} priority={i < 3} />);
+  // The history banner and record sample are about used cars, so only that category shows them.
+  const sample = category === "used" ? await getCar("c001") : undefined;
   return (
     <>
-      <CategoryTabs lang={lang} dict={dict} current={category} />
-      <h1 id="cars" className="mb-5 scroll-mt-24 text-2xl font-extrabold tracking-tight text-brand-ink sm:text-3xl">{title}</h1>
-      <CarBrowser lang={lang} dict={dict} category={category} values={filters} brands={brands} count={cards.length}>
-        <section aria-label={title} className="results">
-          {cards.length ? (
-            <ul className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">{cards}</ul>
-          ) : (
-            <div className="rounded-lg border border-dashed border-input p-12 text-center text-muted-foreground">
-              <p>{dict.results.empty}</p>
-              <p className="mt-2">
-                {dict.results.emptyCall} <a href="tel:15226373" className="tnum font-bold text-primary underline">1522-6373</a>
-              </p>
-            </div>
-          )}
-        </section>
-      </CarBrowser>
+      {sample && (
+        <div className="mx-auto max-w-7xl px-4 pt-6">
+          <PromoBand lang={lang} dict={dict} car={sample} />
+        </div>
+      )}
+      <div className="mx-auto max-w-7xl px-4 pb-16 pt-8">
+        <CategoryTabs lang={lang} dict={dict} current={category} />
+        <h1 id="cars" className="mb-5 scroll-mt-24 text-2xl font-extrabold tracking-tight text-brand-ink sm:text-3xl">{title}</h1>
+        <CarBrowser lang={lang} dict={dict} category={category} values={filters} brands={brands} count={cards.length}>
+          <section aria-label={title} className="results">
+            {cards.length ? (
+              <ul className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">{cards}</ul>
+            ) : (
+              <div className="rounded-lg border border-dashed border-input p-12 text-center text-muted-foreground">
+                <p>{dict.results.empty}</p>
+                <p className="mt-2">
+                  {dict.results.emptyCall} <a href="tel:15226373" className="tnum font-bold text-primary underline">1522-6373</a>
+                </p>
+              </div>
+            )}
+          </section>
+        </CarBrowser>
+      </div>
+      {sample && <RecordShowcase car={sample} lang={lang} dict={dict} />}
     </>
   );
 }
@@ -50,20 +60,13 @@ export default async function CarsPage({ params, searchParams }: PageProps<"/[la
   const { lang } = await params;
   if (!hasLocale(lang)) notFound();
   const dict = getDictionary(lang);
-  const sample = await getCar("c001");
   return (
     <>
       <SiteHeader lang={lang} dict={dict} />
       <main id="main" className="flex-1">
-        <div className="mx-auto max-w-7xl px-4 pt-6">
-          <PromoBand lang={lang} dict={dict} car={sample} />
-        </div>
-        <div className="mx-auto max-w-7xl px-4 pb-16 pt-8">
-          <Suspense fallback={<div className="h-96 animate-pulse rounded-lg bg-muted" />}>
-            <Browse lang={lang} dict={dict} searchParams={searchParams} />
-          </Suspense>
-        </div>
-        {sample && <RecordShowcase car={sample} lang={lang} dict={dict} />}
+        <Suspense fallback={<div className="mx-auto max-w-7xl px-4 py-8"><div className="h-96 animate-pulse rounded-lg bg-muted" /></div>}>
+          <Browse lang={lang} dict={dict} searchParams={searchParams} />
+        </Suspense>
       </main>
       <SiteFooter lang={lang} dict={dict} />
     </>

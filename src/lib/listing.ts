@@ -7,6 +7,7 @@ export type Row = {
   year: number;
   fuel?: string;
   bodyType?: string;
+  kind?: string; // commercial vehicle type
   status?: string;
   fee?: number; // monthly fee; undefined when the vehicle is sale-only
   km?: number;
@@ -24,6 +25,7 @@ export function matches(f: Filters, r: Row) {
     (!f.status || r.status === undefined || r.status === f.status) &&
     (!f.fuel || r.fuel === undefined || r.fuel === f.fuel) &&
     (!f.bodyType || r.bodyType === undefined || r.bodyType === f.bodyType) &&
+    (!f.vehicleType || r.kind === undefined || r.kind === f.vehicleType) &&
     (!f.maxFee || (r.fee !== undefined && r.fee <= f.maxFee))
   );
 }

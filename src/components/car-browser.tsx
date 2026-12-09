@@ -4,10 +4,11 @@ import { useRef, useState, useTransition, type ReactNode } from "react";
 import { useRouter } from "next/navigation";
 import { Search, SlidersHorizontal } from "lucide-react";
 import type { Dictionary, Locale } from "@/i18n/dictionaries";
-import { carSchema, feeBands, type Category, type Filters } from "@/lib/schema";
+import { carSchema, commercialSchema, feeBands, origins, type Category, type Filters } from "@/lib/schema";
 
 const fuels = carSchema.shape.fuel.options;
 const bodyTypes = carSchema.shape.bodyType.options;
+const kinds = commercialSchema.shape.vehicleType.options;
 const sorts = ["fee-asc", "fee-desc", "year-desc", "km-asc"] as const;
 
 export type BrandOption = { id: string; ko: string; en: string; count: number };
@@ -35,7 +36,7 @@ export function CarBrowser({ lang, dict, category, values, brands, count, childr
   };
   const reset = () => {
     form.current?.querySelectorAll<HTMLInputElement | HTMLSelectElement>("input, select").forEach((el) => {
-      if (el instanceof HTMLInputElement && el.type === "hidden") return; // category and origin stay
+      if (el instanceof HTMLInputElement && el.type === "hidden") return; // the category stays
       if (el instanceof HTMLInputElement && (el.type === "radio" || el.type === "checkbox")) el.checked = el.type === "radio" && el.value === "";
       else el.value = "";
     });
@@ -59,7 +60,7 @@ export function CarBrowser({ lang, dict, category, values, brands, count, childr
       </span>
     </label>
   );
-  const active = Object.entries(values).some(([k, v]) => k !== "category" && k !== "origin" && v !== undefined);
+  const active = Object.entries(values).some(([k, v]) => k !== "category" && v !== undefined);
   const hasBody = category !== "commercial"; // a truck has no body type or fuel choice
   const hasStatus = category !== "new"; // a new-car model has no availability
 
@@ -70,6 +71,9 @@ export function CarBrowser({ lang, dict, category, values, brands, count, childr
       data-pending={pending ? "" : undefined}
       onChange={(e) => {
         clearTimeout(timer.current);
+        // A brand belongs to one origin: switching origin clears the brand.
+        if (e.target instanceof HTMLInputElement && e.target.name === "origin")
+          form.current?.querySelectorAll<HTMLInputElement>('input[name="brand"]').forEach((i) => (i.checked = i.value === ""));
         if (e.target instanceof HTMLInputElement && e.target.type === "search") timer.current = setTimeout(apply, 250);
         else apply();
       }}
@@ -80,7 +84,6 @@ export function CarBrowser({ lang, dict, category, values, brands, count, childr
       className="grid items-start gap-6 lg:grid-cols-[16.5rem_1fr] lg:gap-8"
     >
       <input type="hidden" name="category" value={category} />
-      {values.origin && <input type="hidden" name="origin" value={values.origin} />}
       <aside className="lg:sticky lg:top-20">
         <button
           type="button"
@@ -97,6 +100,20 @@ export function CarBrowser({ lang, dict, category, values, brands, count, childr
             <div className="clear-both">{radioRow("brand", "", f.all, values.brand)}</div>
             {brands.map((b) => radioRow("brand", b.id, b[lang], values.brand, b.count))}
           </fieldset>
+          {hasBody && <fieldset className={group}>
+            <legend className={title}>{f.origin}</legend>
+            <div className="clear-both flex flex-wrap gap-1.5">
+              {chip("origin", "", f.all, values.origin ?? "")}
+              {origins.map((o) => chip("origin", o, dict.origin[o], values.origin))}
+            </div>
+          </fieldset>}
+          {!hasBody && <fieldset className={group}>
+            <legend className={title}>{f.kind}</legend>
+            <div className="clear-both flex flex-wrap gap-1.5">
+              {chip("vehicleType", "", f.all, values.vehicleType ?? "")}
+              {kinds.map((o) => chip("vehicleType", o, dict.vehicleType[o], values.vehicleType))}
+            </div>
+          </fieldset>}
           {hasBody && <fieldset className={group}>
             <legend className={title}>{f.bodyType}</legend>
             <div className="clear-both flex flex-wrap gap-1.5">

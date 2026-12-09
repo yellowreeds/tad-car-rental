@@ -4,7 +4,7 @@ import cars from "../../data/cars.json" with { type: "json" };
 import commercial from "../../data/commercial.json" with { type: "json" };
 import models from "../../data/models.json" with { type: "json" };
 import { lowestFee, matches, select } from "./listing.ts";
-import { pickerBrands } from "./picker.ts";
+import { pickerBrands, pickerFuels, pickerKinds, pickerRows, pickRows } from "./picker.ts";
 import { brandOrigin } from "./schema.ts";
 
 const row = { brand: { ko: "현대", en: "Hyundai" }, model: { ko: "아반떼", en: "Avante" }, year: 2025, fuel: "gasoline", fee: 358000 };
@@ -51,4 +51,19 @@ test("every picker brand has at least two listings in every category it appears 
     assert.ok(n(models, t.id) >= 2, `new ${t.id}`);
   }
   for (const t of pickerBrands.commercial) assert.ok(n(commercial, t.id) >= 2, `commercial ${t.id}`);
+});
+
+test("the picker finds listings by category, origin, fuel, brand and type", () => {
+  const rows = pickerRows(cars as never, models as never, commercial as never);
+  assert.equal(rows.length, cars.length + models.length + commercial.length);
+  assert.ok(pickRows(rows, { category: "new", origin: "imported", brand: "Tesla" }).length >= 2);
+  assert.ok(pickRows(rows, { category: "used", origin: "domestic", fuel: "hybrid" }).every((r) => r.fuel === "hybrid" && r.origin === "domestic"));
+  assert.ok(pickRows(rows, { category: "commercial", origin: "imported", kind: "bus" }).every((r) => r.kind === "bus")); // origin ignored
+});
+
+test("every picker fuel and commercial type has at least one listing", () => {
+  const rows = pickerRows(cars as never, models as never, commercial as never);
+  for (const f of pickerFuels.car) for (const c of ["new", "used"] as const) assert.ok(pickRows(rows, { category: c, origin: "domestic", fuel: f }).length + pickRows(rows, { category: c, origin: "imported", fuel: f }).length > 0, `${c} ${f}`);
+  for (const f of pickerFuels.commercial) assert.ok(pickRows(rows, { category: "commercial", origin: "domestic", fuel: f }).length > 0, `commercial ${f}`);
+  for (const k of pickerKinds) assert.ok(pickRows(rows, { category: "commercial", origin: "domestic", kind: k }).length > 0, k);
 });

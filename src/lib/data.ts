@@ -17,7 +17,7 @@ const allCommercial: CommercialVehicle[] = withPhoto(commercialSchema.array().pa
 
 const carRow = (c: Car): Row => ({ ...c, bodyType: c.bodyType, fee: c.monthlyFeeKrw, km: c.mileageKm });
 const modelRow = (m: NewModel): Row => ({ ...m, fee: lowestFee(m) });
-const commercialRow = (v: CommercialVehicle): Row => ({ ...v, fee: v.monthlyFeeKrw, km: v.mileageKm });
+const commercialRow = (v: CommercialVehicle): Row => ({ ...v, kind: v.vehicleType, fee: v.monthlyFeeKrw, km: v.mileageKm });
 
 export async function getCars(f: Filters = {}): Promise<Car[]> {
   return select(all, f, carRow);

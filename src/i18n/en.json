@@ -8,7 +8,8 @@
     "record": "Vehicle record",
     "new": "New cars",
     "used": "Used cars",
-    "commercial": "Commercial"
+    "commercial": "Commercial",
+    "menu": "Menu"
   },
   "cta": {
     "consult": "Request a consultation"
@@ -26,7 +27,9 @@
     "brand": "Brand",
     "status": "Availability",
     "availableOnly": "Available cars only",
-    "show": "Filters"
+    "show": "Filters",
+    "origin": "Domestic / imported",
+    "kind": "Commercial type"
   },
   "fuel": {
     "gasoline": "Gasoline",
@@ -285,27 +288,27 @@
     "source": "Source"
   },
   "landing": {
-    "title": "Long-term rental with the whole story shown",
-    "subtitle": "TAD, Top Auto Direct, is a long-term rental and lease company in Busan. Every car comes with its insurance, panel, accident and maintenance record.",
+    "title": "Long-term rental for new, used and commercial vehicles, with the history shown",
+    "subtitle": "Top Auto Direct (TAD) is a long-term rental and lease company in Busan. Rent new cars, used cars and commercial vehicles by the month, and see every used car's insurance, panel, accident and service history.",
     "browse": "Browse cars",
     "call": "Call 1522-6373",
     "aboutTitle": "What Top Auto Direct does",
     "facts": [
       {
-        "t": "Long-term rental and lease",
-        "d": "You drive the car for a monthly fee through long-term rental or lease, with no car to buy outright."
+        "t": "New, used and commercial",
+        "d": "We offer long-term rental and leasing for new cars, used cars and commercial vehicles, paid monthly instead of buying."
       },
       {
-        "t": "Every car's history shown",
-        "d": "Insurance, panel, accident and maintenance records are listed by date for each car, so you see what happened before you call."
+        "t": "Used-car history shown",
+        "d": "Every used car lists its insurance, panel, accident and service history by date, so you can check before you ask."
       },
       {
         "t": "Based in Busan",
-        "d": "The office is in Gangseo-gu, Busan. Call the main line, 1522-6373, to ask about a car."
+        "d": "Our office is in Gangseo-gu, Busan. For questions about a vehicle, call 1522-6373."
       }
     ],
     "ctaTitle": "Find the car that fits you",
-    "ctaBody": "Search by brand, fuel and monthly fee, then open any car to read its record."
+    "ctaBody": "Search new, used and commercial vehicles by brand, fuel and monthly fee, then open one to see the details."
   },
   "panels": {
     "hood": "Hood",
@@ -424,6 +427,11 @@
     "category": "Type of car",
     "origin": "Domestic or imported",
     "brandPrompt": "Choose the brand you are looking for.",
-    "commercialTile": "Commercial vehicles"
+    "commercialTile": "Commercial vehicles",
+    "fuel": "Fuel",
+    "kind": "Type",
+    "models": "Choose a model.",
+    "viewAll": "See all results",
+    "none": "No matching vehicles yet. Please call us."
   }
 }

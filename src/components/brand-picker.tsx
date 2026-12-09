@@ -1,33 +1,51 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import type { Dictionary, Locale } from "@/i18n/dictionaries";
-import { pickerBrands } from "@/lib/picker";
+import { pickerBrands, pickerFuels, pickerKinds, pickRows, type PickerRow } from "@/lib/picker";
 import { categories, origins, type Category } from "@/lib/schema";
 
 type Origin = (typeof origins)[number];
 
-const tile =
-  "flex min-h-14 items-center justify-center rounded-lg bg-muted px-3 text-center text-[15px] font-semibold text-brand-ink transition-colors hover:bg-secondary hover:text-primary";
+const MAX_ROWS = 6;
+const tile = "flex min-h-14 w-full items-center justify-center rounded-lg px-3 text-center text-[15px] font-semibold transition-colors";
+const chip = (on: boolean) =>
+  `h-10 rounded-full border px-4 text-sm font-semibold transition-colors ${on ? "border-brand-blue bg-brand-blue text-white" : "border-input text-brand-ink hover:border-brand-blue"}`;
+const step = "mr-2 inline-flex size-6 items-center justify-center rounded-full bg-brand-blue text-sm font-bold text-white";
 
-// The quick picker: choose a category, then domestic or imported, then a brand tile. Every tile is a plain link
-// into the filtered catalogue; nothing here is fetched.
-export function BrandPicker({ lang, dict }: { lang: Locale; dict: Dictionary }) {
+// The quick picker, in Chazm's steps: 1) what kind of car (type, origin, fuel, brand), 2) which model, 3) the quote on its page.
+// Nothing is fetched: the rows come from the server once and are filtered here.
+export function BrandPicker({ lang, dict, rows }: { lang: Locale; dict: Dictionary; rows: PickerRow[] }) {
   const p = dict.picker;
   const [category, setCategory] = useState<Category>("used");
   const [origin, setOrigin] = useState<Origin>("domestic");
+  const [fuel, setFuel] = useState<string>();
+  const [brand, setBrand] = useState<string>();
+  const [kind, setKind] = useState<string>();
   const commercial = category === "commercial";
   const tiles = commercial ? pickerBrands.commercial : pickerBrands[origin];
+  const fuels = commercial ? pickerFuels.commercial : pickerFuels.car;
+  const toggle = <T,>(cur: T | undefined, v: T, set: (v: T | undefined) => void) => set(cur === v ? undefined : v);
 
-  const href = (brand?: string) => {
-    const qs = new URLSearchParams({ category });
-    if (!commercial) qs.set("origin", origin);
-    if (brand) qs.set("brand", brand);
-    return `/${lang}/cars?${qs}`;
-  };
-  const toggle = (on: boolean) =>
-    `h-11 rounded-md px-5 font-semibold transition-colors ${on ? "bg-brand-blue text-white" : "text-brand-ink hover:bg-muted"}`;
+  const found = pickRows(rows, { category, origin, fuel, brand, kind });
+  const chosen = Boolean(brand || fuel || kind);
+  const qs = new URLSearchParams({ category });
+  if (!commercial) qs.set("origin", origin);
+  if (brand) qs.set("brand", brand);
+  if (fuel) qs.set("fuel", fuel);
+  if (kind) qs.set("vehicleType", kind);
+  const n = (v: number) => v.toLocaleString(lang);
+
+  const price = (r: PickerRow) =>
+    r.fee !== undefined ? `${dict.card.perMonth} ${n(r.fee)}${dict.card.won}${r.category === "new" ? ` ${dict.card.from}` : ""}` : r.salePrice !== undefined ? `${dict.card.salePrice} ${n(r.salePrice)}${dict.card.won}` : "";
+  const group = (label: string, children: React.ReactNode) => (
+    <div role="group" aria-label={label} className="mt-5 flex flex-wrap items-center gap-2">
+      <span className="mr-1 text-sm font-bold text-brand-ink">{label}</span>
+      {children}
+    </div>
+  );
 
   return (
     <section aria-labelledby="picker-title" className="rounded-xl bg-white p-5 shadow-[0_24px_48px_-24px_rgb(21_31_107/0.5)] sm:p-8">
@@ -35,7 +53,13 @@ export function BrandPicker({ lang, dict }: { lang: Locale; dict: Dictionary }) 
 
       <div role="group" aria-label={p.category} className="mt-5 inline-flex gap-1 rounded-lg border border-border p-1">
         {categories.map((c) => (
-          <button key={c} type="button" aria-pressed={c === category} onClick={() => setCategory(c)} className={toggle(c === category)}>
+          <button
+            key={c}
+            type="button"
+            aria-pressed={c === category}
+            onClick={() => { setCategory(c); setBrand(undefined); setFuel(undefined); setKind(undefined); }}
+            className={`h-11 rounded-md px-5 font-semibold transition-colors ${c === category ? "bg-brand-blue text-white" : "text-brand-ink hover:bg-muted"}`}
+          >
             {dict.category[c]}
           </button>
         ))}
@@ -48,7 +72,7 @@ export function BrandPicker({ lang, dict }: { lang: Locale; dict: Dictionary }) 
               key={o}
               type="button"
               aria-pressed={o === origin}
-              onClick={() => setOrigin(o)}
+              onClick={() => { setOrigin(o); setBrand(undefined); }}
               className={`-mb-px h-12 flex-1 border-b-2 px-4 font-semibold transition-colors sm:max-w-56 ${o === origin ? "border-brand-blue text-brand-ink" : "border-transparent text-muted-foreground hover:text-brand-ink"}`}
             >
               {dict.origin[o]}
@@ -57,16 +81,52 @@ export function BrandPicker({ lang, dict }: { lang: Locale; dict: Dictionary }) 
         </div>
       )}
 
-      <p className="mb-3 mt-6 text-sm font-bold text-brand-ink">{p.brandPrompt}</p>
+      {group(p.fuel, fuels.map((f) => <button key={f} type="button" aria-pressed={fuel === f} onClick={() => toggle(fuel, f, setFuel)} className={chip(fuel === f)}>{dict.fuel[f]}</button>))}
+      {commercial && group(p.kind, pickerKinds.map((k) => <button key={k} type="button" aria-pressed={kind === k} onClick={() => toggle(kind, k, setKind)} className={chip(kind === k)}>{dict.vehicleType[k]}</button>))}
+
+      <p className="mb-3 mt-6 text-sm font-bold text-brand-ink"><span className={step}>1</span>{p.brandPrompt}</p>
       <ul className="grid grid-cols-2 gap-2 sm:grid-cols-4 lg:grid-cols-8">
-        <li><Link href={href()} className={`${tile} h-full bg-secondary text-brand-deep`}>{dict.filters.all}</Link></li>
+        <li><button type="button" aria-pressed={!brand} onClick={() => setBrand(undefined)} className={`${tile} ${!brand ? "bg-brand-blue text-white" : "bg-secondary text-brand-deep hover:bg-secondary/70"}`}>{dict.filters.all}</button></li>
         {tiles.map((b) => (
-          <li key={b.id}><Link href={href(b.id)} className={`${tile} h-full`}>{b[lang]}</Link></li>
+          <li key={b.id}>
+            <button type="button" aria-pressed={brand === b.id} onClick={() => toggle(brand, b.id, setBrand)} className={`${tile} ${brand === b.id ? "bg-brand-blue text-white" : "bg-muted text-brand-ink hover:bg-secondary hover:text-primary"}`}>{b[lang]}</button>
+          </li>
         ))}
         {origin === "domestic" && !commercial && (
-          <li><Link href={`/${lang}/cars?category=commercial`} className={`${tile} h-full`}>{p.commercialTile}</Link></li>
+          <li><Link href={`/${lang}/cars?category=commercial`} className={`${tile} bg-muted text-brand-ink hover:bg-secondary hover:text-primary`}>{p.commercialTile}</Link></li>
         )}
       </ul>
+
+      {chosen && (
+        <div aria-live="polite" className="mt-8 border-t border-border pt-6">
+          <p className="mb-3 text-sm font-bold text-brand-ink"><span className={step}>2</span>{p.models}</p>
+          {found.length ? (
+            <>
+              <ul className="grid gap-2 md:grid-cols-2 xl:grid-cols-3">
+                {found.slice(0, MAX_ROWS).map((r) => (
+                  <li key={r.id}>
+                    <Link href={`/${lang}/cars/${r.id}`} className="flex items-center gap-3 rounded-lg border border-border p-2 transition-colors hover:border-brand-blue">
+                      <span className="relative h-16 w-24 shrink-0 overflow-hidden rounded bg-muted">
+                        {r.photo && <Image src={r.photo} alt="" fill sizes="96px" className="object-cover" />}
+                      </span>
+                      <span className="min-w-0 flex-1">
+                        <span className="block truncate text-xs text-muted-foreground">{r.brand[lang]} · {r.year}</span>
+                        <span className="block truncate font-bold text-brand-ink">{r.model[lang]}</span>
+                        <span className="tnum block truncate text-sm font-semibold text-primary">{price(r)}</span>
+                      </span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+              <Link href={`/${lang}/cars?${qs}`} className="mt-4 inline-flex h-11 items-center rounded-md border border-input px-5 font-semibold hover:border-brand-blue hover:text-primary">{p.viewAll} ({found.length}) ›</Link>
+            </>
+          ) : (
+            <p className="rounded-lg border border-dashed border-input p-6 text-sm text-muted-foreground">
+              {p.none} <a href="tel:15226373" className="tnum font-bold text-primary underline">1522-6373</a>
+            </p>
+          )}
+        </div>
+      )}
     </section>
   );
 }

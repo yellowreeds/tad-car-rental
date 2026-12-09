@@ -6,15 +6,16 @@ import { RecordShowcase } from "@/components/record-showcase";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { getDictionary, hasLocale } from "@/i18n/dictionaries";
-import { getCar } from "@/lib/data";
+import { getCar, getCars, getCommercials, getModels } from "@/lib/data";
+import { pickerRows } from "@/lib/picker";
 
 export default async function Landing({ params }: PageProps<"/[lang]">) {
   const { lang } = await params;
   if (!hasLocale(lang)) notFound();
   const dict = getDictionary(lang);
   const l = dict.landing;
-  const [hero, sample] = await Promise.all([getCar("c008"), getCar("c001")]);
-  const cars = `/${lang}/cars`;
+  const [hero, sample, cars, models, commercial] = await Promise.all([getCar("c008"), getCar("c001"), getCars(), getModels(), getCommercials()]);
+  const carsHref = `/${lang}/cars`;
   return (
     <>
       <SiteHeader lang={lang} dict={dict} />
@@ -26,7 +27,7 @@ export default async function Landing({ params }: PageProps<"/[lang]">) {
               <h1 className="text-4xl font-extrabold leading-[1.15] tracking-tight [text-wrap:balance] sm:text-5xl lg:text-[3.5rem]">{l.title}</h1>
               <p className="mt-5 max-w-lg text-lg leading-relaxed text-white/85">{l.subtitle}</p>
               <div className="mt-8 flex flex-wrap gap-3">
-                <Link href={cars} className="btn !h-12 !px-7">{l.browse}</Link>
+                <Link href={carsHref} className="btn !h-12 !px-7">{l.browse}</Link>
                 <a href="tel:15226373" className="btn btn-ghost !h-12 !px-7 tnum">{l.call}</a>
               </div>
             </div>
@@ -45,7 +46,7 @@ export default async function Landing({ params }: PageProps<"/[lang]">) {
         </section>
 
         <div className="relative z-20 mx-auto -mt-6 max-w-7xl px-4 md:-mt-20">
-          <BrandPicker lang={lang} dict={dict} />
+          <BrandPicker lang={lang} dict={dict} rows={pickerRows(cars, models, commercial)} />
         </div>
 
         <section className="mx-auto grid max-w-7xl gap-10 px-4 py-20 lg:grid-cols-[5fr_7fr] lg:gap-16">
@@ -60,7 +61,7 @@ export default async function Landing({ params }: PageProps<"/[lang]">) {
           </dl>
         </section>
 
-        {sample && <RecordShowcase car={sample} lang={lang} dict={dict} cta={{ href: cars, label: l.browse }} />}
+        {sample && <RecordShowcase car={sample} lang={lang} dict={dict} cta={{ href: carsHref, label: l.browse }} />}
 
         <section className="border-t border-border">
           <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-6 px-4 py-16 sm:flex-row sm:items-center">
@@ -68,7 +69,7 @@ export default async function Landing({ params }: PageProps<"/[lang]">) {
               <h2 className="text-2xl font-extrabold tracking-tight text-brand-ink sm:text-3xl">{l.ctaTitle}</h2>
               <p className="mt-2 max-w-xl text-brand-ink/80">{l.ctaBody}</p>
             </div>
-            <Link href={cars} className="btn !h-12 shrink-0 !px-8">{l.browse}</Link>
+            <Link href={carsHref} className="btn !h-12 shrink-0 !px-8">{l.browse}</Link>
           </div>
         </section>
       </main>

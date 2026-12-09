@@ -25,7 +25,7 @@ export async function CommercialDetail({ vehicle: v, lang }: { vehicle: Commerci
     [d.labels.plate, v.plate],
     [d.labels.year, String(v.year)],
     [c.type, dict.vehicleType[v.vehicleType]],
-    [c.tonnage, fill(c.tonnageValue, { t: v.tonnage })],
+    ...(v.tonnage !== undefined ? ([[c.tonnage, fill(c.tonnageValue, { t: v.tonnage })]] as [string, string][]) : []),
     [c.cargoBox, v.cargoBox[lang]],
     [c.axles, fill(c.axlesValue, { n: v.axles })],
     [d.labels.mileage, fill(dict.card.km, { km: n(v.mileageKm) })],

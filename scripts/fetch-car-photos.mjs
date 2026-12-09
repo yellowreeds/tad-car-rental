@@ -22,6 +22,7 @@ const QUERIES = {
   n024: "Volvo XC60", n025: "Volvo S90",
   // commercial
   t005: ["Hyundai Mighty II", "Hyundai HD78", "Hyundai HD72"], t006: ["Tata Daewoo Novus", "Daewoo Novus", "Tata Novus"], t007: "Mercedes-Benz Arocs", t008: "Volvo FM",
+  t009: "Hyundai Porter", t010: "Mercedes-Benz Econic", t011: "Hyundai County",
 };
 
 const api = async (base, params, tries = 5) => {
