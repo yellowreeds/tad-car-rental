@@ -1,5 +1,6 @@
 // Fetches one real photo per car from Wikimedia Commons, with licence and author.
 // Same method as github.com/trustcarinfo/carapi (MIT): Wikidata model entity -> its image (P18) -> Commons imageinfo.
+// Ids: c = fleet car, n = new-car model, t = commercial vehicle.
 // Run: node scripts/fetch-car-photos.mjs   (writes public/cars/<id>.jpg and data/photos.json)
 import { mkdir, writeFile, readFile } from "node:fs/promises";
 
@@ -7,7 +8,9 @@ const UA = "car-rental-prototype/1.0 (local build script, fetches one image per 
 const QUERIES = {
   c001: "Genesis G80", c002: "Chevrolet Trailblazer", c003: "Kia Carnival", c004: ["Hyundai Avante", "Hyundai Elantra"],
   c005: "Hyundai Palisade", c006: "Kia Sorento", c007: "Tesla Model Y", c008: "Kia EV3",
-  c009: "Hyundai Grandeur", c010: "Kia Morning", c011: "Hyundai Staria", c012: "Hyundai Porter",
+  c009: "Hyundai Grandeur", c010: "Kia Morning", c011: "Hyundai Staria", t001: "Hyundai Porter",
+  n001: ["Hyundai Avante", "Hyundai Elantra"], n002: "Kia Sorento", n003: "Kia EV3", n004: "Kia Carnival", n005: "Tesla Model Y", n006: "Genesis GV70",
+  t002: ["Tata Daewoo Prima", "Daewoo Prima", "Tata Prima"], t003: "Mercedes-Benz Actros", t004: "Volvo FH",
 };
 
 const api = async (base, params, tries = 5) => {

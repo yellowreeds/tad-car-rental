@@ -1,13 +1,18 @@
 // The only file that knows where car data lives. Swap the internals for a DB later.
 import "server-only";
 import cars from "../../data/cars.json";
+import commercial from "../../data/commercial.json";
+import models from "../../data/models.json";
 import photos from "../../data/photos.json";
 import terms from "../../data/terms.json";
 import { z } from "zod";
-import { carSchema, photoSchema, termsSchema, type Car, type Filters } from "./schema";
+import { carSchema, commercialSchema, modelSchema, photoSchema, termsSchema, type Car, type CommercialVehicle, type Filters, type NewModel } from "./schema";
 
 const photoById = z.record(z.string(), photoSchema).parse(photos);
-const all: Car[] = carSchema.array().parse(cars).map((c) => ({ ...c, photo: photoById[c.id] }));
+const withPhoto = <T extends { id: string }>(rows: T[]) => rows.map((r) => ({ ...r, photo: photoById[r.id] }));
+const all: Car[] = withPhoto(carSchema.array().parse(cars));
+const allModels: NewModel[] = withPhoto(modelSchema.array().parse(models));
+const allCommercial: CommercialVehicle[] = withPhoto(commercialSchema.array().parse(commercial));
 
 const sorters: Record<NonNullable<Filters["sort"]>, (a: Car, b: Car) => number> = {
   "fee-asc": (a, b) => a.monthlyFeeKrw - b.monthlyFeeKrw,
@@ -58,4 +63,17 @@ export async function getSimilarCars(car: Car, limit = 4): Promise<Car[]> {
     (c.brand.en === car.brand.en ? 2 : 0) + (c.model.en === car.model.en ? 4 : 0) + (c.bodyType === car.bodyType ? 2 : 0) +
     (c.fuel === car.fuel ? 1 : 0) - Math.abs(c.monthlyFeeKrw - car.monthlyFeeKrw) / 200000 + (c.status === "available" ? 0.5 : 0);
   return all.filter((c) => c.id !== car.id).sort((a, b) => score(b) - score(a)).slice(0, limit);
+}
+
+export async function getModels() {
+  return allModels;
+}
+export async function getModel(id: string) {
+  return allModels.find((m) => m.id === id);
+}
+export async function getCommercials() {
+  return allCommercial;
+}
+export async function getCommercial(id: string) {
+  return allCommercial.find((v) => v.id === id);
 }

@@ -19,3 +19,23 @@ test("brand and status pass when valid", () => {
     { brand: "Kia", status: "available" },
   );
 });
+
+import cars from "../../data/cars.json" with { type: "json" };
+import commercial from "../../data/commercial.json" with { type: "json" };
+import models from "../../data/models.json" with { type: "json" };
+import { brandOrigin, carSchema, commercialSchema, modelSchema } from "./schema.ts";
+
+test("all three data files parse and ids do not clash", () => {
+  const ids = [...carSchema.array().parse(cars), ...modelSchema.array().parse(models), ...commercialSchema.array().parse(commercial)].map((r) => r.id);
+  assert.equal(new Set(ids).size, ids.length);
+});
+
+test("every brand in the data has an origin", () => {
+  for (const r of [...cars, ...models, ...commercial]) assert.ok(brandOrigin[r.brand.en], r.brand.en);
+});
+
+test("a commercial vehicle needs a monthly fee or a sale price", () => {
+  const { monthlyFeeKrw, salePriceKrw, ...bare } = commercial[0];
+  assert.equal(commercialSchema.safeParse(bare).success, false);
+  assert.equal(commercialSchema.safeParse({ ...bare, salePriceKrw: 1 }).success, true);
+});

@@ -1,0 +1,547 @@
+[
+  {
+    "id": "n001",
+    "brand": {
+      "ko": "현대",
+      "en": "Hyundai"
+    },
+    "model": {
+      "ko": "아반떼",
+      "en": "Avante"
+    },
+    "year": 2026,
+    "fuel": "gasoline",
+    "bodyType": "sedan",
+    "deliveryWeeks": 5,
+    "trims": [
+      {
+        "id": "n001-1",
+        "name": {
+          "ko": "스마트",
+          "en": "Smart"
+        },
+        "priceNewKrw": 21000000,
+        "monthlyFeeKrw": 358000
+      },
+      {
+        "id": "n001-2",
+        "name": {
+          "ko": "모던",
+          "en": "Modern"
+        },
+        "priceNewKrw": 24000000,
+        "monthlyFeeKrw": 395000
+      },
+      {
+        "id": "n001-3",
+        "name": {
+          "ko": "인스퍼레이션",
+          "en": "Inspiration"
+        },
+        "priceNewKrw": 27500000,
+        "monthlyFeeKrw": 442000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "에어백 6개",
+            "en": "6 airbags"
+          },
+          {
+            "ko": "ABS",
+            "en": "ABS"
+          },
+          {
+            "ko": "전방 충돌 방지",
+            "en": "Forward collision avoidance"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "스마트 크루즈 컨트롤",
+            "en": "Smart cruise control"
+          },
+          {
+            "ko": "전동 파킹 브레이크",
+            "en": "Electric parking brake"
+          },
+          {
+            "ko": "무선 폰 연동",
+            "en": "Wireless phone link"
+          }
+        ]
+      }
+    ],
+    "packages": [
+      {
+        "ko": "선루프 패키지",
+        "en": "Sunroof package",
+        "priceKrw": 900000
+      },
+      {
+        "ko": "드라이브 와이즈",
+        "en": "Drive-assist package",
+        "priceKrw": 1500000
+      }
+    ]
+  },
+  {
+    "id": "n002",
+    "brand": {
+      "ko": "기아",
+      "en": "Kia"
+    },
+    "model": {
+      "ko": "쏘렌토",
+      "en": "Sorento"
+    },
+    "year": 2026,
+    "fuel": "hybrid",
+    "bodyType": "suv",
+    "deliveryWeeks": 8,
+    "trims": [
+      {
+        "id": "n002-1",
+        "name": {
+          "ko": "프레스티지",
+          "en": "Prestige"
+        },
+        "priceNewKrw": 42000000,
+        "monthlyFeeKrw": 612000
+      },
+      {
+        "id": "n002-2",
+        "name": {
+          "ko": "노블레스",
+          "en": "Noblesse"
+        },
+        "priceNewKrw": 46000000,
+        "monthlyFeeKrw": 668000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "에어백 6개",
+            "en": "6 airbags"
+          },
+          {
+            "ko": "ABS",
+            "en": "ABS"
+          },
+          {
+            "ko": "전방 충돌 방지",
+            "en": "Forward collision avoidance"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "스마트 크루즈 컨트롤",
+            "en": "Smart cruise control"
+          },
+          {
+            "ko": "전동 파킹 브레이크",
+            "en": "Electric parking brake"
+          },
+          {
+            "ko": "무선 폰 연동",
+            "en": "Wireless phone link"
+          }
+        ]
+      }
+    ],
+    "packages": [
+      {
+        "ko": "선루프 패키지",
+        "en": "Sunroof package",
+        "priceKrw": 900000
+      },
+      {
+        "ko": "드라이브 와이즈",
+        "en": "Drive-assist package",
+        "priceKrw": 1500000
+      }
+    ]
+  },
+  {
+    "id": "n003",
+    "brand": {
+      "ko": "기아",
+      "en": "Kia"
+    },
+    "model": {
+      "ko": "EV3",
+      "en": "EV3"
+    },
+    "year": 2026,
+    "fuel": "electric",
+    "bodyType": "suv",
+    "deliveryWeeks": 22,
+    "trims": [
+      {
+        "id": "n003-1",
+        "name": {
+          "ko": "에어",
+          "en": "Air"
+        },
+        "priceNewKrw": 40000000,
+        "monthlyFeeKrw": 489000
+      },
+      {
+        "id": "n003-2",
+        "name": {
+          "ko": "어스",
+          "en": "Earth"
+        },
+        "priceNewKrw": 44000000,
+        "monthlyFeeKrw": 541000
+      },
+      {
+        "id": "n003-3",
+        "name": {
+          "ko": "GT 라인",
+          "en": "GT Line"
+        },
+        "priceNewKrw": 47000000,
+        "monthlyFeeKrw": 583000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "에어백 6개",
+            "en": "6 airbags"
+          },
+          {
+            "ko": "ABS",
+            "en": "ABS"
+          },
+          {
+            "ko": "전방 충돌 방지",
+            "en": "Forward collision avoidance"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "스마트 크루즈 컨트롤",
+            "en": "Smart cruise control"
+          },
+          {
+            "ko": "전동 파킹 브레이크",
+            "en": "Electric parking brake"
+          },
+          {
+            "ko": "무선 폰 연동",
+            "en": "Wireless phone link"
+          }
+        ]
+      }
+    ],
+    "packages": [
+      {
+        "ko": "드라이브 와이즈",
+        "en": "Drive-assist package",
+        "priceKrw": 1500000
+      }
+    ]
+  },
+  {
+    "id": "n004",
+    "brand": {
+      "ko": "기아",
+      "en": "Kia"
+    },
+    "model": {
+      "ko": "카니발",
+      "en": "Carnival"
+    },
+    "year": 2026,
+    "fuel": "hybrid",
+    "bodyType": "van",
+    "deliveryWeeks": 8,
+    "trims": [
+      {
+        "id": "n004-1",
+        "name": {
+          "ko": "프레스티지",
+          "en": "Prestige"
+        },
+        "priceNewKrw": 45000000,
+        "monthlyFeeKrw": 650000
+      },
+      {
+        "id": "n004-2",
+        "name": {
+          "ko": "시그니처",
+          "en": "Signature"
+        },
+        "priceNewKrw": 52000000,
+        "monthlyFeeKrw": 745000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "에어백 6개",
+            "en": "6 airbags"
+          },
+          {
+            "ko": "ABS",
+            "en": "ABS"
+          },
+          {
+            "ko": "전방 충돌 방지",
+            "en": "Forward collision avoidance"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "스마트 크루즈 컨트롤",
+            "en": "Smart cruise control"
+          },
+          {
+            "ko": "전동 파킹 브레이크",
+            "en": "Electric parking brake"
+          },
+          {
+            "ko": "무선 폰 연동",
+            "en": "Wireless phone link"
+          }
+        ]
+      }
+    ],
+    "packages": [
+      {
+        "ko": "선루프 패키지",
+        "en": "Sunroof package",
+        "priceKrw": 900000
+      },
+      {
+        "ko": "드라이브 와이즈",
+        "en": "Drive-assist package",
+        "priceKrw": 1500000
+      }
+    ]
+  },
+  {
+    "id": "n005",
+    "brand": {
+      "ko": "테슬라",
+      "en": "Tesla"
+    },
+    "model": {
+      "ko": "모델 Y",
+      "en": "Model Y"
+    },
+    "year": 2026,
+    "fuel": "electric",
+    "bodyType": "suv",
+    "deliveryWeeks": 14,
+    "trims": [
+      {
+        "id": "n005-1",
+        "name": {
+          "ko": "프리미엄 RWD",
+          "en": "Premium RWD"
+        },
+        "priceNewKrw": 56000000,
+        "monthlyFeeKrw": 689000
+      },
+      {
+        "id": "n005-2",
+        "name": {
+          "ko": "롱레인지 AWD",
+          "en": "Long Range AWD"
+        },
+        "priceNewKrw": 62000000,
+        "monthlyFeeKrw": 770000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "에어백 6개",
+            "en": "6 airbags"
+          },
+          {
+            "ko": "ABS",
+            "en": "ABS"
+          },
+          {
+            "ko": "전방 충돌 방지",
+            "en": "Forward collision avoidance"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "스마트 크루즈 컨트롤",
+            "en": "Smart cruise control"
+          },
+          {
+            "ko": "전동 파킹 브레이크",
+            "en": "Electric parking brake"
+          },
+          {
+            "ko": "무선 폰 연동",
+            "en": "Wireless phone link"
+          }
+        ]
+      }
+    ],
+    "packages": []
+  },
+  {
+    "id": "n006",
+    "brand": {
+      "ko": "제네시스",
+      "en": "Genesis"
+    },
+    "model": {
+      "ko": "GV70",
+      "en": "GV70"
+    },
+    "year": 2026,
+    "fuel": "gasoline",
+    "bodyType": "suv",
+    "deliveryWeeks": 10,
+    "trims": [
+      {
+        "id": "n006-1",
+        "name": {
+          "ko": "2.5T",
+          "en": "2.5T"
+        },
+        "priceNewKrw": 58000000,
+        "monthlyFeeKrw": 868000
+      },
+      {
+        "id": "n006-2",
+        "name": {
+          "ko": "2.5T AWD",
+          "en": "2.5T AWD"
+        },
+        "priceNewKrw": 62000000,
+        "monthlyFeeKrw": 925000
+      },
+      {
+        "id": "n006-3",
+        "name": {
+          "ko": "3.5T AWD",
+          "en": "3.5T AWD"
+        },
+        "priceNewKrw": 71000000,
+        "monthlyFeeKrw": 1060000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "에어백 6개",
+            "en": "6 airbags"
+          },
+          {
+            "ko": "ABS",
+            "en": "ABS"
+          },
+          {
+            "ko": "전방 충돌 방지",
+            "en": "Forward collision avoidance"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "스마트 크루즈 컨트롤",
+            "en": "Smart cruise control"
+          },
+          {
+            "ko": "전동 파킹 브레이크",
+            "en": "Electric parking brake"
+          },
+          {
+            "ko": "무선 폰 연동",
+            "en": "Wireless phone link"
+          }
+        ]
+      }
+    ],
+    "packages": [
+      {
+        "ko": "선루프 패키지",
+        "en": "Sunroof package",
+        "priceKrw": 900000
+      },
+      {
+        "ko": "드라이브 와이즈",
+        "en": "Drive-assist package",
+        "priceKrw": 1500000
+      }
+    ]
+  }
+]

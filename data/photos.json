@@ -89,16 +89,6 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "attribution": "Kia morning, Alexander Migl (CC BY-SA 4.0), via Wikimedia Commons"
   },
-  "c012": {
-    "file": "/cars/c012.jpg",
-    "title": "Hyundai Porter",
-    "reference": "Q488820",
-    "source": "https://commons.wikimedia.org/wiki/File:00_hyundai_porter_003.jpg",
-    "author": "Benespit",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "attribution": "Hyundai Porter, Benespit (CC BY-SA 4.0), via Wikimedia Commons"
-  },
   "c011": {
     "file": "/cars/c011.jpg",
     "title": "Hyundai Staria",
@@ -118,5 +108,105 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "attribution": "Hyundai Avante (Elantra), Elise240SX (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "t001": {
+    "file": "/cars/t001.jpg",
+    "title": "Hyundai Porter",
+    "reference": "Q488820",
+    "source": "https://commons.wikimedia.org/wiki/File:00_hyundai_porter_003.jpg",
+    "author": "Benespit",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Hyundai Porter, Benespit (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "n001": {
+    "file": "/cars/n001.jpg",
+    "title": "Hyundai Avante (Elantra)",
+    "reference": "Q482530",
+    "source": "https://commons.wikimedia.org/wiki/File:2027_Hyundai_The_All_New_Avante_(Elantra)_CN8_blue_2.0_Outdoor.jpg",
+    "author": "Avante2025",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "attribution": "Hyundai Avante (Elantra), Avante2025 (CC BY 4.0), via Wikimedia Commons"
+  },
+  "n002": {
+    "file": "/cars/n002.jpg",
+    "title": "Kia Sorento",
+    "reference": "Q489836",
+    "source": "https://commons.wikimedia.org/wiki/File:Kia_Sorento_2.2_CRDi_DCT_AWD_Platinum_(IV,_Facelift)_%E2%80%93_f_14102025.jpg",
+    "author": "© M 93",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "attribution": "Kia Sorento, © M 93 (CC BY-SA 3.0 de), via Wikimedia Commons"
+  },
+  "n003": {
+    "file": "/cars/n003.jpg",
+    "title": "Kia EV3",
+    "reference": "Q125545236",
+    "source": "https://commons.wikimedia.org/wiki/File:Kia_EV3_Earth_%E2%80%93_f_21042025.jpg",
+    "author": "© M 93",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "attribution": "Kia EV3, © M 93 (CC BY-SA 3.0 de), via Wikimedia Commons"
+  },
+  "n004": {
+    "file": "/cars/n004.jpg",
+    "title": "Kia Carnival",
+    "reference": "Q488173",
+    "source": "https://commons.wikimedia.org/wiki/File:Kia_Carnival_Hybrid_KA4_PE_HEV_Snow_White_Pearl_(5)_(cropped).jpg",
+    "author": "Damian B Oh",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Kia Carnival, Damian B Oh (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "n005": {
+    "file": "/cars/n005.jpg",
+    "title": "Tesla Model Y",
+    "reference": "Q42298250",
+    "source": "https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_(Facelift)_%E2%80%93_f_05052026.jpg",
+    "author": "© M 93",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "attribution": "Tesla Model Y, © M 93 (CC BY-SA 3.0 de), via Wikimedia Commons"
+  },
+  "n006": {
+    "file": "/cars/n006.jpg",
+    "title": "Genesis GV70",
+    "reference": "Q100275450",
+    "source": "https://commons.wikimedia.org/wiki/File:Genesis_GV70_IMG_1040.jpg",
+    "author": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Genesis GV70, Alexander-93 (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "t004": {
+    "file": "/cars/t004.jpg",
+    "title": "Volvo FH",
+    "reference": "Q1809816",
+    "source": "https://commons.wikimedia.org/wiki/File:2013_Volvo_FH16_540_demotruck.jpg",
+    "author": "Mr.choppers",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Volvo FH, Mr.choppers (CC BY-SA 3.0), via Wikimedia Commons"
+  },
+  "t002": {
+    "file": "/cars/t002.jpg",
+    "title": "Tata Prima",
+    "reference": "Q2395391",
+    "source": "https://commons.wikimedia.org/wiki/File:Tata_Prima_Modified.png",
+    "author": "Enthusiast10",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Tata Prima, Enthusiast10 (CC BY-SA 3.0), via Wikimedia Commons"
+  },
+  "t003": {
+    "file": "/cars/t003.jpg",
+    "title": "Mercedes-Benz Actros",
+    "reference": "Q1475733",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Actros_1848_BlueTec_5-5.JPG",
+    "author": "Manecke",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Mercedes-Benz Actros, Manecke (CC BY-SA 3.0), via Wikimedia Commons"
   }
 }

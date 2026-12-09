@@ -74,6 +74,57 @@ export const carSchema = z.object({
   photo: photoSchema.optional(),
 });
 
+const sheetGroup = z.object({ title: localized, items: z.array(localized) });
+const packageItem = localized.extend({ priceKrw: z.number().int() });
+const placeSchema = z.object({ region: localized, lat: z.number(), lng: z.number() });
+
+// New-car model: a quote for a car that does not exist yet. No plate, condition or status.
+export const modelSchema = z.object({
+  id: z.string(),
+  brand: localized,
+  model: localized,
+  year: z.number(),
+  fuel: carSchema.shape.fuel,
+  bodyType: carSchema.shape.bodyType,
+  deliveryWeeks: z.number().int(), // estimated delivery
+  trims: z.array(z.object({ id: z.string(), name: localized, priceNewKrw: z.number().int(), monthlyFeeKrw: z.number().int() })).min(1),
+  specSheet: z.array(sheetGroup),
+  packages: z.array(packageItem),
+  photo: photoSchema.optional(),
+});
+
+// Commercial vehicle: one specific vehicle, rented (monthly fee) and/or sold (sale price).
+export const commercialSchema = z
+  .object({
+    id: z.string(),
+    plate: z.string(),
+    brand: localized,
+    model: localized,
+    trim: localized,
+    year: z.number(),
+    mileageKm: z.number(),
+    fuel: carSchema.shape.fuel,
+    vehicleType: z.enum(["truck", "tractor", "bus", "special"]),
+    tonnage: z.number(),
+    cargoBox: localized,
+    axles: z.number().int(),
+    monthlyFeeKrw: z.number().int().optional(),
+    salePriceKrw: z.number().int().optional(),
+    status: z.enum(["available", "rented", "sold"]),
+    location: placeSchema,
+    photo: photoSchema.optional(),
+  })
+  .refine((v) => v.monthlyFeeKrw !== undefined || v.salePriceKrw !== undefined, "needs a monthly fee or a sale price");
+
+export const categories = ["new", "used", "commercial"] as const;
+export type Category = (typeof categories)[number];
+
+// Origin belongs to the brand (English name), never to a single car.
+export const brandOrigin: Record<string, "domestic" | "imported"> = {
+  Hyundai: "domestic", Kia: "domestic", Genesis: "domestic", "KG Mobility": "domestic", Renault: "domestic", Chevrolet: "domestic", "Tata Daewoo": "domestic",
+  "Mercedes-Benz": "imported", BMW: "imported", Lexus: "imported", Audi: "imported", Volvo: "imported", Tesla: "imported",
+};
+
 export const termsSchema = z.object({
   placeholder: z.boolean(),
   services: z.array(localized),
@@ -85,6 +136,8 @@ export const termsSchema = z.object({
 });
 
 export type Car = z.infer<typeof carSchema>;
+export type NewModel = z.infer<typeof modelSchema>;
+export type CommercialVehicle = z.infer<typeof commercialSchema>;
 export type Terms = z.infer<typeof termsSchema>;
 export type CarStatus = Car["status"];
 
