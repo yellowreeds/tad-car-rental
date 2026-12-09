@@ -1962,5 +1962,3314 @@
         ]
       }
     ]
+  },
+  {
+    "id": "c012",
+    "plate": "548사6941",
+    "brand": {
+      "ko": "제네시스",
+      "en": "Genesis"
+    },
+    "model": {
+      "ko": "G70",
+      "en": "G70"
+    },
+    "trim": {
+      "ko": "2.0T 가솔린",
+      "en": "2.0T Gasoline"
+    },
+    "year": 2023,
+    "mileageKm": 43960,
+    "fuel": "gasoline",
+    "bodyType": "sedan",
+    "color": {
+      "ko": "화이트",
+      "en": "White"
+    },
+    "priceNewKrw": 52000000,
+    "monthlyFeeKrw": 509350,
+    "status": "available",
+    "location": {
+      "region": {
+        "ko": "서울",
+        "en": "Seoul"
+      },
+      "lat": 37.5219,
+      "lng": 126.9245
+    },
+    "history": [
+      {
+        "date": "2022-01-19",
+        "type": "usage",
+        "description": {
+          "ko": "장기렌트 (법인)",
+          "en": "Long-term rental (corporate)"
+        }
+      },
+      {
+        "date": "2023-02-08",
+        "type": "repair",
+        "costKrw": 790000,
+        "description": {
+          "ko": "리어도어(우) 판금",
+          "en": "Rear door (right) sheet-metal repair"
+        },
+        "parts": [
+          {
+            "ko": "리어도어(우)",
+            "en": "Rear door (right)"
+          }
+        ]
+      }
+    ],
+    "colorHex": "#f2f2f2",
+    "spec": {
+      "engineCc": 1998,
+      "transmission": "auto",
+      "drive": "2wd",
+      "seats": 5,
+      "interiorColor": {
+        "ko": "블랙",
+        "en": "Black"
+      },
+      "firstRegistered": "2022-01-19"
+    },
+    "options": [
+      "navigation",
+      "hipass",
+      "rearCamera",
+      "heatedSeat",
+      "ventilatedSeat",
+      "sunroof",
+      "smartCruise",
+      "hud",
+      "blindSpot"
+    ],
+    "care": {
+      "oilChanged": "2026-05",
+      "acFilterChanged": "2026-05",
+      "battery12v": null,
+      "airQuality": "good",
+      "tires": [
+        {
+          "pos": "FL",
+          "mm": 6.6,
+          "kmLeft": 28000
+        },
+        {
+          "pos": "FR",
+          "mm": 6.6,
+          "kmLeft": 28000
+        },
+        {
+          "pos": "RL",
+          "mm": 5.9,
+          "kmLeft": 24000
+        },
+        {
+          "pos": "RR",
+          "mm": 5.9,
+          "kmLeft": 24000
+        }
+      ]
+    },
+    "inspection": {
+      "exterior": {
+        "doorRR": "sheet-metal"
+      },
+      "frame": {
+        "sheetMetal": 0,
+        "replaced": 0
+      },
+      "inspectedOn": "2026-11-15",
+      "opinion": {
+        "ko": "리어도어(우) 수리 외 특이사항 없음.",
+        "en": "Rear door (right) repaired; nothing else of note."
+      }
+    },
+    "insurance": {
+      "ownDamageCount": 1,
+      "ownDamageAmountKrw": 790000,
+      "flood": false,
+      "ownerChanges": 0
+    },
+    "packages": [
+      {
+        "ko": "컴포트 패키지",
+        "en": "Comfort package",
+        "priceKrw": 1290000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "앞좌석·측면 에어백",
+            "en": "Front and side airbags"
+          },
+          {
+            "ko": "ABS·차체자세제어장치(ESC)",
+            "en": "ABS and electronic stability control"
+          },
+          {
+            "ko": "타이어 공기압 경보",
+            "en": "Tyre pressure monitoring"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "전 좌석 파워윈도우",
+            "en": "Power windows"
+          },
+          {
+            "ko": "스마트키",
+            "en": "Smart key"
+          },
+          {
+            "ko": "자동 에어컨",
+            "en": "Automatic air conditioning"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "인포테인먼트",
+          "en": "Infotainment"
+        },
+        "items": [
+          {
+            "ko": "블루투스 핸즈프리",
+            "en": "Bluetooth hands-free"
+          },
+          {
+            "ko": "USB 충전 단자",
+            "en": "USB charging port"
+          },
+          {
+            "ko": "스티어링 휠 오디오 리모컨",
+            "en": "Steering-wheel audio controls"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c013",
+    "plate": "347가4765",
+    "brand": {
+      "ko": "쉐보레",
+      "en": "Chevrolet"
+    },
+    "model": {
+      "ko": "트랙스 크로스오버",
+      "en": "Trax Crossover"
+    },
+    "trim": {
+      "ko": "1.2 가솔린 LT",
+      "en": "1.2 Gasoline LT"
+    },
+    "year": 2024,
+    "mileageKm": 36306,
+    "fuel": "gasoline",
+    "bodyType": "suv",
+    "color": {
+      "ko": "실버",
+      "en": "Silver"
+    },
+    "priceNewKrw": 25000000,
+    "monthlyFeeKrw": 228920,
+    "status": "available",
+    "location": {
+      "region": {
+        "ko": "부산",
+        "en": "Busan"
+      },
+      "lat": 35.1796,
+      "lng": 129.0756
+    },
+    "history": [
+      {
+        "date": "2023-01-06",
+        "type": "usage",
+        "description": {
+          "ko": "장기렌트 (개인)",
+          "en": "Long-term rental (individual)"
+        }
+      },
+      {
+        "date": "2025-11-02",
+        "type": "insurance",
+        "description": {
+          "ko": "내차피해 없음, 침수 없음, 소유자 변경 없음",
+          "en": "No own-car damage, no flood, no owner change"
+        }
+      }
+    ],
+    "colorHex": "#b9bcc2",
+    "spec": {
+      "engineCc": 1199,
+      "transmission": "auto",
+      "drive": "2wd",
+      "seats": 5,
+      "interiorColor": {
+        "ko": "그레이",
+        "en": "Gray"
+      },
+      "firstRegistered": "2023-01-06"
+    },
+    "options": [
+      "heatedSeat",
+      "sunroof",
+      "hud",
+      "blindSpot"
+    ],
+    "care": {
+      "oilChanged": "2026-08",
+      "acFilterChanged": "2026-08",
+      "battery12v": null,
+      "airQuality": "good",
+      "tires": [
+        {
+          "pos": "FL",
+          "mm": 6.8,
+          "kmLeft": 29000
+        },
+        {
+          "pos": "FR",
+          "mm": 6.8,
+          "kmLeft": 29000
+        },
+        {
+          "pos": "RL",
+          "mm": 6.1,
+          "kmLeft": 25000
+        },
+        {
+          "pos": "RR",
+          "mm": 6.1,
+          "kmLeft": 25000
+        }
+      ]
+    },
+    "inspection": {
+      "exterior": {},
+      "frame": {
+        "sheetMetal": 0,
+        "replaced": 0
+      },
+      "inspectedOn": "2026-11-15",
+      "opinion": null
+    },
+    "insurance": {
+      "ownDamageCount": 0,
+      "ownDamageAmountKrw": 0,
+      "flood": false,
+      "ownerChanges": 0
+    },
+    "packages": [],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "앞좌석·측면 에어백",
+            "en": "Front and side airbags"
+          },
+          {
+            "ko": "ABS·차체자세제어장치(ESC)",
+            "en": "ABS and electronic stability control"
+          },
+          {
+            "ko": "타이어 공기압 경보",
+            "en": "Tyre pressure monitoring"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "전 좌석 파워윈도우",
+            "en": "Power windows"
+          },
+          {
+            "ko": "스마트키",
+            "en": "Smart key"
+          },
+          {
+            "ko": "자동 에어컨",
+            "en": "Automatic air conditioning"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "인포테인먼트",
+          "en": "Infotainment"
+        },
+        "items": [
+          {
+            "ko": "블루투스 핸즈프리",
+            "en": "Bluetooth hands-free"
+          },
+          {
+            "ko": "USB 충전 단자",
+            "en": "USB charging port"
+          },
+          {
+            "ko": "스티어링 휠 오디오 리모컨",
+            "en": "Steering-wheel audio controls"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c014",
+    "plate": "245아9898",
+    "brand": {
+      "ko": "테슬라",
+      "en": "Tesla"
+    },
+    "model": {
+      "ko": "모델 3",
+      "en": "Model 3"
+    },
+    "trim": {
+      "ko": "RWD",
+      "en": "RWD"
+    },
+    "year": 2023,
+    "mileageKm": 65706,
+    "fuel": "electric",
+    "bodyType": "sedan",
+    "color": {
+      "ko": "블랙",
+      "en": "Black"
+    },
+    "priceNewKrw": 52990000,
+    "monthlyFeeKrw": 482660,
+    "status": "rented",
+    "location": {
+      "region": {
+        "ko": "서울",
+        "en": "Seoul"
+      },
+      "lat": 37.5219,
+      "lng": 126.9245
+    },
+    "history": [
+      {
+        "date": "2022-07-03",
+        "type": "usage",
+        "description": {
+          "ko": "장기렌트 (법인)",
+          "en": "Long-term rental (corporate)"
+        }
+      },
+      {
+        "date": "2025-11-02",
+        "type": "insurance",
+        "description": {
+          "ko": "내차피해 없음, 침수 없음, 소유자 변경 없음",
+          "en": "No own-car damage, no flood, no owner change"
+        }
+      }
+    ],
+    "colorHex": "#1b1d24",
+    "spec": {
+      "engineCc": null,
+      "transmission": "auto",
+      "drive": "2wd",
+      "seats": 5,
+      "interiorColor": {
+        "ko": "블랙",
+        "en": "Black"
+      },
+      "firstRegistered": "2022-07-03"
+    },
+    "options": [
+      "navigation",
+      "hipass",
+      "rearCamera",
+      "sunroof",
+      "smartCruise",
+      "hud",
+      "blindSpot"
+    ],
+    "care": {
+      "oilChanged": null,
+      "acFilterChanged": "2026-03",
+      "battery12v": null,
+      "airQuality": "veryFresh",
+      "tires": [
+        {
+          "pos": "FL",
+          "mm": 5,
+          "kmLeft": 19000
+        },
+        {
+          "pos": "FR",
+          "mm": 5,
+          "kmLeft": 19000
+        },
+        {
+          "pos": "RL",
+          "mm": 4.3,
+          "kmLeft": 15000
+        },
+        {
+          "pos": "RR",
+          "mm": 4.3,
+          "kmLeft": 15000
+        }
+      ]
+    },
+    "inspection": {
+      "exterior": {},
+      "frame": {
+        "sheetMetal": 0,
+        "replaced": 0
+      },
+      "inspectedOn": "2026-11-15",
+      "opinion": null
+    },
+    "insurance": {
+      "ownDamageCount": 0,
+      "ownDamageAmountKrw": 0,
+      "flood": false,
+      "ownerChanges": 0
+    },
+    "packages": [
+      {
+        "ko": "컴포트 패키지",
+        "en": "Comfort package",
+        "priceKrw": 1650000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "앞좌석·측면 에어백",
+            "en": "Front and side airbags"
+          },
+          {
+            "ko": "ABS·차체자세제어장치(ESC)",
+            "en": "ABS and electronic stability control"
+          },
+          {
+            "ko": "타이어 공기압 경보",
+            "en": "Tyre pressure monitoring"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "전 좌석 파워윈도우",
+            "en": "Power windows"
+          },
+          {
+            "ko": "스마트키",
+            "en": "Smart key"
+          },
+          {
+            "ko": "자동 에어컨",
+            "en": "Automatic air conditioning"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "인포테인먼트",
+          "en": "Infotainment"
+        },
+        "items": [
+          {
+            "ko": "블루투스 핸즈프리",
+            "en": "Bluetooth hands-free"
+          },
+          {
+            "ko": "USB 충전 단자",
+            "en": "USB charging port"
+          },
+          {
+            "ko": "스티어링 휠 오디오 리모컨",
+            "en": "Steering-wheel audio controls"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c015",
+    "plate": "945나1438",
+    "brand": {
+      "ko": "KG모빌리티",
+      "en": "KG Mobility"
+    },
+    "model": {
+      "ko": "토레스",
+      "en": "Torres"
+    },
+    "trim": {
+      "ko": "1.5 터보 가솔린 T5",
+      "en": "1.5 Turbo Gasoline T5"
+    },
+    "year": 2024,
+    "mileageKm": 37641,
+    "fuel": "gasoline",
+    "bodyType": "suv",
+    "color": {
+      "ko": "그레이",
+      "en": "Gray"
+    },
+    "priceNewKrw": 31000000,
+    "monthlyFeeKrw": 293540,
+    "status": "available",
+    "location": {
+      "region": {
+        "ko": "부산",
+        "en": "Busan"
+      },
+      "lat": 35.1796,
+      "lng": 129.0756
+    },
+    "history": [
+      {
+        "date": "2023-06-22",
+        "type": "usage",
+        "description": {
+          "ko": "장기렌트 (개인)",
+          "en": "Long-term rental (individual)"
+        }
+      },
+      {
+        "date": "2024-02-08",
+        "type": "repair",
+        "costKrw": 2489000,
+        "description": {
+          "ko": "프런트 펜더(우) 판금",
+          "en": "Front fender (right) sheet-metal repair"
+        },
+        "parts": [
+          {
+            "ko": "프런트 펜더(우)",
+            "en": "Front fender (right)"
+          }
+        ]
+      },
+      {
+        "date": "2024-05-13",
+        "type": "repair",
+        "costKrw": 445000,
+        "description": {
+          "ko": "트렁크 리드 판금",
+          "en": "Trunk lid sheet-metal repair"
+        },
+        "parts": [
+          {
+            "ko": "트렁크 리드",
+            "en": "Trunk lid"
+          }
+        ]
+      }
+    ],
+    "colorHex": "#6b6f76",
+    "spec": {
+      "engineCc": 1497,
+      "transmission": "auto",
+      "drive": "2wd",
+      "seats": 5,
+      "interiorColor": {
+        "ko": "그레이",
+        "en": "Gray"
+      },
+      "firstRegistered": "2023-06-22"
+    },
+    "options": [
+      "rearCamera",
+      "heatedSeat",
+      "hud"
+    ],
+    "care": {
+      "oilChanged": "2026-07",
+      "acFilterChanged": "2026-07",
+      "battery12v": null,
+      "airQuality": "good",
+      "tires": [
+        {
+          "pos": "FL",
+          "mm": 6.8,
+          "kmLeft": 29000
+        },
+        {
+          "pos": "FR",
+          "mm": 6.8,
+          "kmLeft": 29000
+        },
+        {
+          "pos": "RL",
+          "mm": 6.1,
+          "kmLeft": 25000
+        },
+        {
+          "pos": "RR",
+          "mm": 6.1,
+          "kmLeft": 25000
+        }
+      ]
+    },
+    "inspection": {
+      "exterior": {
+        "fenderFR": "sheet-metal",
+        "trunk": "sheet-metal"
+      },
+      "frame": {
+        "sheetMetal": 1,
+        "replaced": 0
+      },
+      "inspectedOn": "2026-11-15",
+      "opinion": {
+        "ko": "프런트 펜더(우), 트렁크 리드 수리 외 특이사항 없음.",
+        "en": "Front fender (right), Trunk lid repaired; nothing else of note."
+      }
+    },
+    "insurance": {
+      "ownDamageCount": 2,
+      "ownDamageAmountKrw": 2934000,
+      "flood": false,
+      "ownerChanges": 0
+    },
+    "packages": [],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "앞좌석·측면 에어백",
+            "en": "Front and side airbags"
+          },
+          {
+            "ko": "ABS·차체자세제어장치(ESC)",
+            "en": "ABS and electronic stability control"
+          },
+          {
+            "ko": "타이어 공기압 경보",
+            "en": "Tyre pressure monitoring"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "전 좌석 파워윈도우",
+            "en": "Power windows"
+          },
+          {
+            "ko": "스마트키",
+            "en": "Smart key"
+          },
+          {
+            "ko": "자동 에어컨",
+            "en": "Automatic air conditioning"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "인포테인먼트",
+          "en": "Infotainment"
+        },
+        "items": [
+          {
+            "ko": "블루투스 핸즈프리",
+            "en": "Bluetooth hands-free"
+          },
+          {
+            "ko": "USB 충전 단자",
+            "en": "USB charging port"
+          },
+          {
+            "ko": "스티어링 휠 오디오 리모컨",
+            "en": "Steering-wheel audio controls"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c016",
+    "plate": "439사9929",
+    "brand": {
+      "ko": "KG모빌리티",
+      "en": "KG Mobility"
+    },
+    "model": {
+      "ko": "티볼리",
+      "en": "Tivoli"
+    },
+    "trim": {
+      "ko": "1.5 터보 가솔린 V5",
+      "en": "1.5 Turbo Gasoline V5"
+    },
+    "year": 2022,
+    "mileageKm": 76789,
+    "fuel": "gasoline",
+    "bodyType": "suv",
+    "color": {
+      "ko": "레드",
+      "en": "Red"
+    },
+    "priceNewKrw": 23000000,
+    "monthlyFeeKrw": 218190,
+    "status": "maintenance",
+    "location": {
+      "region": {
+        "ko": "대구",
+        "en": "Daegu"
+      },
+      "lat": 35.8714,
+      "lng": 128.6014
+    },
+    "history": [
+      {
+        "date": "2021-12-18",
+        "type": "usage",
+        "description": {
+          "ko": "장기렌트 (개인)",
+          "en": "Long-term rental (individual)"
+        }
+      },
+      {
+        "date": "2022-02-08",
+        "type": "repair",
+        "costKrw": 745000,
+        "description": {
+          "ko": "쿼터패널(좌) 판금",
+          "en": "Rear quarter (left) sheet-metal repair"
+        },
+        "parts": [
+          {
+            "ko": "쿼터패널(좌)",
+            "en": "Rear quarter (left)"
+          }
+        ]
+      }
+    ],
+    "colorHex": "#a3262a",
+    "spec": {
+      "engineCc": 1497,
+      "transmission": "auto",
+      "drive": "2wd",
+      "seats": 5,
+      "interiorColor": {
+        "ko": "그레이",
+        "en": "Gray"
+      },
+      "firstRegistered": "2021-12-18"
+    },
+    "options": [
+      "ventilatedSeat",
+      "hud",
+      "blindSpot"
+    ],
+    "care": {
+      "oilChanged": "2026-04",
+      "acFilterChanged": "2026-04",
+      "battery12v": null,
+      "airQuality": "veryFresh",
+      "tires": [
+        {
+          "pos": "FL",
+          "mm": 3.3,
+          "kmLeft": 9000
+        },
+        {
+          "pos": "FR",
+          "mm": 3.3,
+          "kmLeft": 9000
+        },
+        {
+          "pos": "RL",
+          "mm": 2.6,
+          "kmLeft": 5000
+        },
+        {
+          "pos": "RR",
+          "mm": 2.6,
+          "kmLeft": 5000
+        }
+      ]
+    },
+    "inspection": {
+      "exterior": {
+        "quarterRL": "sheet-metal"
+      },
+      "frame": {
+        "sheetMetal": 0,
+        "replaced": 0
+      },
+      "inspectedOn": "2026-11-15",
+      "opinion": {
+        "ko": "쿼터패널(좌) 수리 외 특이사항 없음.",
+        "en": "Rear quarter (left) repaired; nothing else of note."
+      }
+    },
+    "insurance": {
+      "ownDamageCount": 1,
+      "ownDamageAmountKrw": 745000,
+      "flood": false,
+      "ownerChanges": 0
+    },
+    "packages": [],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "앞좌석·측면 에어백",
+            "en": "Front and side airbags"
+          },
+          {
+            "ko": "ABS·차체자세제어장치(ESC)",
+            "en": "ABS and electronic stability control"
+          },
+          {
+            "ko": "타이어 공기압 경보",
+            "en": "Tyre pressure monitoring"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "전 좌석 파워윈도우",
+            "en": "Power windows"
+          },
+          {
+            "ko": "스마트키",
+            "en": "Smart key"
+          },
+          {
+            "ko": "자동 에어컨",
+            "en": "Automatic air conditioning"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "인포테인먼트",
+          "en": "Infotainment"
+        },
+        "items": [
+          {
+            "ko": "블루투스 핸즈프리",
+            "en": "Bluetooth hands-free"
+          },
+          {
+            "ko": "USB 충전 단자",
+            "en": "USB charging port"
+          },
+          {
+            "ko": "스티어링 휠 오디오 리모컨",
+            "en": "Steering-wheel audio controls"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c017",
+    "plate": "967사6791",
+    "brand": {
+      "ko": "르노",
+      "en": "Renault"
+    },
+    "model": {
+      "ko": "QM6",
+      "en": "QM6 (Koleos)"
+    },
+    "trim": {
+      "ko": "LPe 2.0 RE",
+      "en": "LPe 2.0 RE"
+    },
+    "year": 2022,
+    "mileageKm": 69739,
+    "fuel": "lpg",
+    "bodyType": "suv",
+    "color": {
+      "ko": "화이트",
+      "en": "White"
+    },
+    "priceNewKrw": 34000000,
+    "monthlyFeeKrw": 328850,
+    "status": "available",
+    "location": {
+      "region": {
+        "ko": "인천",
+        "en": "Incheon"
+      },
+      "lat": 37.4563,
+      "lng": 126.7052
+    },
+    "history": [
+      {
+        "date": "2021-02-20",
+        "type": "usage",
+        "description": {
+          "ko": "장기렌트 (법인)",
+          "en": "Long-term rental (corporate)"
+        }
+      },
+      {
+        "date": "2025-11-02",
+        "type": "insurance",
+        "description": {
+          "ko": "내차피해 없음, 침수 없음, 소유자 변경 없음",
+          "en": "No own-car damage, no flood, no owner change"
+        }
+      }
+    ],
+    "colorHex": "#f2f2f2",
+    "spec": {
+      "engineCc": 1998,
+      "transmission": "auto",
+      "drive": "2wd",
+      "seats": 5,
+      "interiorColor": {
+        "ko": "그레이",
+        "en": "Gray"
+      },
+      "firstRegistered": "2021-02-20"
+    },
+    "options": [
+      "heatedSeat",
+      "ventilatedSeat",
+      "smartCruise",
+      "hud"
+    ],
+    "care": {
+      "oilChanged": "2026-01",
+      "acFilterChanged": "2026-01",
+      "battery12v": null,
+      "airQuality": "fresh",
+      "tires": [
+        {
+          "pos": "FL",
+          "mm": 3.8,
+          "kmLeft": 12000
+        },
+        {
+          "pos": "FR",
+          "mm": 3.8,
+          "kmLeft": 12000
+        },
+        {
+          "pos": "RL",
+          "mm": 3.1,
+          "kmLeft": 8000
+        },
+        {
+          "pos": "RR",
+          "mm": 3.1,
+          "kmLeft": 8000
+        }
+      ]
+    },
+    "inspection": {
+      "exterior": {},
+      "frame": {
+        "sheetMetal": 0,
+        "replaced": 0
+      },
+      "inspectedOn": "2026-11-15",
+      "opinion": null
+    },
+    "insurance": {
+      "ownDamageCount": 0,
+      "ownDamageAmountKrw": 0,
+      "flood": false,
+      "ownerChanges": 0
+    },
+    "packages": [],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "앞좌석·측면 에어백",
+            "en": "Front and side airbags"
+          },
+          {
+            "ko": "ABS·차체자세제어장치(ESC)",
+            "en": "ABS and electronic stability control"
+          },
+          {
+            "ko": "타이어 공기압 경보",
+            "en": "Tyre pressure monitoring"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "전 좌석 파워윈도우",
+            "en": "Power windows"
+          },
+          {
+            "ko": "스마트키",
+            "en": "Smart key"
+          },
+          {
+            "ko": "자동 에어컨",
+            "en": "Automatic air conditioning"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "인포테인먼트",
+          "en": "Infotainment"
+        },
+        "items": [
+          {
+            "ko": "블루투스 핸즈프리",
+            "en": "Bluetooth hands-free"
+          },
+          {
+            "ko": "USB 충전 단자",
+            "en": "USB charging port"
+          },
+          {
+            "ko": "스티어링 휠 오디오 리모컨",
+            "en": "Steering-wheel audio controls"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c018",
+    "plate": "943사7359",
+    "brand": {
+      "ko": "르노",
+      "en": "Renault"
+    },
+    "model": {
+      "ko": "아르카나",
+      "en": "Arkana"
+    },
+    "trim": {
+      "ko": "1.3 터보 가솔린 RE",
+      "en": "1.3 Turbo Gasoline RE"
+    },
+    "year": 2023,
+    "mileageKm": 42535,
+    "fuel": "gasoline",
+    "bodyType": "suv",
+    "color": {
+      "ko": "블루",
+      "en": "Blue"
+    },
+    "priceNewKrw": 29000000,
+    "monthlyFeeKrw": 269340,
+    "status": "rented",
+    "location": {
+      "region": {
+        "ko": "인천",
+        "en": "Incheon"
+      },
+      "lat": 37.4563,
+      "lng": 126.7052
+    },
+    "history": [
+      {
+        "date": "2022-07-11",
+        "type": "usage",
+        "description": {
+          "ko": "장기렌트 (개인)",
+          "en": "Long-term rental (individual)"
+        }
+      },
+      {
+        "date": "2023-02-08",
+        "type": "repair",
+        "costKrw": 455000,
+        "description": {
+          "ko": "프런트도어(우) 판금",
+          "en": "Front door (right) sheet-metal repair"
+        },
+        "parts": [
+          {
+            "ko": "프런트도어(우)",
+            "en": "Front door (right)"
+          }
+        ]
+      }
+    ],
+    "colorHex": "#2b4a8c",
+    "spec": {
+      "engineCc": 1332,
+      "transmission": "auto",
+      "drive": "2wd",
+      "seats": 5,
+      "interiorColor": {
+        "ko": "그레이",
+        "en": "Gray"
+      },
+      "firstRegistered": "2022-07-11"
+    },
+    "options": [
+      "hipass",
+      "rearCamera",
+      "heatedSeat"
+    ],
+    "care": {
+      "oilChanged": "2026-09",
+      "acFilterChanged": "2026-09",
+      "battery12v": null,
+      "airQuality": "fresh",
+      "tires": [
+        {
+          "pos": "FL",
+          "mm": 4,
+          "kmLeft": 13000
+        },
+        {
+          "pos": "FR",
+          "mm": 4,
+          "kmLeft": 13000
+        },
+        {
+          "pos": "RL",
+          "mm": 3.3,
+          "kmLeft": 9000
+        },
+        {
+          "pos": "RR",
+          "mm": 3.3,
+          "kmLeft": 9000
+        }
+      ]
+    },
+    "inspection": {
+      "exterior": {
+        "doorFR": "sheet-metal"
+      },
+      "frame": {
+        "sheetMetal": 0,
+        "replaced": 0
+      },
+      "inspectedOn": "2026-11-15",
+      "opinion": {
+        "ko": "프런트도어(우) 수리 외 특이사항 없음.",
+        "en": "Front door (right) repaired; nothing else of note."
+      }
+    },
+    "insurance": {
+      "ownDamageCount": 1,
+      "ownDamageAmountKrw": 455000,
+      "flood": false,
+      "ownerChanges": 0
+    },
+    "packages": [],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "앞좌석·측면 에어백",
+            "en": "Front and side airbags"
+          },
+          {
+            "ko": "ABS·차체자세제어장치(ESC)",
+            "en": "ABS and electronic stability control"
+          },
+          {
+            "ko": "타이어 공기압 경보",
+            "en": "Tyre pressure monitoring"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "전 좌석 파워윈도우",
+            "en": "Power windows"
+          },
+          {
+            "ko": "스마트키",
+            "en": "Smart key"
+          },
+          {
+            "ko": "자동 에어컨",
+            "en": "Automatic air conditioning"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "인포테인먼트",
+          "en": "Infotainment"
+        },
+        "items": [
+          {
+            "ko": "블루투스 핸즈프리",
+            "en": "Bluetooth hands-free"
+          },
+          {
+            "ko": "USB 충전 단자",
+            "en": "USB charging port"
+          },
+          {
+            "ko": "스티어링 휠 오디오 리모컨",
+            "en": "Steering-wheel audio controls"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c019",
+    "plate": "119라7045",
+    "brand": {
+      "ko": "벤츠",
+      "en": "Mercedes-Benz"
+    },
+    "model": {
+      "ko": "E-클래스",
+      "en": "E-Class"
+    },
+    "trim": {
+      "ko": "E 300 4MATIC",
+      "en": "E 300 4MATIC"
+    },
+    "year": 2023,
+    "mileageKm": 66179,
+    "fuel": "gasoline",
+    "bodyType": "sedan",
+    "color": {
+      "ko": "블랙",
+      "en": "Black"
+    },
+    "priceNewKrw": 88000000,
+    "monthlyFeeKrw": 843340,
+    "status": "available",
+    "location": {
+      "region": {
+        "ko": "서울",
+        "en": "Seoul"
+      },
+      "lat": 37.5219,
+      "lng": 126.9245
+    },
+    "history": [
+      {
+        "date": "2022-03-21",
+        "type": "usage",
+        "description": {
+          "ko": "장기렌트 (법인)",
+          "en": "Long-term rental (corporate)"
+        }
+      },
+      {
+        "date": "2025-11-02",
+        "type": "insurance",
+        "description": {
+          "ko": "내차피해 없음, 침수 없음, 소유자 변경 없음",
+          "en": "No own-car damage, no flood, no owner change"
+        }
+      }
+    ],
+    "colorHex": "#1b1d24",
+    "spec": {
+      "engineCc": 1999,
+      "transmission": "auto",
+      "drive": "4wd",
+      "seats": 5,
+      "interiorColor": {
+        "ko": "블랙",
+        "en": "Black"
+      },
+      "firstRegistered": "2022-03-21"
+    },
+    "options": [
+      "navigation",
+      "hipass",
+      "rearCamera",
+      "ventilatedSeat",
+      "sunroof",
+      "smartCruise",
+      "hud",
+      "blindSpot"
+    ],
+    "care": {
+      "oilChanged": "2026-07",
+      "acFilterChanged": "2026-07",
+      "battery12v": null,
+      "airQuality": "good",
+      "tires": [
+        {
+          "pos": "FL",
+          "mm": 3.2,
+          "kmLeft": 9000
+        },
+        {
+          "pos": "FR",
+          "mm": 3.2,
+          "kmLeft": 9000
+        },
+        {
+          "pos": "RL",
+          "mm": 2.5,
+          "kmLeft": 5000
+        },
+        {
+          "pos": "RR",
+          "mm": 2.5,
+          "kmLeft": 5000
+        }
+      ]
+    },
+    "inspection": {
+      "exterior": {},
+      "frame": {
+        "sheetMetal": 0,
+        "replaced": 0
+      },
+      "inspectedOn": "2026-11-15",
+      "opinion": null
+    },
+    "insurance": {
+      "ownDamageCount": 0,
+      "ownDamageAmountKrw": 0,
+      "flood": false,
+      "ownerChanges": 0
+    },
+    "packages": [
+      {
+        "ko": "컴포트 패키지",
+        "en": "Comfort package",
+        "priceKrw": 1050000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "앞좌석·측면 에어백",
+            "en": "Front and side airbags"
+          },
+          {
+            "ko": "ABS·차체자세제어장치(ESC)",
+            "en": "ABS and electronic stability control"
+          },
+          {
+            "ko": "타이어 공기압 경보",
+            "en": "Tyre pressure monitoring"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "전 좌석 파워윈도우",
+            "en": "Power windows"
+          },
+          {
+            "ko": "스마트키",
+            "en": "Smart key"
+          },
+          {
+            "ko": "자동 에어컨",
+            "en": "Automatic air conditioning"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "인포테인먼트",
+          "en": "Infotainment"
+        },
+        "items": [
+          {
+            "ko": "블루투스 핸즈프리",
+            "en": "Bluetooth hands-free"
+          },
+          {
+            "ko": "USB 충전 단자",
+            "en": "USB charging port"
+          },
+          {
+            "ko": "스티어링 휠 오디오 리모컨",
+            "en": "Steering-wheel audio controls"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c020",
+    "plate": "289나8734",
+    "brand": {
+      "ko": "벤츠",
+      "en": "Mercedes-Benz"
+    },
+    "model": {
+      "ko": "GLC",
+      "en": "GLC"
+    },
+    "trim": {
+      "ko": "GLC 300 4MATIC",
+      "en": "GLC 300 4MATIC"
+    },
+    "year": 2022,
+    "mileageKm": 52110,
+    "fuel": "gasoline",
+    "bodyType": "suv",
+    "color": {
+      "ko": "화이트",
+      "en": "White"
+    },
+    "priceNewKrw": 82000000,
+    "monthlyFeeKrw": 734530,
+    "status": "available",
+    "location": {
+      "region": {
+        "ko": "서울",
+        "en": "Seoul"
+      },
+      "lat": 37.5219,
+      "lng": 126.9245
+    },
+    "history": [
+      {
+        "date": "2021-08-22",
+        "type": "usage",
+        "description": {
+          "ko": "장기렌트 (개인)",
+          "en": "Long-term rental (individual)"
+        }
+      },
+      {
+        "date": "2022-02-08",
+        "type": "repair",
+        "costKrw": 628000,
+        "description": {
+          "ko": "프런트 펜더(좌) 판금",
+          "en": "Front fender (left) sheet-metal repair"
+        },
+        "parts": [
+          {
+            "ko": "프런트 펜더(좌)",
+            "en": "Front fender (left)"
+          }
+        ]
+      },
+      {
+        "date": "2022-05-13",
+        "type": "repair",
+        "costKrw": 867000,
+        "description": {
+          "ko": "리어도어(좌) 판금",
+          "en": "Rear door (left) sheet-metal repair"
+        },
+        "parts": [
+          {
+            "ko": "리어도어(좌)",
+            "en": "Rear door (left)"
+          }
+        ]
+      }
+    ],
+    "colorHex": "#f2f2f2",
+    "spec": {
+      "engineCc": 1999,
+      "transmission": "auto",
+      "drive": "4wd",
+      "seats": 5,
+      "interiorColor": {
+        "ko": "블랙",
+        "en": "Black"
+      },
+      "firstRegistered": "2021-08-22"
+    },
+    "options": [
+      "navigation",
+      "hipass",
+      "rearCamera",
+      "heatedSeat",
+      "ventilatedSeat",
+      "sunroof",
+      "smartCruise",
+      "hud",
+      "blindSpot"
+    ],
+    "care": {
+      "oilChanged": "2026-02",
+      "acFilterChanged": "2026-02",
+      "battery12v": null,
+      "airQuality": "good",
+      "tires": [
+        {
+          "pos": "FL",
+          "mm": 6.6,
+          "kmLeft": 28000
+        },
+        {
+          "pos": "FR",
+          "mm": 6.6,
+          "kmLeft": 28000
+        },
+        {
+          "pos": "RL",
+          "mm": 5.9,
+          "kmLeft": 24000
+        },
+        {
+          "pos": "RR",
+          "mm": 5.9,
+          "kmLeft": 24000
+        }
+      ]
+    },
+    "inspection": {
+      "exterior": {
+        "fenderFL": "sheet-metal",
+        "doorRL": "sheet-metal"
+      },
+      "frame": {
+        "sheetMetal": 0,
+        "replaced": 0
+      },
+      "inspectedOn": "2026-11-15",
+      "opinion": {
+        "ko": "프런트 펜더(좌), 리어도어(좌) 수리 외 특이사항 없음.",
+        "en": "Front fender (left), Rear door (left) repaired; nothing else of note."
+      }
+    },
+    "insurance": {
+      "ownDamageCount": 1,
+      "ownDamageAmountKrw": 1495000,
+      "flood": false,
+      "ownerChanges": 0
+    },
+    "packages": [
+      {
+        "ko": "컴포트 패키지",
+        "en": "Comfort package",
+        "priceKrw": 1570000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "앞좌석·측면 에어백",
+            "en": "Front and side airbags"
+          },
+          {
+            "ko": "ABS·차체자세제어장치(ESC)",
+            "en": "ABS and electronic stability control"
+          },
+          {
+            "ko": "타이어 공기압 경보",
+            "en": "Tyre pressure monitoring"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "전 좌석 파워윈도우",
+            "en": "Power windows"
+          },
+          {
+            "ko": "스마트키",
+            "en": "Smart key"
+          },
+          {
+            "ko": "자동 에어컨",
+            "en": "Automatic air conditioning"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "인포테인먼트",
+          "en": "Infotainment"
+        },
+        "items": [
+          {
+            "ko": "블루투스 핸즈프리",
+            "en": "Bluetooth hands-free"
+          },
+          {
+            "ko": "USB 충전 단자",
+            "en": "USB charging port"
+          },
+          {
+            "ko": "스티어링 휠 오디오 리모컨",
+            "en": "Steering-wheel audio controls"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c021",
+    "plate": "774바3156",
+    "brand": {
+      "ko": "BMW",
+      "en": "BMW"
+    },
+    "model": {
+      "ko": "5시리즈",
+      "en": "5 Series"
+    },
+    "trim": {
+      "ko": "520i M 스포츠",
+      "en": "520i M Sport"
+    },
+    "year": 2023,
+    "mileageKm": 50527,
+    "fuel": "gasoline",
+    "bodyType": "sedan",
+    "color": {
+      "ko": "그레이",
+      "en": "Gray"
+    },
+    "priceNewKrw": 72000000,
+    "monthlyFeeKrw": 680850,
+    "status": "rented",
+    "location": {
+      "region": {
+        "ko": "서울",
+        "en": "Seoul"
+      },
+      "lat": 37.5219,
+      "lng": 126.9245
+    },
+    "history": [
+      {
+        "date": "2022-01-24",
+        "type": "usage",
+        "description": {
+          "ko": "장기렌트 (법인)",
+          "en": "Long-term rental (corporate)"
+        }
+      },
+      {
+        "date": "2025-11-02",
+        "type": "insurance",
+        "description": {
+          "ko": "내차피해 없음, 침수 없음, 소유자 변경 없음",
+          "en": "No own-car damage, no flood, no owner change"
+        }
+      }
+    ],
+    "colorHex": "#6b6f76",
+    "spec": {
+      "engineCc": 1998,
+      "transmission": "auto",
+      "drive": "2wd",
+      "seats": 5,
+      "interiorColor": {
+        "ko": "블랙",
+        "en": "Black"
+      },
+      "firstRegistered": "2022-01-24"
+    },
+    "options": [
+      "navigation",
+      "hipass",
+      "ventilatedSeat",
+      "sunroof",
+      "hud",
+      "blindSpot"
+    ],
+    "care": {
+      "oilChanged": "2026-02",
+      "acFilterChanged": "2026-02",
+      "battery12v": null,
+      "airQuality": "fresh",
+      "tires": [
+        {
+          "pos": "FL",
+          "mm": 3.2,
+          "kmLeft": 9000
+        },
+        {
+          "pos": "FR",
+          "mm": 3.2,
+          "kmLeft": 9000
+        },
+        {
+          "pos": "RL",
+          "mm": 2.5,
+          "kmLeft": 5000
+        },
+        {
+          "pos": "RR",
+          "mm": 2.5,
+          "kmLeft": 5000
+        }
+      ]
+    },
+    "inspection": {
+      "exterior": {},
+      "frame": {
+        "sheetMetal": 0,
+        "replaced": 0
+      },
+      "inspectedOn": "2026-11-15",
+      "opinion": null
+    },
+    "insurance": {
+      "ownDamageCount": 0,
+      "ownDamageAmountKrw": 0,
+      "flood": false,
+      "ownerChanges": 0
+    },
+    "packages": [
+      {
+        "ko": "컴포트 패키지",
+        "en": "Comfort package",
+        "priceKrw": 940000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "앞좌석·측면 에어백",
+            "en": "Front and side airbags"
+          },
+          {
+            "ko": "ABS·차체자세제어장치(ESC)",
+            "en": "ABS and electronic stability control"
+          },
+          {
+            "ko": "타이어 공기압 경보",
+            "en": "Tyre pressure monitoring"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "전 좌석 파워윈도우",
+            "en": "Power windows"
+          },
+          {
+            "ko": "스마트키",
+            "en": "Smart key"
+          },
+          {
+            "ko": "자동 에어컨",
+            "en": "Automatic air conditioning"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "인포테인먼트",
+          "en": "Infotainment"
+        },
+        "items": [
+          {
+            "ko": "블루투스 핸즈프리",
+            "en": "Bluetooth hands-free"
+          },
+          {
+            "ko": "USB 충전 단자",
+            "en": "USB charging port"
+          },
+          {
+            "ko": "스티어링 휠 오디오 리모컨",
+            "en": "Steering-wheel audio controls"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c022",
+    "plate": "656호4172",
+    "brand": {
+      "ko": "BMW",
+      "en": "BMW"
+    },
+    "model": {
+      "ko": "X3",
+      "en": "X3"
+    },
+    "trim": {
+      "ko": "xDrive20d",
+      "en": "xDrive20d"
+    },
+    "year": 2022,
+    "mileageKm": 59948,
+    "fuel": "diesel",
+    "bodyType": "suv",
+    "color": {
+      "ko": "블랙",
+      "en": "Black"
+    },
+    "priceNewKrw": 70000000,
+    "monthlyFeeKrw": 661700,
+    "status": "available",
+    "location": {
+      "region": {
+        "ko": "부산",
+        "en": "Busan"
+      },
+      "lat": 35.1796,
+      "lng": 129.0756
+    },
+    "history": [
+      {
+        "date": "2021-02-07",
+        "type": "usage",
+        "description": {
+          "ko": "장기렌트 (법인)",
+          "en": "Long-term rental (corporate)"
+        }
+      },
+      {
+        "date": "2022-02-08",
+        "type": "panel",
+        "costKrw": 945000,
+        "description": {
+          "ko": "프런트도어(우) 교환",
+          "en": "Front door (right) replaced"
+        },
+        "parts": [
+          {
+            "ko": "프런트도어(우)",
+            "en": "Front door (right)"
+          }
+        ]
+      },
+      {
+        "date": "2022-05-13",
+        "type": "panel",
+        "costKrw": 2325000,
+        "description": {
+          "ko": "프런트도어(좌) 교환",
+          "en": "Front door (left) replaced"
+        },
+        "parts": [
+          {
+            "ko": "프런트도어(좌)",
+            "en": "Front door (left)"
+          }
+        ]
+      }
+    ],
+    "colorHex": "#1b1d24",
+    "spec": {
+      "engineCc": 1995,
+      "transmission": "auto",
+      "drive": "4wd",
+      "seats": 5,
+      "interiorColor": {
+        "ko": "블랙",
+        "en": "Black"
+      },
+      "firstRegistered": "2021-02-07"
+    },
+    "options": [
+      "navigation",
+      "hipass",
+      "rearCamera",
+      "heatedSeat",
+      "ventilatedSeat",
+      "smartCruise",
+      "hud",
+      "blindSpot"
+    ],
+    "care": {
+      "oilChanged": "2026-04",
+      "acFilterChanged": "2026-04",
+      "battery12v": null,
+      "airQuality": "good",
+      "tires": [
+        {
+          "pos": "FL",
+          "mm": 6.9,
+          "kmLeft": 29000
+        },
+        {
+          "pos": "FR",
+          "mm": 6.9,
+          "kmLeft": 29000
+        },
+        {
+          "pos": "RL",
+          "mm": 6.2,
+          "kmLeft": 25000
+        },
+        {
+          "pos": "RR",
+          "mm": 6.2,
+          "kmLeft": 25000
+        }
+      ]
+    },
+    "inspection": {
+      "exterior": {
+        "doorFR": "replaced",
+        "doorFL": "replaced"
+      },
+      "frame": {
+        "sheetMetal": 1,
+        "replaced": 0
+      },
+      "inspectedOn": "2026-11-15",
+      "opinion": {
+        "ko": "프런트도어(우), 프런트도어(좌) 수리 외 특이사항 없음.",
+        "en": "Front door (right), Front door (left) repaired; nothing else of note."
+      }
+    },
+    "insurance": {
+      "ownDamageCount": 2,
+      "ownDamageAmountKrw": 3270000,
+      "flood": false,
+      "ownerChanges": 0
+    },
+    "packages": [
+      {
+        "ko": "컴포트 패키지",
+        "en": "Comfort package",
+        "priceKrw": 1040000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "앞좌석·측면 에어백",
+            "en": "Front and side airbags"
+          },
+          {
+            "ko": "ABS·차체자세제어장치(ESC)",
+            "en": "ABS and electronic stability control"
+          },
+          {
+            "ko": "타이어 공기압 경보",
+            "en": "Tyre pressure monitoring"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "전 좌석 파워윈도우",
+            "en": "Power windows"
+          },
+          {
+            "ko": "스마트키",
+            "en": "Smart key"
+          },
+          {
+            "ko": "자동 에어컨",
+            "en": "Automatic air conditioning"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "인포테인먼트",
+          "en": "Infotainment"
+        },
+        "items": [
+          {
+            "ko": "블루투스 핸즈프리",
+            "en": "Bluetooth hands-free"
+          },
+          {
+            "ko": "USB 충전 단자",
+            "en": "USB charging port"
+          },
+          {
+            "ko": "스티어링 휠 오디오 리모컨",
+            "en": "Steering-wheel audio controls"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c023",
+    "plate": "164마9656",
+    "brand": {
+      "ko": "렉서스",
+      "en": "Lexus"
+    },
+    "model": {
+      "ko": "ES",
+      "en": "ES"
+    },
+    "trim": {
+      "ko": "ES300h 프레스티지",
+      "en": "ES300h Prestige"
+    },
+    "year": 2023,
+    "mileageKm": 46012,
+    "fuel": "hybrid",
+    "bodyType": "sedan",
+    "color": {
+      "ko": "화이트",
+      "en": "White"
+    },
+    "priceNewKrw": 66000000,
+    "monthlyFeeKrw": 608790,
+    "status": "available",
+    "location": {
+      "region": {
+        "ko": "서울",
+        "en": "Seoul"
+      },
+      "lat": 37.5219,
+      "lng": 126.9245
+    },
+    "history": [
+      {
+        "date": "2022-08-06",
+        "type": "usage",
+        "description": {
+          "ko": "장기렌트 (법인)",
+          "en": "Long-term rental (corporate)"
+        }
+      },
+      {
+        "date": "2025-11-02",
+        "type": "insurance",
+        "description": {
+          "ko": "내차피해 없음, 침수 없음, 소유자 변경 없음",
+          "en": "No own-car damage, no flood, no owner change"
+        }
+      }
+    ],
+    "colorHex": "#f2f2f2",
+    "spec": {
+      "engineCc": 2487,
+      "transmission": "auto",
+      "drive": "2wd",
+      "seats": 5,
+      "interiorColor": {
+        "ko": "블랙",
+        "en": "Black"
+      },
+      "firstRegistered": "2022-08-06"
+    },
+    "options": [
+      "navigation",
+      "hipass",
+      "rearCamera",
+      "heatedSeat",
+      "ventilatedSeat",
+      "smartCruise",
+      "hud",
+      "blindSpot"
+    ],
+    "care": {
+      "oilChanged": "2026-09",
+      "acFilterChanged": "2026-09",
+      "battery12v": null,
+      "airQuality": "good",
+      "tires": [
+        {
+          "pos": "FL",
+          "mm": 4.6,
+          "kmLeft": 16000
+        },
+        {
+          "pos": "FR",
+          "mm": 4.6,
+          "kmLeft": 16000
+        },
+        {
+          "pos": "RL",
+          "mm": 3.9,
+          "kmLeft": 13000
+        },
+        {
+          "pos": "RR",
+          "mm": 3.9,
+          "kmLeft": 13000
+        }
+      ]
+    },
+    "inspection": {
+      "exterior": {},
+      "frame": {
+        "sheetMetal": 0,
+        "replaced": 0
+      },
+      "inspectedOn": "2026-11-15",
+      "opinion": null
+    },
+    "insurance": {
+      "ownDamageCount": 0,
+      "ownDamageAmountKrw": 0,
+      "flood": false,
+      "ownerChanges": 1
+    },
+    "packages": [
+      {
+        "ko": "컴포트 패키지",
+        "en": "Comfort package",
+        "priceKrw": 1110000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "앞좌석·측면 에어백",
+            "en": "Front and side airbags"
+          },
+          {
+            "ko": "ABS·차체자세제어장치(ESC)",
+            "en": "ABS and electronic stability control"
+          },
+          {
+            "ko": "타이어 공기압 경보",
+            "en": "Tyre pressure monitoring"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "전 좌석 파워윈도우",
+            "en": "Power windows"
+          },
+          {
+            "ko": "스마트키",
+            "en": "Smart key"
+          },
+          {
+            "ko": "자동 에어컨",
+            "en": "Automatic air conditioning"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "인포테인먼트",
+          "en": "Infotainment"
+        },
+        "items": [
+          {
+            "ko": "블루투스 핸즈프리",
+            "en": "Bluetooth hands-free"
+          },
+          {
+            "ko": "USB 충전 단자",
+            "en": "USB charging port"
+          },
+          {
+            "ko": "스티어링 휠 오디오 리모컨",
+            "en": "Steering-wheel audio controls"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c024",
+    "plate": "707마4312",
+    "brand": {
+      "ko": "렉서스",
+      "en": "Lexus"
+    },
+    "model": {
+      "ko": "RX",
+      "en": "RX"
+    },
+    "trim": {
+      "ko": "RX450h",
+      "en": "RX450h"
+    },
+    "year": 2022,
+    "mileageKm": 61197,
+    "fuel": "hybrid",
+    "bodyType": "suv",
+    "color": {
+      "ko": "실버",
+      "en": "Silver"
+    },
+    "priceNewKrw": 92000000,
+    "monthlyFeeKrw": 830170,
+    "status": "maintenance",
+    "location": {
+      "region": {
+        "ko": "서울",
+        "en": "Seoul"
+      },
+      "lat": 37.5219,
+      "lng": 126.9245
+    },
+    "history": [
+      {
+        "date": "2021-06-02",
+        "type": "usage",
+        "description": {
+          "ko": "장기렌트 (법인)",
+          "en": "Long-term rental (corporate)"
+        }
+      },
+      {
+        "date": "2022-02-08",
+        "type": "repair",
+        "costKrw": 827000,
+        "description": {
+          "ko": "프런트 범퍼 판금",
+          "en": "Front bumper sheet-metal repair"
+        },
+        "parts": [
+          {
+            "ko": "프런트 범퍼",
+            "en": "Front bumper"
+          }
+        ]
+      },
+      {
+        "date": "2022-05-13",
+        "type": "repair",
+        "costKrw": 407000,
+        "description": {
+          "ko": "프런트도어(우) 판금",
+          "en": "Front door (right) sheet-metal repair"
+        },
+        "parts": [
+          {
+            "ko": "프런트도어(우)",
+            "en": "Front door (right)"
+          }
+        ]
+      }
+    ],
+    "colorHex": "#b9bcc2",
+    "spec": {
+      "engineCc": 3456,
+      "transmission": "auto",
+      "drive": "4wd",
+      "seats": 5,
+      "interiorColor": {
+        "ko": "블랙",
+        "en": "Black"
+      },
+      "firstRegistered": "2021-06-02"
+    },
+    "options": [
+      "navigation",
+      "hipass",
+      "rearCamera",
+      "heatedSeat",
+      "ventilatedSeat",
+      "sunroof",
+      "smartCruise",
+      "hud",
+      "blindSpot"
+    ],
+    "care": {
+      "oilChanged": "2026-09",
+      "acFilterChanged": "2026-09",
+      "battery12v": null,
+      "airQuality": "fresh",
+      "tires": [
+        {
+          "pos": "FL",
+          "mm": 4.2,
+          "kmLeft": 14000
+        },
+        {
+          "pos": "FR",
+          "mm": 4.2,
+          "kmLeft": 14000
+        },
+        {
+          "pos": "RL",
+          "mm": 3.5,
+          "kmLeft": 10000
+        },
+        {
+          "pos": "RR",
+          "mm": 3.5,
+          "kmLeft": 10000
+        }
+      ]
+    },
+    "inspection": {
+      "exterior": {
+        "frontBumper": "sheet-metal",
+        "doorFR": "sheet-metal"
+      },
+      "frame": {
+        "sheetMetal": 0,
+        "replaced": 0
+      },
+      "inspectedOn": "2026-11-15",
+      "opinion": {
+        "ko": "프런트 범퍼, 프런트도어(우) 수리 외 특이사항 없음.",
+        "en": "Front bumper, Front door (right) repaired; nothing else of note."
+      }
+    },
+    "insurance": {
+      "ownDamageCount": 1,
+      "ownDamageAmountKrw": 1234000,
+      "flood": false,
+      "ownerChanges": 0
+    },
+    "packages": [
+      {
+        "ko": "컴포트 패키지",
+        "en": "Comfort package",
+        "priceKrw": 1650000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "앞좌석·측면 에어백",
+            "en": "Front and side airbags"
+          },
+          {
+            "ko": "ABS·차체자세제어장치(ESC)",
+            "en": "ABS and electronic stability control"
+          },
+          {
+            "ko": "타이어 공기압 경보",
+            "en": "Tyre pressure monitoring"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "전 좌석 파워윈도우",
+            "en": "Power windows"
+          },
+          {
+            "ko": "스마트키",
+            "en": "Smart key"
+          },
+          {
+            "ko": "자동 에어컨",
+            "en": "Automatic air conditioning"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "인포테인먼트",
+          "en": "Infotainment"
+        },
+        "items": [
+          {
+            "ko": "블루투스 핸즈프리",
+            "en": "Bluetooth hands-free"
+          },
+          {
+            "ko": "USB 충전 단자",
+            "en": "USB charging port"
+          },
+          {
+            "ko": "스티어링 휠 오디오 리모컨",
+            "en": "Steering-wheel audio controls"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c025",
+    "plate": "571자6275",
+    "brand": {
+      "ko": "아우디",
+      "en": "Audi"
+    },
+    "model": {
+      "ko": "A6",
+      "en": "A6"
+    },
+    "trim": {
+      "ko": "45 TFSI 콰트로",
+      "en": "45 TFSI quattro"
+    },
+    "year": 2023,
+    "mileageKm": 49833,
+    "fuel": "gasoline",
+    "bodyType": "sedan",
+    "color": {
+      "ko": "블랙",
+      "en": "Black"
+    },
+    "priceNewKrw": 79000000,
+    "monthlyFeeKrw": 763120,
+    "status": "available",
+    "location": {
+      "region": {
+        "ko": "서울",
+        "en": "Seoul"
+      },
+      "lat": 37.5219,
+      "lng": 126.9245
+    },
+    "history": [
+      {
+        "date": "2022-12-19",
+        "type": "usage",
+        "description": {
+          "ko": "장기렌트 (법인)",
+          "en": "Long-term rental (corporate)"
+        }
+      },
+      {
+        "date": "2025-11-02",
+        "type": "insurance",
+        "description": {
+          "ko": "내차피해 없음, 침수 없음, 소유자 변경 없음",
+          "en": "No own-car damage, no flood, no owner change"
+        }
+      }
+    ],
+    "colorHex": "#1b1d24",
+    "spec": {
+      "engineCc": 1984,
+      "transmission": "auto",
+      "drive": "4wd",
+      "seats": 5,
+      "interiorColor": {
+        "ko": "블랙",
+        "en": "Black"
+      },
+      "firstRegistered": "2022-12-19"
+    },
+    "options": [
+      "navigation",
+      "hipass",
+      "rearCamera",
+      "ventilatedSeat",
+      "smartCruise",
+      "hud"
+    ],
+    "care": {
+      "oilChanged": "2026-06",
+      "acFilterChanged": "2026-06",
+      "battery12v": null,
+      "airQuality": "fresh",
+      "tires": [
+        {
+          "pos": "FL",
+          "mm": 6.2,
+          "kmLeft": 25000
+        },
+        {
+          "pos": "FR",
+          "mm": 6.2,
+          "kmLeft": 25000
+        },
+        {
+          "pos": "RL",
+          "mm": 5.5,
+          "kmLeft": 21000
+        },
+        {
+          "pos": "RR",
+          "mm": 5.5,
+          "kmLeft": 21000
+        }
+      ]
+    },
+    "inspection": {
+      "exterior": {},
+      "frame": {
+        "sheetMetal": 0,
+        "replaced": 0
+      },
+      "inspectedOn": "2026-11-15",
+      "opinion": null
+    },
+    "insurance": {
+      "ownDamageCount": 0,
+      "ownDamageAmountKrw": 0,
+      "flood": false,
+      "ownerChanges": 0
+    },
+    "packages": [
+      {
+        "ko": "컴포트 패키지",
+        "en": "Comfort package",
+        "priceKrw": 950000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "앞좌석·측면 에어백",
+            "en": "Front and side airbags"
+          },
+          {
+            "ko": "ABS·차체자세제어장치(ESC)",
+            "en": "ABS and electronic stability control"
+          },
+          {
+            "ko": "타이어 공기압 경보",
+            "en": "Tyre pressure monitoring"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "전 좌석 파워윈도우",
+            "en": "Power windows"
+          },
+          {
+            "ko": "스마트키",
+            "en": "Smart key"
+          },
+          {
+            "ko": "자동 에어컨",
+            "en": "Automatic air conditioning"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "인포테인먼트",
+          "en": "Infotainment"
+        },
+        "items": [
+          {
+            "ko": "블루투스 핸즈프리",
+            "en": "Bluetooth hands-free"
+          },
+          {
+            "ko": "USB 충전 단자",
+            "en": "USB charging port"
+          },
+          {
+            "ko": "스티어링 휠 오디오 리모컨",
+            "en": "Steering-wheel audio controls"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c026",
+    "plate": "510라9614",
+    "brand": {
+      "ko": "아우디",
+      "en": "Audi"
+    },
+    "model": {
+      "ko": "Q5",
+      "en": "Q5"
+    },
+    "trim": {
+      "ko": "40 TDI 콰트로",
+      "en": "40 TDI quattro"
+    },
+    "year": 2022,
+    "mileageKm": 69721,
+    "fuel": "diesel",
+    "bodyType": "suv",
+    "color": {
+      "ko": "그레이",
+      "en": "Gray"
+    },
+    "priceNewKrw": 70000000,
+    "monthlyFeeKrw": 623850,
+    "status": "rented",
+    "location": {
+      "region": {
+        "ko": "대전",
+        "en": "Daejeon"
+      },
+      "lat": 36.3504,
+      "lng": 127.3845
+    },
+    "history": [
+      {
+        "date": "2021-07-14",
+        "type": "usage",
+        "description": {
+          "ko": "장기렌트 (개인)",
+          "en": "Long-term rental (individual)"
+        }
+      },
+      {
+        "date": "2022-02-08",
+        "type": "repair",
+        "costKrw": 458000,
+        "description": {
+          "ko": "리어 범퍼 판금",
+          "en": "Rear bumper sheet-metal repair"
+        },
+        "parts": [
+          {
+            "ko": "리어 범퍼",
+            "en": "Rear bumper"
+          }
+        ]
+      }
+    ],
+    "colorHex": "#6b6f76",
+    "spec": {
+      "engineCc": 1968,
+      "transmission": "auto",
+      "drive": "4wd",
+      "seats": 5,
+      "interiorColor": {
+        "ko": "블랙",
+        "en": "Black"
+      },
+      "firstRegistered": "2021-07-14"
+    },
+    "options": [
+      "navigation",
+      "hipass",
+      "rearCamera",
+      "heatedSeat",
+      "ventilatedSeat",
+      "sunroof",
+      "smartCruise",
+      "hud"
+    ],
+    "care": {
+      "oilChanged": "2026-03",
+      "acFilterChanged": "2026-03",
+      "battery12v": null,
+      "airQuality": "fresh",
+      "tires": [
+        {
+          "pos": "FL",
+          "mm": 4.2,
+          "kmLeft": 14000
+        },
+        {
+          "pos": "FR",
+          "mm": 4.2,
+          "kmLeft": 14000
+        },
+        {
+          "pos": "RL",
+          "mm": 3.5,
+          "kmLeft": 10000
+        },
+        {
+          "pos": "RR",
+          "mm": 3.5,
+          "kmLeft": 10000
+        }
+      ]
+    },
+    "inspection": {
+      "exterior": {
+        "rearBumper": "sheet-metal"
+      },
+      "frame": {
+        "sheetMetal": 0,
+        "replaced": 0
+      },
+      "inspectedOn": "2026-11-15",
+      "opinion": {
+        "ko": "리어 범퍼 수리 외 특이사항 없음.",
+        "en": "Rear bumper repaired; nothing else of note."
+      }
+    },
+    "insurance": {
+      "ownDamageCount": 1,
+      "ownDamageAmountKrw": 458000,
+      "flood": false,
+      "ownerChanges": 0
+    },
+    "packages": [
+      {
+        "ko": "컴포트 패키지",
+        "en": "Comfort package",
+        "priceKrw": 1240000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "앞좌석·측면 에어백",
+            "en": "Front and side airbags"
+          },
+          {
+            "ko": "ABS·차체자세제어장치(ESC)",
+            "en": "ABS and electronic stability control"
+          },
+          {
+            "ko": "타이어 공기압 경보",
+            "en": "Tyre pressure monitoring"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "전 좌석 파워윈도우",
+            "en": "Power windows"
+          },
+          {
+            "ko": "스마트키",
+            "en": "Smart key"
+          },
+          {
+            "ko": "자동 에어컨",
+            "en": "Automatic air conditioning"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "인포테인먼트",
+          "en": "Infotainment"
+        },
+        "items": [
+          {
+            "ko": "블루투스 핸즈프리",
+            "en": "Bluetooth hands-free"
+          },
+          {
+            "ko": "USB 충전 단자",
+            "en": "USB charging port"
+          },
+          {
+            "ko": "스티어링 휠 오디오 리모컨",
+            "en": "Steering-wheel audio controls"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c027",
+    "plate": "643아3214",
+    "brand": {
+      "ko": "볼보",
+      "en": "Volvo"
+    },
+    "model": {
+      "ko": "XC60",
+      "en": "XC60"
+    },
+    "trim": {
+      "ko": "B5 AWD 인스크립션",
+      "en": "B5 AWD Inscription"
+    },
+    "year": 2023,
+    "mileageKm": 52543,
+    "fuel": "hybrid",
+    "bodyType": "suv",
+    "color": {
+      "ko": "화이트",
+      "en": "White"
+    },
+    "priceNewKrw": 71000000,
+    "monthlyFeeKrw": 633840,
+    "status": "available",
+    "location": {
+      "region": {
+        "ko": "서울",
+        "en": "Seoul"
+      },
+      "lat": 37.5219,
+      "lng": 126.9245
+    },
+    "history": [
+      {
+        "date": "2022-12-19",
+        "type": "usage",
+        "description": {
+          "ko": "장기렌트 (개인)",
+          "en": "Long-term rental (individual)"
+        }
+      },
+      {
+        "date": "2025-11-02",
+        "type": "insurance",
+        "description": {
+          "ko": "내차피해 없음, 침수 없음, 소유자 변경 없음",
+          "en": "No own-car damage, no flood, no owner change"
+        }
+      }
+    ],
+    "colorHex": "#f2f2f2",
+    "spec": {
+      "engineCc": 1969,
+      "transmission": "auto",
+      "drive": "4wd",
+      "seats": 5,
+      "interiorColor": {
+        "ko": "블랙",
+        "en": "Black"
+      },
+      "firstRegistered": "2022-12-19"
+    },
+    "options": [
+      "navigation",
+      "hipass",
+      "heatedSeat",
+      "smartCruise",
+      "hud",
+      "blindSpot"
+    ],
+    "care": {
+      "oilChanged": "2026-08",
+      "acFilterChanged": "2026-08",
+      "battery12v": null,
+      "airQuality": "fresh",
+      "tires": [
+        {
+          "pos": "FL",
+          "mm": 4.5,
+          "kmLeft": 16000
+        },
+        {
+          "pos": "FR",
+          "mm": 4.5,
+          "kmLeft": 16000
+        },
+        {
+          "pos": "RL",
+          "mm": 3.8,
+          "kmLeft": 12000
+        },
+        {
+          "pos": "RR",
+          "mm": 3.8,
+          "kmLeft": 12000
+        }
+      ]
+    },
+    "inspection": {
+      "exterior": {},
+      "frame": {
+        "sheetMetal": 0,
+        "replaced": 0
+      },
+      "inspectedOn": "2026-11-15",
+      "opinion": null
+    },
+    "insurance": {
+      "ownDamageCount": 0,
+      "ownDamageAmountKrw": 0,
+      "flood": false,
+      "ownerChanges": 1
+    },
+    "packages": [
+      {
+        "ko": "컴포트 패키지",
+        "en": "Comfort package",
+        "priceKrw": 1560000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "앞좌석·측면 에어백",
+            "en": "Front and side airbags"
+          },
+          {
+            "ko": "ABS·차체자세제어장치(ESC)",
+            "en": "ABS and electronic stability control"
+          },
+          {
+            "ko": "타이어 공기압 경보",
+            "en": "Tyre pressure monitoring"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "전 좌석 파워윈도우",
+            "en": "Power windows"
+          },
+          {
+            "ko": "스마트키",
+            "en": "Smart key"
+          },
+          {
+            "ko": "자동 에어컨",
+            "en": "Automatic air conditioning"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "인포테인먼트",
+          "en": "Infotainment"
+        },
+        "items": [
+          {
+            "ko": "블루투스 핸즈프리",
+            "en": "Bluetooth hands-free"
+          },
+          {
+            "ko": "USB 충전 단자",
+            "en": "USB charging port"
+          },
+          {
+            "ko": "스티어링 휠 오디오 리모컨",
+            "en": "Steering-wheel audio controls"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c028",
+    "plate": "569사4525",
+    "brand": {
+      "ko": "볼보",
+      "en": "Volvo"
+    },
+    "model": {
+      "ko": "XC90",
+      "en": "XC90"
+    },
+    "trim": {
+      "ko": "B6 AWD 울트라",
+      "en": "B6 AWD Ultra"
+    },
+    "year": 2022,
+    "mileageKm": 55097,
+    "fuel": "hybrid",
+    "bodyType": "suv",
+    "color": {
+      "ko": "블랙",
+      "en": "Black"
+    },
+    "priceNewKrw": 99000000,
+    "monthlyFeeKrw": 897990,
+    "status": "available",
+    "location": {
+      "region": {
+        "ko": "서울",
+        "en": "Seoul"
+      },
+      "lat": 37.5219,
+      "lng": 126.9245
+    },
+    "history": [
+      {
+        "date": "2021-09-17",
+        "type": "usage",
+        "description": {
+          "ko": "장기렌트 (법인)",
+          "en": "Long-term rental (corporate)"
+        }
+      },
+      {
+        "date": "2022-02-08",
+        "type": "panel",
+        "costKrw": 1928000,
+        "description": {
+          "ko": "후드 교환",
+          "en": "Hood replaced"
+        },
+        "parts": [
+          {
+            "ko": "후드",
+            "en": "Hood"
+          }
+        ]
+      },
+      {
+        "date": "2022-05-13",
+        "type": "repair",
+        "costKrw": 484000,
+        "description": {
+          "ko": "루프 판금",
+          "en": "Roof sheet-metal repair"
+        },
+        "parts": [
+          {
+            "ko": "루프",
+            "en": "Roof"
+          }
+        ]
+      }
+    ],
+    "colorHex": "#1b1d24",
+    "spec": {
+      "engineCc": 1969,
+      "transmission": "auto",
+      "drive": "4wd",
+      "seats": 7,
+      "interiorColor": {
+        "ko": "블랙",
+        "en": "Black"
+      },
+      "firstRegistered": "2021-09-17"
+    },
+    "options": [
+      "navigation",
+      "hipass",
+      "rearCamera",
+      "sunroof",
+      "smartCruise",
+      "hud",
+      "blindSpot"
+    ],
+    "care": {
+      "oilChanged": "2026-07",
+      "acFilterChanged": "2026-07",
+      "battery12v": null,
+      "airQuality": "veryFresh",
+      "tires": [
+        {
+          "pos": "FL",
+          "mm": 4.8,
+          "kmLeft": 18000
+        },
+        {
+          "pos": "FR",
+          "mm": 4.8,
+          "kmLeft": 18000
+        },
+        {
+          "pos": "RL",
+          "mm": 4.1,
+          "kmLeft": 14000
+        },
+        {
+          "pos": "RR",
+          "mm": 4.1,
+          "kmLeft": 14000
+        }
+      ]
+    },
+    "inspection": {
+      "exterior": {
+        "hood": "replaced",
+        "roof": "sheet-metal"
+      },
+      "frame": {
+        "sheetMetal": 1,
+        "replaced": 0
+      },
+      "inspectedOn": "2026-11-15",
+      "opinion": {
+        "ko": "후드, 루프 수리 외 특이사항 없음.",
+        "en": "Hood, Roof repaired; nothing else of note."
+      }
+    },
+    "insurance": {
+      "ownDamageCount": 2,
+      "ownDamageAmountKrw": 2412000,
+      "flood": false,
+      "ownerChanges": 0
+    },
+    "packages": [
+      {
+        "ko": "컴포트 패키지",
+        "en": "Comfort package",
+        "priceKrw": 970000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "앞좌석·측면 에어백",
+            "en": "Front and side airbags"
+          },
+          {
+            "ko": "ABS·차체자세제어장치(ESC)",
+            "en": "ABS and electronic stability control"
+          },
+          {
+            "ko": "타이어 공기압 경보",
+            "en": "Tyre pressure monitoring"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "전 좌석 파워윈도우",
+            "en": "Power windows"
+          },
+          {
+            "ko": "스마트키",
+            "en": "Smart key"
+          },
+          {
+            "ko": "자동 에어컨",
+            "en": "Automatic air conditioning"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "인포테인먼트",
+          "en": "Infotainment"
+        },
+        "items": [
+          {
+            "ko": "블루투스 핸즈프리",
+            "en": "Bluetooth hands-free"
+          },
+          {
+            "ko": "USB 충전 단자",
+            "en": "USB charging port"
+          },
+          {
+            "ko": "스티어링 휠 오디오 리모컨",
+            "en": "Steering-wheel audio controls"
+          }
+        ]
+      }
+    ]
   }
 ]

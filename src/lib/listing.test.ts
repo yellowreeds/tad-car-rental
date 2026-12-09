@@ -26,7 +26,8 @@ test("max fee drops sale-only vehicles", () => {
 test("sorting puts sale-only vehicles last when sorted by fee", () => {
   const rows = commercial.map((c) => ({ ...c, fee: (c as { monthlyFeeKrw?: number }).monthlyFeeKrw }));
   const out = select(rows, { sort: "fee-asc" }, (c) => c);
-  assert.equal(out.at(-1)?.id, "t003");
+  const saleOnly = rows.filter((c) => c.fee === undefined).length;
+  assert.ok(saleOnly > 0 && out.slice(-saleOnly).every((c) => c.fee === undefined));
 });
 
 test("a new-car model is priced from its cheapest trim", () => {
@@ -41,4 +42,13 @@ test("every brand in the data is reachable from a picker tile", () => {
 
 test("every picker tile has an origin", () => {
   for (const t of [...pickerBrands.domestic, ...pickerBrands.imported, ...pickerBrands.commercial]) assert.ok(brandOrigin[t.id], t.id);
+});
+
+test("every picker brand has at least two listings in every category it appears in", () => {
+  const n = (rows: { brand: { en: string } }[], id: string) => rows.filter((r) => r.brand.en === id).length;
+  for (const t of [...pickerBrands.domestic, ...pickerBrands.imported]) {
+    assert.ok(n(cars, t.id) >= 2, `used ${t.id}`);
+    assert.ok(n(models, t.id) >= 2, `new ${t.id}`);
+  }
+  for (const t of pickerBrands.commercial) assert.ok(n(commercial, t.id) >= 2, `commercial ${t.id}`);
 });

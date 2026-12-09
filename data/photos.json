@@ -208,5 +208,405 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
     "attribution": "Mercedes-Benz Actros, Manecke (CC BY-SA 3.0), via Wikimedia Commons"
+  },
+  "c012": {
+    "file": "/cars/c012.jpg",
+    "title": "Genesis G70",
+    "reference": "Q30641367",
+    "source": "https://commons.wikimedia.org/wiki/File:Genesis_G70_IAA_2021_1X7A0227.jpg",
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Genesis G70, Alexander Migl (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "c013": {
+    "file": "/cars/c013.jpg",
+    "title": "Chevrolet Trax",
+    "reference": "Q1071315",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Chevrolet_Trax_au_SIAM_2023.jpg",
+    "author": "Bull-Doser",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "attribution": "Chevrolet Trax, Bull-Doser (Public domain), via Wikimedia Commons"
+  },
+  "c014": {
+    "file": "/cars/c014.jpg",
+    "title": "Tesla Model 3",
+    "reference": "Q7705507",
+    "source": "https://commons.wikimedia.org/wiki/File:Tesla_Model_3_(2023)_Autofr%C3%BChling_Ulm_IMG_9282.jpg",
+    "author": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Tesla Model 3, Alexander-93 (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "c015": {
+    "file": "/cars/c015.jpg",
+    "title": "KGM Torres",
+    "reference": "Q112576798",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_KGM_Torres_K40_EVX.jpg",
+    "author": "Calreyn88",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "KGM Torres, Calreyn88 (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "c016": {
+    "file": "/cars/c016.jpg",
+    "title": "SsangYong Tivoli",
+    "reference": "Q18605863",
+    "source": "https://commons.wikimedia.org/wiki/File:KGM_Tivoli_DSC_2941.jpg",
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "SsangYong Tivoli, Alexander Migl (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "c017": {
+    "file": "/cars/c017.jpg",
+    "title": "Renault Koleos",
+    "reference": "Q867211",
+    "source": "https://commons.wikimedia.org/wiki/File:Renault_Koleos_Initiale_Paris,_IAA_2017,_Frankfurt_(1Y7A3353).jpg",
+    "author": "Matti Blume",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Renault Koleos, Matti Blume (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "c019": {
+    "file": "/cars/c019.jpg",
+    "title": "Mercedes-Benz E-Class",
+    "reference": "Q324127",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W214_1X7A0885.jpg",
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Mercedes-Benz E-Class, Alexander Migl (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "c020": {
+    "file": "/cars/c020.jpg",
+    "title": "Mercedes-Benz GLC",
+    "reference": "Q20634916",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLC_with_EQ_Technology_IMG_6095.jpg",
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Mercedes-Benz GLC, Alexander Migl (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "c021": {
+    "file": "/cars/c021.jpg",
+    "title": "BMW 5 Series",
+    "reference": "Q501613",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_BMW_5-Series_520d_M_Sport.jpg",
+    "author": "Chanokchon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "BMW 5 Series, Chanokchon (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "c023": {
+    "file": "/cars/c023.jpg",
+    "title": "Lexus ES",
+    "reference": "Q577397",
+    "source": "https://commons.wikimedia.org/wiki/File:Lexus_ES_350h_(XZ20)_Auto_Zuerich_2025_DSC_3061.jpg",
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Lexus ES, Alexander Migl (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "c024": {
+    "file": "/cars/c024.jpg",
+    "title": "Lexus RX",
+    "reference": "Q660273",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_Lexus_RX_350_Premium_Plus_in_Matador_Red_Mica,_front_left.jpg",
+    "author": "Mr.choppers",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Lexus RX, Mr.choppers (CC BY-SA 3.0), via Wikimedia Commons"
+  },
+  "c025": {
+    "file": "/cars/c025.jpg",
+    "title": "Audi A6",
+    "reference": "Q758718",
+    "source": "https://commons.wikimedia.org/wiki/File:Audi_A6_C9_IAA_2025_DSC_1920.jpg",
+    "author": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Audi A6, Alexander-93 (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "c027": {
+    "file": "/cars/c027.jpg",
+    "title": "Volvo XC60",
+    "reference": "Q956861",
+    "source": "https://commons.wikimedia.org/wiki/File:2017_Volvo_XC60_Momentum_T5_AWD_Automatic_2.0_Front.jpg",
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Volvo XC60, Vauxford (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "c028": {
+    "file": "/cars/c028.jpg",
+    "title": "Volvo XC90",
+    "reference": "Q933275",
+    "source": "https://commons.wikimedia.org/wiki/File:2025_Volvo_XC90_II_DSC_7423.jpg",
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Volvo XC90, Alexander Migl (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "n007": {
+    "file": "/cars/n007.jpg",
+    "title": "Hyundai Santa Fe",
+    "reference": "Q489852",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Hyundai_Santa_Fe_(MX5)_IMG_5295.jpg",
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Hyundai Santa Fe, Alexander Migl (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "n008": {
+    "file": "/cars/n008.jpg",
+    "title": "Genesis G80 (RG3)",
+    "reference": "Q138771339",
+    "source": "https://commons.wikimedia.org/wiki/File:000Genesis_G80_(RG3).jpg",
+    "author": "Benespit",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Genesis G80 (RG3), Benespit (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "n009": {
+    "file": "/cars/n009.jpg",
+    "title": "Tesla Model 3",
+    "reference": "Q7705507",
+    "source": "https://commons.wikimedia.org/wiki/File:Tesla_Model_3_(2023)_Autofr%C3%BChling_Ulm_IMG_9282.jpg",
+    "author": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Tesla Model 3, Alexander-93 (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "n010": {
+    "file": "/cars/n010.jpg",
+    "title": "KGM Torres",
+    "reference": "Q112576798",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_KGM_Torres_K40_EVX.jpg",
+    "author": "Calreyn88",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "KGM Torres, Calreyn88 (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "n011": {
+    "file": "/cars/n011.jpg",
+    "title": "SsangYong Tivoli",
+    "reference": "Q18605863",
+    "source": "https://commons.wikimedia.org/wiki/File:KGM_Tivoli_DSC_2941.jpg",
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "SsangYong Tivoli, Alexander Migl (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "n013": {
+    "file": "/cars/n013.jpg",
+    "title": "Renault Arkana",
+    "reference": "Q56234269",
+    "source": "https://commons.wikimedia.org/wiki/File:Renault_Arkana_(CMF-B)_Facelift_IMG_9851.jpg",
+    "author": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Renault Arkana, Alexander-93 (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "n014": {
+    "file": "/cars/n014.jpg",
+    "title": "Chevrolet Trax",
+    "reference": "Q1071315",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Chevrolet_Trax_au_SIAM_2023.jpg",
+    "author": "Bull-Doser",
+    "license": "Public domain",
+    "licenseUrl": null,
+    "attribution": "Chevrolet Trax, Bull-Doser (Public domain), via Wikimedia Commons"
+  },
+  "n015": {
+    "file": "/cars/n015.jpg",
+    "title": "Chevrolet Bolt EUV",
+    "reference": "Q105533198",
+    "source": "https://commons.wikimedia.org/wiki/File:2022_Chevrolet_Bolt_EUV_(Canada)_front_view.png",
+    "author": "ChevroletCanada",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "attribution": "Chevrolet Bolt EUV, ChevroletCanada (CC BY 3.0), via Wikimedia Commons"
+  },
+  "n016": {
+    "file": "/cars/n016.jpg",
+    "title": "Mercedes-Benz E-Class",
+    "reference": "Q324127",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W214_1X7A0885.jpg",
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Mercedes-Benz E-Class, Alexander Migl (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "n017": {
+    "file": "/cars/n017.jpg",
+    "title": "Mercedes-Benz GLC",
+    "reference": "Q20634916",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLC_with_EQ_Technology_IMG_6095.jpg",
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Mercedes-Benz GLC, Alexander Migl (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "n018": {
+    "file": "/cars/n018.jpg",
+    "title": "BMW 5 Series",
+    "reference": "Q501613",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_BMW_5-Series_520d_M_Sport.jpg",
+    "author": "Chanokchon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "BMW 5 Series, Chanokchon (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "n019": {
+    "file": "/cars/n019.jpg",
+    "title": "BMW X3",
+    "reference": "Q796780",
+    "source": "https://commons.wikimedia.org/wiki/File:BMW_G45_X3_M50_Auto_Zuerich_2024_DSC_6679.jpg",
+    "author": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "BMW X3, Alexander-93 (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "n020": {
+    "file": "/cars/n020.jpg",
+    "title": "Lexus ES",
+    "reference": "Q577397",
+    "source": "https://commons.wikimedia.org/wiki/File:Lexus_ES_350h_(XZ20)_Auto_Zuerich_2025_DSC_3061.jpg",
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Lexus ES, Alexander Migl (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "n021": {
+    "file": "/cars/n021.jpg",
+    "title": "Lexus RX",
+    "reference": "Q660273",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_Lexus_RX_350_Premium_Plus_in_Matador_Red_Mica,_front_left.jpg",
+    "author": "Mr.choppers",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Lexus RX, Mr.choppers (CC BY-SA 3.0), via Wikimedia Commons"
+  },
+  "n022": {
+    "file": "/cars/n022.jpg",
+    "title": "Audi A6",
+    "reference": "Q758718",
+    "source": "https://commons.wikimedia.org/wiki/File:Audi_A6_C9_IAA_2025_DSC_1920.jpg",
+    "author": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Audi A6, Alexander-93 (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "n024": {
+    "file": "/cars/n024.jpg",
+    "title": "Volvo XC60",
+    "reference": "Q956861",
+    "source": "https://commons.wikimedia.org/wiki/File:2017_Volvo_XC60_Momentum_T5_AWD_Automatic_2.0_Front.jpg",
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Volvo XC60, Vauxford (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "n025": {
+    "file": "/cars/n025.jpg",
+    "title": "Volvo S90",
+    "reference": "Q20916608",
+    "source": "https://commons.wikimedia.org/wiki/File:0_Volvo_S90_(SPA)_1.jpg",
+    "author": "Benespit",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Volvo S90, Benespit (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "t007": {
+    "file": "/cars/t007.jpg",
+    "title": "Mercedes-Benz Arocs",
+    "reference": "Q4474760",
+    "source": "https://commons.wikimedia.org/wiki/File:Eppelheim_-_Mercedes-Benz_Arocs_3242_-_2018-12-09_15-59-11.jpg",
+    "author": "Photographs by Radosław Drożdżewski (User:Zwiadowca21)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Mercedes-Benz Arocs, Photographs by Radosław Drożdżewski (User:Zwiadowca21) (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "t008": {
+    "file": "/cars/t008.jpg",
+    "title": "Volvo FM",
+    "reference": "Q582522",
+    "source": "https://commons.wikimedia.org/wiki/File:Volvo_FM14_Globetrotter_Tractor.jpg",
+    "author": "Trevor Marron",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Volvo FM, Trevor Marron (CC BY-SA 3.0), via Wikimedia Commons"
+  },
+  "c018": {
+    "file": "/cars/c018.jpg",
+    "title": "Renault Arkana",
+    "reference": "Q56234269",
+    "source": "https://commons.wikimedia.org/wiki/File:Renault_Arkana_(CMF-B)_Facelift_IMG_9851.jpg",
+    "author": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Renault Arkana, Alexander-93 (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "c022": {
+    "file": "/cars/c022.jpg",
+    "title": "BMW X3",
+    "reference": "Q796780",
+    "source": "https://commons.wikimedia.org/wiki/File:BMW_G45_X3_M50_Auto_Zuerich_2024_DSC_6679.jpg",
+    "author": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "BMW X3, Alexander-93 (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "c026": {
+    "file": "/cars/c026.jpg",
+    "title": "Audi Q5",
+    "reference": "Q758769",
+    "source": "https://commons.wikimedia.org/wiki/File:Audi_Q5_GU_DSC_8460.jpg",
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Audi Q5, Alexander Migl (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "n012": {
+    "file": "/cars/n012.jpg",
+    "title": "Renault Grand Koleos",
+    "reference": "Q128782920",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Renault_Grand_Koleos_E-Tech_Hybrid_Iconic_front_view.jpg",
+    "author": "jasonryudotnet",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "attribution": "Renault Grand Koleos, jasonryudotnet (CC BY 3.0), via Wikimedia Commons"
+  },
+  "n023": {
+    "file": "/cars/n023.jpg",
+    "title": "Audi Q5",
+    "reference": "Q758769",
+    "source": "https://commons.wikimedia.org/wiki/File:Audi_Q5_GU_DSC_8460.jpg",
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Audi Q5, Alexander Migl (CC BY-SA 4.0), via Wikimedia Commons"
+  },
+  "t006": {
+    "file": "/cars/t006.jpg",
+    "title": "Tata Novus",
+    "reference": "Q913945",
+    "source": "https://commons.wikimedia.org/wiki/File:Tata_Novus_3434.JPG",
+    "author": "Bob4563",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Tata Novus, Bob4563 (CC BY-SA 3.0), via Wikimedia Commons"
+  },
+  "t005": {
+    "file": "/cars/t005.jpg",
+    "title": "Hyundai Mighty II",
+    "reference": "Q5962634",
+    "source": "https://commons.wikimedia.org/wiki/File:20111112_hyundai_e_mighty_1.jpg",
+    "author": "Chu",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Hyundai Mighty II, Chu (CC BY-SA 3.0), via Wikimedia Commons"
   }
 }

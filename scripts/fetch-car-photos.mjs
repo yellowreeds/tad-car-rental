@@ -2,7 +2,7 @@
 // Same method as github.com/trustcarinfo/carapi (MIT): Wikidata model entity -> its image (P18) -> Commons imageinfo.
 // Ids: c = fleet car, n = new-car model, t = commercial vehicle.
 // Run: node scripts/fetch-car-photos.mjs   (writes public/cars/<id>.jpg and data/photos.json)
-import { mkdir, writeFile, readFile } from "node:fs/promises";
+import { mkdir, writeFile, readFile, copyFile } from "node:fs/promises";
 
 const UA = "car-rental-prototype/1.0 (local build script, fetches one image per model)";
 const QUERIES = {
@@ -11,6 +11,17 @@ const QUERIES = {
   c009: "Hyundai Grandeur", c010: "Kia Morning", c011: "Hyundai Staria", t001: "Hyundai Porter",
   n001: ["Hyundai Avante", "Hyundai Elantra"], n002: "Kia Sorento", n003: "Kia EV3", n004: "Kia Carnival", n005: "Tesla Model Y", n006: "Genesis GV70",
   t002: ["Tata Daewoo Prima", "Daewoo Prima", "Tata Prima"], t003: "Mercedes-Benz Actros", t004: "Volvo FH",
+  // fleet cars
+  c012: "Genesis G70", c013: "Chevrolet Trax", c014: "Tesla Model 3", c015: ["KG Mobility Torres", "SsangYong Torres"], c016: ["SsangYong Tivoli", "KG Mobility Tivoli"],
+  c017: ["Renault Koleos", "Renault Samsung QM6"], c018: ["Renault Arkana", "Renault Samsung XM3"], c019: "Mercedes-Benz E-Class", c020: "Mercedes-Benz GLC",
+  c021: "BMW 5 Series", c022: "BMW X3", c023: "Lexus ES", c024: "Lexus RX", c025: "Audi A6", c026: "Audi Q5", c027: "Volvo XC60", c028: "Volvo XC90",
+  // new-car models
+  n007: "Hyundai Santa Fe", n008: "Genesis G80", n009: "Tesla Model 3", n010: ["KG Mobility Torres", "SsangYong Torres"], n011: ["SsangYong Tivoli", "KG Mobility Tivoli"],
+  n012: ["Renault Grand Koleos", "Renault Koleos"], n013: ["Renault Arkana", "Renault Samsung XM3"], n014: "Chevrolet Trax", n015: ["Chevrolet Bolt EUV", "Chevrolet Bolt"],
+  n016: "Mercedes-Benz E-Class", n017: "Mercedes-Benz GLC", n018: "BMW 5 Series", n019: "BMW X3", n020: "Lexus ES", n021: "Lexus RX", n022: "Audi A6", n023: "Audi Q5",
+  n024: "Volvo XC60", n025: "Volvo S90",
+  // commercial
+  t005: ["Hyundai Mighty II", "Hyundai HD78", "Hyundai HD72"], t006: ["Tata Daewoo Novus", "Daewoo Novus", "Tata Novus"], t007: "Mercedes-Benz Arocs", t008: "Volvo FM",
 };
 
 const api = async (base, params, tries = 5) => {
@@ -55,8 +66,17 @@ async function commons(file) {
 const out = {};
 const prev = await readFile("data/photos.json", "utf8").then(JSON.parse).catch(() => ({}));
 await mkdir("public/cars", { recursive: true });
+const key = (q) => JSON.stringify(q);
 for (const [id, queries] of Object.entries(QUERIES)) {
   if (prev[id]) continue; // already fetched
+  const twin = Object.keys(QUERIES).find((o) => o !== id && key(QUERIES[o]) === key(queries) && (prev[o] || out[o]));
+  if (twin) { // same model as a photo we already hold: copy it
+    const src = prev[twin] ?? out[twin];
+    await copyFile(`public${src.file}`, `public/cars/${id}.jpg`);
+    out[id] = { ...src, file: `/cars/${id}.jpg` };
+    console.log(`${id}: copied from ${twin}`);
+    continue;
+  }
   const query = [queries].flat()[0];
   try {
     let hit = null;

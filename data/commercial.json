@@ -145,5 +145,152 @@
       "lat": 35.335,
       "lng": 129.037
     }
+  },
+  {
+    "id": "t005",
+    "plate": "82사4417",
+    "brand": {
+      "ko": "현대",
+      "en": "Hyundai"
+    },
+    "model": {
+      "ko": "마이티",
+      "en": "Mighty"
+    },
+    "trim": {
+      "ko": "3.5톤 탑차",
+      "en": "3.5t Box body"
+    },
+    "year": 2021,
+    "mileageKm": 98000,
+    "fuel": "diesel",
+    "vehicleType": "truck",
+    "tonnage": 3.5,
+    "cargoBox": {
+      "ko": "탑차 (윙바디)",
+      "en": "Box body (wing)"
+    },
+    "axles": 2,
+    "monthlyFeeKrw": 520000,
+    "salePriceKrw": 32000000,
+    "status": "available",
+    "location": {
+      "region": {
+        "ko": "부산",
+        "en": "Busan"
+      },
+      "lat": 35.1796,
+      "lng": 129.0756
+    }
+  },
+  {
+    "id": "t006",
+    "plate": "93바6120",
+    "brand": {
+      "ko": "타타대우",
+      "en": "Tata Daewoo"
+    },
+    "model": {
+      "ko": "노부스",
+      "en": "Novus"
+    },
+    "trim": {
+      "ko": "덤프 6x4",
+      "en": "Dump 6x4"
+    },
+    "year": 2020,
+    "mileageKm": 163000,
+    "fuel": "diesel",
+    "vehicleType": "truck",
+    "tonnage": 15,
+    "cargoBox": {
+      "ko": "덤프",
+      "en": "Dump body"
+    },
+    "axles": 3,
+    "monthlyFeeKrw": 690000,
+    "salePriceKrw": 41000000,
+    "status": "rented",
+    "location": {
+      "region": {
+        "ko": "김해",
+        "en": "Gimhae"
+      },
+      "lat": 35.2285,
+      "lng": 128.8894
+    }
+  },
+  {
+    "id": "t007",
+    "plate": "86아3095",
+    "brand": {
+      "ko": "벤츠",
+      "en": "Mercedes-Benz"
+    },
+    "model": {
+      "ko": "아록스",
+      "en": "Arocs"
+    },
+    "trim": {
+      "ko": "덤프 8x4",
+      "en": "Dump 8x4"
+    },
+    "year": 2021,
+    "mileageKm": 214000,
+    "fuel": "diesel",
+    "vehicleType": "truck",
+    "tonnage": 25,
+    "cargoBox": {
+      "ko": "덤프",
+      "en": "Dump body"
+    },
+    "axles": 4,
+    "salePriceKrw": 124000000,
+    "status": "available",
+    "location": {
+      "region": {
+        "ko": "양산",
+        "en": "Yangsan"
+      },
+      "lat": 35.335,
+      "lng": 129.037
+    }
+  },
+  {
+    "id": "t008",
+    "plate": "89자7742",
+    "brand": {
+      "ko": "볼보",
+      "en": "Volvo"
+    },
+    "model": {
+      "ko": "FM",
+      "en": "FM"
+    },
+    "trim": {
+      "ko": "트랙터 6x2",
+      "en": "Tractor 6x2"
+    },
+    "year": 2019,
+    "mileageKm": 396000,
+    "fuel": "diesel",
+    "vehicleType": "tractor",
+    "tonnage": 44,
+    "cargoBox": {
+      "ko": "트랙터 헤드",
+      "en": "Tractor unit"
+    },
+    "axles": 3,
+    "monthlyFeeKrw": 2100000,
+    "salePriceKrw": 96000000,
+    "status": "available",
+    "location": {
+      "region": {
+        "ko": "부산",
+        "en": "Busan"
+      },
+      "lat": 35.1796,
+      "lng": 129.0756
+    }
   }
 ]

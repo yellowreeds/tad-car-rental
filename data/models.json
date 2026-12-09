@@ -543,5 +543,1591 @@
         "priceKrw": 1500000
       }
     ]
+  },
+  {
+    "id": "n007",
+    "brand": {
+      "ko": "현대",
+      "en": "Hyundai"
+    },
+    "model": {
+      "ko": "싼타페",
+      "en": "Santa Fe"
+    },
+    "year": 2026,
+    "fuel": "hybrid",
+    "bodyType": "suv",
+    "deliveryWeeks": 8,
+    "trims": [
+      {
+        "id": "n007-1",
+        "name": {
+          "ko": "프레스티지",
+          "en": "Prestige"
+        },
+        "priceNewKrw": 44000000,
+        "monthlyFeeKrw": 689000
+      },
+      {
+        "id": "n007-2",
+        "name": {
+          "ko": "캘리그래피",
+          "en": "Calligraphy"
+        },
+        "priceNewKrw": 50000000,
+        "monthlyFeeKrw": 678000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "에어백 6개",
+            "en": "6 airbags"
+          },
+          {
+            "ko": "ABS",
+            "en": "ABS"
+          },
+          {
+            "ko": "전방 충돌 방지",
+            "en": "Forward collision avoidance"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "스마트 크루즈 컨트롤",
+            "en": "Smart cruise control"
+          },
+          {
+            "ko": "전동 파킹 브레이크",
+            "en": "Electric parking brake"
+          },
+          {
+            "ko": "무선 폰 연동",
+            "en": "Wireless phone link"
+          }
+        ]
+      }
+    ],
+    "packages": [
+      {
+        "ko": "선루프 패키지",
+        "en": "Sunroof package",
+        "priceKrw": 900000
+      },
+      {
+        "ko": "드라이브 어시스트 패키지",
+        "en": "Drive-assist package",
+        "priceKrw": 1500000
+      }
+    ]
+  },
+  {
+    "id": "n008",
+    "brand": {
+      "ko": "제네시스",
+      "en": "Genesis"
+    },
+    "model": {
+      "ko": "G80",
+      "en": "G80"
+    },
+    "year": 2026,
+    "fuel": "gasoline",
+    "bodyType": "sedan",
+    "deliveryWeeks": 10,
+    "trims": [
+      {
+        "id": "n008-1",
+        "name": {
+          "ko": "2.5 터보",
+          "en": "2.5 Turbo"
+        },
+        "priceNewKrw": 65000000,
+        "monthlyFeeKrw": 974000
+      },
+      {
+        "id": "n008-2",
+        "name": {
+          "ko": "3.5 터보",
+          "en": "3.5 Turbo"
+        },
+        "priceNewKrw": 78000000,
+        "monthlyFeeKrw": 1237000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "에어백 6개",
+            "en": "6 airbags"
+          },
+          {
+            "ko": "ABS",
+            "en": "ABS"
+          },
+          {
+            "ko": "전방 충돌 방지",
+            "en": "Forward collision avoidance"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "스마트 크루즈 컨트롤",
+            "en": "Smart cruise control"
+          },
+          {
+            "ko": "전동 파킹 브레이크",
+            "en": "Electric parking brake"
+          },
+          {
+            "ko": "무선 폰 연동",
+            "en": "Wireless phone link"
+          }
+        ]
+      }
+    ],
+    "packages": [
+      {
+        "ko": "선루프 패키지",
+        "en": "Sunroof package",
+        "priceKrw": 900000
+      },
+      {
+        "ko": "드라이브 어시스트 패키지",
+        "en": "Drive-assist package",
+        "priceKrw": 1500000
+      }
+    ]
+  },
+  {
+    "id": "n009",
+    "brand": {
+      "ko": "테슬라",
+      "en": "Tesla"
+    },
+    "model": {
+      "ko": "모델 3",
+      "en": "Model 3"
+    },
+    "year": 2026,
+    "fuel": "electric",
+    "bodyType": "sedan",
+    "deliveryWeeks": 12,
+    "trims": [
+      {
+        "id": "n009-1",
+        "name": {
+          "ko": "RWD",
+          "en": "RWD"
+        },
+        "priceNewKrw": 52990000,
+        "monthlyFeeKrw": 805000
+      },
+      {
+        "id": "n009-2",
+        "name": {
+          "ko": "롱레인지 AWD",
+          "en": "Long Range AWD"
+        },
+        "priceNewKrw": 60990000,
+        "monthlyFeeKrw": 960000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "에어백 6개",
+            "en": "6 airbags"
+          },
+          {
+            "ko": "ABS",
+            "en": "ABS"
+          },
+          {
+            "ko": "전방 충돌 방지",
+            "en": "Forward collision avoidance"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "스마트 크루즈 컨트롤",
+            "en": "Smart cruise control"
+          },
+          {
+            "ko": "전동 파킹 브레이크",
+            "en": "Electric parking brake"
+          },
+          {
+            "ko": "무선 폰 연동",
+            "en": "Wireless phone link"
+          }
+        ]
+      }
+    ],
+    "packages": []
+  },
+  {
+    "id": "n010",
+    "brand": {
+      "ko": "KG모빌리티",
+      "en": "KG Mobility"
+    },
+    "model": {
+      "ko": "토레스",
+      "en": "Torres"
+    },
+    "year": 2026,
+    "fuel": "gasoline",
+    "bodyType": "suv",
+    "deliveryWeeks": 6,
+    "trims": [
+      {
+        "id": "n010-1",
+        "name": {
+          "ko": "T5",
+          "en": "T5"
+        },
+        "priceNewKrw": 31000000,
+        "monthlyFeeKrw": 465000
+      },
+      {
+        "id": "n010-2",
+        "name": {
+          "ko": "T7",
+          "en": "T7"
+        },
+        "priceNewKrw": 35000000,
+        "monthlyFeeKrw": 556000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "에어백 6개",
+            "en": "6 airbags"
+          },
+          {
+            "ko": "ABS",
+            "en": "ABS"
+          },
+          {
+            "ko": "전방 충돌 방지",
+            "en": "Forward collision avoidance"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "스마트 크루즈 컨트롤",
+            "en": "Smart cruise control"
+          },
+          {
+            "ko": "전동 파킹 브레이크",
+            "en": "Electric parking brake"
+          },
+          {
+            "ko": "무선 폰 연동",
+            "en": "Wireless phone link"
+          }
+        ]
+      }
+    ],
+    "packages": [
+      {
+        "ko": "선루프 패키지",
+        "en": "Sunroof package",
+        "priceKrw": 900000
+      }
+    ]
+  },
+  {
+    "id": "n011",
+    "brand": {
+      "ko": "KG모빌리티",
+      "en": "KG Mobility"
+    },
+    "model": {
+      "ko": "티볼리",
+      "en": "Tivoli"
+    },
+    "year": 2026,
+    "fuel": "gasoline",
+    "bodyType": "suv",
+    "deliveryWeeks": 4,
+    "trims": [
+      {
+        "id": "n011-1",
+        "name": {
+          "ko": "V3",
+          "en": "V3"
+        },
+        "priceNewKrw": 23000000,
+        "monthlyFeeKrw": 349000
+      },
+      {
+        "id": "n011-2",
+        "name": {
+          "ko": "V5",
+          "en": "V5"
+        },
+        "priceNewKrw": 26000000,
+        "monthlyFeeKrw": 415000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "에어백 6개",
+            "en": "6 airbags"
+          },
+          {
+            "ko": "ABS",
+            "en": "ABS"
+          },
+          {
+            "ko": "전방 충돌 방지",
+            "en": "Forward collision avoidance"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "스마트 크루즈 컨트롤",
+            "en": "Smart cruise control"
+          },
+          {
+            "ko": "전동 파킹 브레이크",
+            "en": "Electric parking brake"
+          },
+          {
+            "ko": "무선 폰 연동",
+            "en": "Wireless phone link"
+          }
+        ]
+      }
+    ],
+    "packages": []
+  },
+  {
+    "id": "n012",
+    "brand": {
+      "ko": "르노",
+      "en": "Renault"
+    },
+    "model": {
+      "ko": "그랑 콜레오스",
+      "en": "Grand Koleos"
+    },
+    "year": 2026,
+    "fuel": "hybrid",
+    "bodyType": "suv",
+    "deliveryWeeks": 9,
+    "trims": [
+      {
+        "id": "n012-1",
+        "name": {
+          "ko": "테크노",
+          "en": "Techno"
+        },
+        "priceNewKrw": 40000000,
+        "monthlyFeeKrw": 630000
+      },
+      {
+        "id": "n012-2",
+        "name": {
+          "ko": "이코닉",
+          "en": "Iconic"
+        },
+        "priceNewKrw": 44000000,
+        "monthlyFeeKrw": 698000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "에어백 6개",
+            "en": "6 airbags"
+          },
+          {
+            "ko": "ABS",
+            "en": "ABS"
+          },
+          {
+            "ko": "전방 충돌 방지",
+            "en": "Forward collision avoidance"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "스마트 크루즈 컨트롤",
+            "en": "Smart cruise control"
+          },
+          {
+            "ko": "전동 파킹 브레이크",
+            "en": "Electric parking brake"
+          },
+          {
+            "ko": "무선 폰 연동",
+            "en": "Wireless phone link"
+          }
+        ]
+      }
+    ],
+    "packages": [
+      {
+        "ko": "드라이브 어시스트 패키지",
+        "en": "Drive-assist package",
+        "priceKrw": 1500000
+      }
+    ]
+  },
+  {
+    "id": "n013",
+    "brand": {
+      "ko": "르노",
+      "en": "Renault"
+    },
+    "model": {
+      "ko": "아르카나",
+      "en": "Arkana"
+    },
+    "year": 2026,
+    "fuel": "gasoline",
+    "bodyType": "suv",
+    "deliveryWeeks": 5,
+    "trims": [
+      {
+        "id": "n013-1",
+        "name": {
+          "ko": "RE",
+          "en": "RE"
+        },
+        "priceNewKrw": 29000000,
+        "monthlyFeeKrw": 471000
+      },
+      {
+        "id": "n013-2",
+        "name": {
+          "ko": "RE 시그니처",
+          "en": "RE Signature"
+        },
+        "priceNewKrw": 31500000,
+        "monthlyFeeKrw": 460000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "에어백 6개",
+            "en": "6 airbags"
+          },
+          {
+            "ko": "ABS",
+            "en": "ABS"
+          },
+          {
+            "ko": "전방 충돌 방지",
+            "en": "Forward collision avoidance"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "스마트 크루즈 컨트롤",
+            "en": "Smart cruise control"
+          },
+          {
+            "ko": "전동 파킹 브레이크",
+            "en": "Electric parking brake"
+          },
+          {
+            "ko": "무선 폰 연동",
+            "en": "Wireless phone link"
+          }
+        ]
+      }
+    ],
+    "packages": []
+  },
+  {
+    "id": "n014",
+    "brand": {
+      "ko": "쉐보레",
+      "en": "Chevrolet"
+    },
+    "model": {
+      "ko": "트랙스 크로스오버",
+      "en": "Trax Crossover"
+    },
+    "year": 2026,
+    "fuel": "gasoline",
+    "bodyType": "suv",
+    "deliveryWeeks": 5,
+    "trims": [
+      {
+        "id": "n014-1",
+        "name": {
+          "ko": "LS",
+          "en": "LS"
+        },
+        "priceNewKrw": 23000000,
+        "monthlyFeeKrw": 347000
+      },
+      {
+        "id": "n014-2",
+        "name": {
+          "ko": "LT",
+          "en": "LT"
+        },
+        "priceNewKrw": 25500000,
+        "monthlyFeeKrw": 346000
+      },
+      {
+        "id": "n014-3",
+        "name": {
+          "ko": "RS",
+          "en": "RS"
+        },
+        "priceNewKrw": 27000000,
+        "monthlyFeeKrw": 366000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "에어백 6개",
+            "en": "6 airbags"
+          },
+          {
+            "ko": "ABS",
+            "en": "ABS"
+          },
+          {
+            "ko": "전방 충돌 방지",
+            "en": "Forward collision avoidance"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "스마트 크루즈 컨트롤",
+            "en": "Smart cruise control"
+          },
+          {
+            "ko": "전동 파킹 브레이크",
+            "en": "Electric parking brake"
+          },
+          {
+            "ko": "무선 폰 연동",
+            "en": "Wireless phone link"
+          }
+        ]
+      }
+    ],
+    "packages": []
+  },
+  {
+    "id": "n015",
+    "brand": {
+      "ko": "쉐보레",
+      "en": "Chevrolet"
+    },
+    "model": {
+      "ko": "볼트 EUV",
+      "en": "Bolt EUV"
+    },
+    "year": 2026,
+    "fuel": "electric",
+    "bodyType": "suv",
+    "deliveryWeeks": 10,
+    "trims": [
+      {
+        "id": "n015-1",
+        "name": {
+          "ko": "프리미어",
+          "en": "Premier"
+        },
+        "priceNewKrw": 41500000,
+        "monthlyFeeKrw": 619000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "에어백 6개",
+            "en": "6 airbags"
+          },
+          {
+            "ko": "ABS",
+            "en": "ABS"
+          },
+          {
+            "ko": "전방 충돌 방지",
+            "en": "Forward collision avoidance"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "스마트 크루즈 컨트롤",
+            "en": "Smart cruise control"
+          },
+          {
+            "ko": "전동 파킹 브레이크",
+            "en": "Electric parking brake"
+          },
+          {
+            "ko": "무선 폰 연동",
+            "en": "Wireless phone link"
+          }
+        ]
+      }
+    ],
+    "packages": []
+  },
+  {
+    "id": "n016",
+    "brand": {
+      "ko": "벤츠",
+      "en": "Mercedes-Benz"
+    },
+    "model": {
+      "ko": "E-클래스",
+      "en": "E-Class"
+    },
+    "year": 2026,
+    "fuel": "gasoline",
+    "bodyType": "sedan",
+    "deliveryWeeks": 14,
+    "trims": [
+      {
+        "id": "n016-1",
+        "name": {
+          "ko": "E 300 4MATIC",
+          "en": "E 300 4MATIC"
+        },
+        "priceNewKrw": 82000000,
+        "monthlyFeeKrw": 1196000
+      },
+      {
+        "id": "n016-2",
+        "name": {
+          "ko": "E 450 4MATIC",
+          "en": "E 450 4MATIC"
+        },
+        "priceNewKrw": 98000000,
+        "monthlyFeeKrw": 1474000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "에어백 6개",
+            "en": "6 airbags"
+          },
+          {
+            "ko": "ABS",
+            "en": "ABS"
+          },
+          {
+            "ko": "전방 충돌 방지",
+            "en": "Forward collision avoidance"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "스마트 크루즈 컨트롤",
+            "en": "Smart cruise control"
+          },
+          {
+            "ko": "전동 파킹 브레이크",
+            "en": "Electric parking brake"
+          },
+          {
+            "ko": "무선 폰 연동",
+            "en": "Wireless phone link"
+          }
+        ]
+      }
+    ],
+    "packages": [
+      {
+        "ko": "선루프 패키지",
+        "en": "Sunroof package",
+        "priceKrw": 900000
+      },
+      {
+        "ko": "드라이브 어시스트 패키지",
+        "en": "Drive-assist package",
+        "priceKrw": 1500000
+      }
+    ]
+  },
+  {
+    "id": "n017",
+    "brand": {
+      "ko": "벤츠",
+      "en": "Mercedes-Benz"
+    },
+    "model": {
+      "ko": "GLC",
+      "en": "GLC"
+    },
+    "year": 2026,
+    "fuel": "gasoline",
+    "bodyType": "suv",
+    "deliveryWeeks": 12,
+    "trims": [
+      {
+        "id": "n017-1",
+        "name": {
+          "ko": "GLC 300 4MATIC",
+          "en": "GLC 300 4MATIC"
+        },
+        "priceNewKrw": 80000000,
+        "monthlyFeeKrw": 1158000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "에어백 6개",
+            "en": "6 airbags"
+          },
+          {
+            "ko": "ABS",
+            "en": "ABS"
+          },
+          {
+            "ko": "전방 충돌 방지",
+            "en": "Forward collision avoidance"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "스마트 크루즈 컨트롤",
+            "en": "Smart cruise control"
+          },
+          {
+            "ko": "전동 파킹 브레이크",
+            "en": "Electric parking brake"
+          },
+          {
+            "ko": "무선 폰 연동",
+            "en": "Wireless phone link"
+          }
+        ]
+      }
+    ],
+    "packages": [
+      {
+        "ko": "선루프 패키지",
+        "en": "Sunroof package",
+        "priceKrw": 900000
+      },
+      {
+        "ko": "드라이브 어시스트 패키지",
+        "en": "Drive-assist package",
+        "priceKrw": 1500000
+      }
+    ]
+  },
+  {
+    "id": "n018",
+    "brand": {
+      "ko": "BMW",
+      "en": "BMW"
+    },
+    "model": {
+      "ko": "5시리즈",
+      "en": "5 Series"
+    },
+    "year": 2026,
+    "fuel": "gasoline",
+    "bodyType": "sedan",
+    "deliveryWeeks": 12,
+    "trims": [
+      {
+        "id": "n018-1",
+        "name": {
+          "ko": "520i",
+          "en": "520i"
+        },
+        "priceNewKrw": 69000000,
+        "monthlyFeeKrw": 964000
+      },
+      {
+        "id": "n018-2",
+        "name": {
+          "ko": "530i xDrive",
+          "en": "530i xDrive"
+        },
+        "priceNewKrw": 82000000,
+        "monthlyFeeKrw": 1236000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "에어백 6개",
+            "en": "6 airbags"
+          },
+          {
+            "ko": "ABS",
+            "en": "ABS"
+          },
+          {
+            "ko": "전방 충돌 방지",
+            "en": "Forward collision avoidance"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "스마트 크루즈 컨트롤",
+            "en": "Smart cruise control"
+          },
+          {
+            "ko": "전동 파킹 브레이크",
+            "en": "Electric parking brake"
+          },
+          {
+            "ko": "무선 폰 연동",
+            "en": "Wireless phone link"
+          }
+        ]
+      }
+    ],
+    "packages": [
+      {
+        "ko": "선루프 패키지",
+        "en": "Sunroof package",
+        "priceKrw": 900000
+      },
+      {
+        "ko": "드라이브 어시스트 패키지",
+        "en": "Drive-assist package",
+        "priceKrw": 1500000
+      }
+    ]
+  },
+  {
+    "id": "n019",
+    "brand": {
+      "ko": "BMW",
+      "en": "BMW"
+    },
+    "model": {
+      "ko": "X3",
+      "en": "X3"
+    },
+    "year": 2026,
+    "fuel": "diesel",
+    "bodyType": "suv",
+    "deliveryWeeks": 10,
+    "trims": [
+      {
+        "id": "n019-1",
+        "name": {
+          "ko": "xDrive20d",
+          "en": "xDrive20d"
+        },
+        "priceNewKrw": 70000000,
+        "monthlyFeeKrw": 1079000
+      },
+      {
+        "id": "n019-2",
+        "name": {
+          "ko": "xDrive30d",
+          "en": "xDrive30d"
+        },
+        "priceNewKrw": 80000000,
+        "monthlyFeeKrw": 1107000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "에어백 6개",
+            "en": "6 airbags"
+          },
+          {
+            "ko": "ABS",
+            "en": "ABS"
+          },
+          {
+            "ko": "전방 충돌 방지",
+            "en": "Forward collision avoidance"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "스마트 크루즈 컨트롤",
+            "en": "Smart cruise control"
+          },
+          {
+            "ko": "전동 파킹 브레이크",
+            "en": "Electric parking brake"
+          },
+          {
+            "ko": "무선 폰 연동",
+            "en": "Wireless phone link"
+          }
+        ]
+      }
+    ],
+    "packages": [
+      {
+        "ko": "선루프 패키지",
+        "en": "Sunroof package",
+        "priceKrw": 900000
+      },
+      {
+        "ko": "드라이브 어시스트 패키지",
+        "en": "Drive-assist package",
+        "priceKrw": 1500000
+      }
+    ]
+  },
+  {
+    "id": "n020",
+    "brand": {
+      "ko": "렉서스",
+      "en": "Lexus"
+    },
+    "model": {
+      "ko": "ES",
+      "en": "ES"
+    },
+    "year": 2026,
+    "fuel": "hybrid",
+    "bodyType": "sedan",
+    "deliveryWeeks": 11,
+    "trims": [
+      {
+        "id": "n020-1",
+        "name": {
+          "ko": "ES300h",
+          "en": "ES300h"
+        },
+        "priceNewKrw": 65000000,
+        "monthlyFeeKrw": 1043000
+      },
+      {
+        "id": "n020-2",
+        "name": {
+          "ko": "ES300h 이그제큐티브",
+          "en": "ES300h Executive"
+        },
+        "priceNewKrw": 71000000,
+        "monthlyFeeKrw": 959000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "에어백 6개",
+            "en": "6 airbags"
+          },
+          {
+            "ko": "ABS",
+            "en": "ABS"
+          },
+          {
+            "ko": "전방 충돌 방지",
+            "en": "Forward collision avoidance"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "스마트 크루즈 컨트롤",
+            "en": "Smart cruise control"
+          },
+          {
+            "ko": "전동 파킹 브레이크",
+            "en": "Electric parking brake"
+          },
+          {
+            "ko": "무선 폰 연동",
+            "en": "Wireless phone link"
+          }
+        ]
+      }
+    ],
+    "packages": []
+  },
+  {
+    "id": "n021",
+    "brand": {
+      "ko": "렉서스",
+      "en": "Lexus"
+    },
+    "model": {
+      "ko": "RX",
+      "en": "RX"
+    },
+    "year": 2026,
+    "fuel": "hybrid",
+    "bodyType": "suv",
+    "deliveryWeeks": 14,
+    "trims": [
+      {
+        "id": "n021-1",
+        "name": {
+          "ko": "RX350h",
+          "en": "RX350h"
+        },
+        "priceNewKrw": 80000000,
+        "monthlyFeeKrw": 1219000
+      },
+      {
+        "id": "n021-2",
+        "name": {
+          "ko": "RX450h+",
+          "en": "RX450h+"
+        },
+        "priceNewKrw": 95000000,
+        "monthlyFeeKrw": 1297000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "에어백 6개",
+            "en": "6 airbags"
+          },
+          {
+            "ko": "ABS",
+            "en": "ABS"
+          },
+          {
+            "ko": "전방 충돌 방지",
+            "en": "Forward collision avoidance"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "스마트 크루즈 컨트롤",
+            "en": "Smart cruise control"
+          },
+          {
+            "ko": "전동 파킹 브레이크",
+            "en": "Electric parking brake"
+          },
+          {
+            "ko": "무선 폰 연동",
+            "en": "Wireless phone link"
+          }
+        ]
+      }
+    ],
+    "packages": []
+  },
+  {
+    "id": "n022",
+    "brand": {
+      "ko": "아우디",
+      "en": "Audi"
+    },
+    "model": {
+      "ko": "A6",
+      "en": "A6"
+    },
+    "year": 2026,
+    "fuel": "gasoline",
+    "bodyType": "sedan",
+    "deliveryWeeks": 13,
+    "trims": [
+      {
+        "id": "n022-1",
+        "name": {
+          "ko": "45 TFSI 콰트로",
+          "en": "45 TFSI quattro"
+        },
+        "priceNewKrw": 79000000,
+        "monthlyFeeKrw": 1197000
+      },
+      {
+        "id": "n022-2",
+        "name": {
+          "ko": "55 TFSI 콰트로",
+          "en": "55 TFSI quattro"
+        },
+        "priceNewKrw": 98000000,
+        "monthlyFeeKrw": 1555000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "에어백 6개",
+            "en": "6 airbags"
+          },
+          {
+            "ko": "ABS",
+            "en": "ABS"
+          },
+          {
+            "ko": "전방 충돌 방지",
+            "en": "Forward collision avoidance"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "스마트 크루즈 컨트롤",
+            "en": "Smart cruise control"
+          },
+          {
+            "ko": "전동 파킹 브레이크",
+            "en": "Electric parking brake"
+          },
+          {
+            "ko": "무선 폰 연동",
+            "en": "Wireless phone link"
+          }
+        ]
+      }
+    ],
+    "packages": [
+      {
+        "ko": "선루프 패키지",
+        "en": "Sunroof package",
+        "priceKrw": 900000
+      },
+      {
+        "ko": "드라이브 어시스트 패키지",
+        "en": "Drive-assist package",
+        "priceKrw": 1500000
+      }
+    ]
+  },
+  {
+    "id": "n023",
+    "brand": {
+      "ko": "아우디",
+      "en": "Audi"
+    },
+    "model": {
+      "ko": "Q5",
+      "en": "Q5"
+    },
+    "year": 2026,
+    "fuel": "diesel",
+    "bodyType": "suv",
+    "deliveryWeeks": 12,
+    "trims": [
+      {
+        "id": "n023-1",
+        "name": {
+          "ko": "40 TDI 콰트로",
+          "en": "40 TDI quattro"
+        },
+        "priceNewKrw": 70000000,
+        "monthlyFeeKrw": 905000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "에어백 6개",
+            "en": "6 airbags"
+          },
+          {
+            "ko": "ABS",
+            "en": "ABS"
+          },
+          {
+            "ko": "전방 충돌 방지",
+            "en": "Forward collision avoidance"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "스마트 크루즈 컨트롤",
+            "en": "Smart cruise control"
+          },
+          {
+            "ko": "전동 파킹 브레이크",
+            "en": "Electric parking brake"
+          },
+          {
+            "ko": "무선 폰 연동",
+            "en": "Wireless phone link"
+          }
+        ]
+      }
+    ],
+    "packages": [
+      {
+        "ko": "선루프 패키지",
+        "en": "Sunroof package",
+        "priceKrw": 900000
+      },
+      {
+        "ko": "드라이브 어시스트 패키지",
+        "en": "Drive-assist package",
+        "priceKrw": 1500000
+      }
+    ]
+  },
+  {
+    "id": "n024",
+    "brand": {
+      "ko": "볼보",
+      "en": "Volvo"
+    },
+    "model": {
+      "ko": "XC60",
+      "en": "XC60"
+    },
+    "year": 2026,
+    "fuel": "hybrid",
+    "bodyType": "suv",
+    "deliveryWeeks": 10,
+    "trims": [
+      {
+        "id": "n024-1",
+        "name": {
+          "ko": "B5 AWD 플러스",
+          "en": "B5 AWD Plus"
+        },
+        "priceNewKrw": 70000000,
+        "monthlyFeeKrw": 927000
+      },
+      {
+        "id": "n024-2",
+        "name": {
+          "ko": "B6 AWD 울트라",
+          "en": "B6 AWD Ultra"
+        },
+        "priceNewKrw": 80000000,
+        "monthlyFeeKrw": 1156000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "에어백 6개",
+            "en": "6 airbags"
+          },
+          {
+            "ko": "ABS",
+            "en": "ABS"
+          },
+          {
+            "ko": "전방 충돌 방지",
+            "en": "Forward collision avoidance"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "스마트 크루즈 컨트롤",
+            "en": "Smart cruise control"
+          },
+          {
+            "ko": "전동 파킹 브레이크",
+            "en": "Electric parking brake"
+          },
+          {
+            "ko": "무선 폰 연동",
+            "en": "Wireless phone link"
+          }
+        ]
+      }
+    ],
+    "packages": [
+      {
+        "ko": "선루프 패키지",
+        "en": "Sunroof package",
+        "priceKrw": 900000
+      },
+      {
+        "ko": "드라이브 어시스트 패키지",
+        "en": "Drive-assist package",
+        "priceKrw": 1500000
+      }
+    ]
+  },
+  {
+    "id": "n025",
+    "brand": {
+      "ko": "볼보",
+      "en": "Volvo"
+    },
+    "model": {
+      "ko": "S90",
+      "en": "S90"
+    },
+    "year": 2026,
+    "fuel": "hybrid",
+    "bodyType": "sedan",
+    "deliveryWeeks": 12,
+    "trims": [
+      {
+        "id": "n025-1",
+        "name": {
+          "ko": "B5 플러스",
+          "en": "B5 Plus"
+        },
+        "priceNewKrw": 68000000,
+        "monthlyFeeKrw": 1046000
+      },
+      {
+        "id": "n025-2",
+        "name": {
+          "ko": "B6 울트라",
+          "en": "B6 Ultra"
+        },
+        "priceNewKrw": 78000000,
+        "monthlyFeeKrw": 1114000
+      }
+    ],
+    "specSheet": [
+      {
+        "title": {
+          "ko": "안전",
+          "en": "Safety"
+        },
+        "items": [
+          {
+            "ko": "에어백 6개",
+            "en": "6 airbags"
+          },
+          {
+            "ko": "ABS",
+            "en": "ABS"
+          },
+          {
+            "ko": "전방 충돌 방지",
+            "en": "Forward collision avoidance"
+          }
+        ]
+      },
+      {
+        "title": {
+          "ko": "편의",
+          "en": "Comfort"
+        },
+        "items": [
+          {
+            "ko": "스마트 크루즈 컨트롤",
+            "en": "Smart cruise control"
+          },
+          {
+            "ko": "전동 파킹 브레이크",
+            "en": "Electric parking brake"
+          },
+          {
+            "ko": "무선 폰 연동",
+            "en": "Wireless phone link"
+          }
+        ]
+      }
+    ],
+    "packages": [
+      {
+        "ko": "선루프 패키지",
+        "en": "Sunroof package",
+        "priceKrw": 900000
+      },
+      {
+        "ko": "드라이브 어시스트 패키지",
+        "en": "Drive-assist package",
+        "priceKrw": 1500000
+      }
+    ]
   }
 ]
