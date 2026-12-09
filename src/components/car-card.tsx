@@ -63,7 +63,7 @@ export function PriceLine({ prefix, value, lang, note, label }: { prefix: string
 }
 
 // A fleet car: real model photo, status, specs, condition chips, monthly fee.
-export function CarCard({ car, lang, dict, priority = false, index = 0 }: { car: Car; lang: Locale; dict: Dictionary; priority?: boolean; index?: number }) {
+export function CarCard({ car, lang, dict, priority = false, index = 0, as: H = "h2" }: { car: Car; lang: Locale; dict: Dictionary; priority?: boolean; index?: number; as?: "h2" | "h3" }) {
   const n = (v: number) => v.toLocaleString(lang);
   const { accidents, panelWork: panels } = conditionSummary(car);
   const c = dict.card;
@@ -80,7 +80,7 @@ export function CarCard({ car, lang, dict, priority = false, index = 0 }: { car:
       priority={priority}
     >
       <p className="text-sm font-medium text-muted-foreground">{car.brand[lang]} · {car.year}</p>
-      <h2 className="mt-0.5 t-card text-brand-ink">{car.model[lang]}</h2>
+      <H className="mt-0.5 t-card text-brand-ink">{car.model[lang]}</H>
       <p className="truncate text-sm text-muted-foreground">{car.trim[lang]}</p>
       <p className="mt-2.5 text-sm text-brand-ink/85">
         {fill(c.km, { km: n(car.mileageKm) })} <span aria-hidden className="text-border">|</span> {dict.fuel[car.fuel]} <span aria-hidden className="text-border">|</span> {car.location.region[lang]}

@@ -166,7 +166,7 @@ export function CarBrowser({ lang, dict, category, values, brands, count, childr
           <label className="flex items-center gap-2 text-sm">
             <span className="sr-only">{f.sort}</span>
             <select name="sort" defaultValue={values.sort ?? ""} className="h-11 rounded-md border border-input bg-card px-3 text-sm font-medium hover:border-brand-blue">
-              <option value="">{f.sort}</option>
+              <option value="">{f.sortDefault}</option>
               {sorts.filter((o) => o !== "km-asc" || category !== "new").map((o) => (
                 <option key={o} value={o}>{dict.sort[o]}</option>
               ))}

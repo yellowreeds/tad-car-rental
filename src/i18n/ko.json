@@ -29,7 +29,8 @@
     "availableOnly": "대여 가능 차량만",
     "show": "필터",
     "origin": "국산차 · 수입차",
-    "kind": "상용차 종류"
+    "kind": "상용차 종류",
+    "sortDefault": "추천순"
   },
   "fuel": {
     "gasoline": "가솔린",

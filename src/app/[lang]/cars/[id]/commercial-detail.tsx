@@ -95,7 +95,7 @@ export async function CommercialDetail({ vehicle: v, lang }: { vehicle: Commerci
         <div className="mt-6">
           <Section id="similar" title={c.similar}>
             <ul className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
-              {similar.map((x, i) => <CommercialCard key={x.id} vehicle={x} lang={lang} dict={dict} index={i} />)}
+              {similar.map((x, i) => <CommercialCard key={x.id} vehicle={x} lang={lang} dict={dict} index={i} as="h3" />)}
             </ul>
           </Section>
         </div>

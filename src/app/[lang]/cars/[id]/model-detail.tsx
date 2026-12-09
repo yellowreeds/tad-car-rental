@@ -71,7 +71,7 @@ export async function ModelDetail({ model, lang }: { model: NewModel; lang: Loca
           <div className="mt-6">
             <Section id="similar" title={d.model.similar}>
               <ul className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
-                {similar.map((m, i) => <ModelCard key={m.id} model={m} lang={lang} dict={dict} index={i} />)}
+                {similar.map((m, i) => <ModelCard key={m.id} model={m} lang={lang} dict={dict} index={i} as="h3" />)}
               </ul>
             </Section>
           </div>

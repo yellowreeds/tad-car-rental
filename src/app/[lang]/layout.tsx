@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
+import { pretendard } from "@/app/fonts";
 import { getDictionary, hasLocale, locales } from "@/i18n/dictionaries";
 import { SITE } from "@/lib/seo";
 import "../globals.css";
@@ -30,7 +31,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
   const { lang } = await params;
   if (!hasLocale(lang)) notFound();
   return (
-    <html lang={lang} data-scroll-behavior="smooth" className={`h-full antialiased`}>
+    <html lang={lang} data-scroll-behavior="smooth" className={`${pretendard.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col font-sans">
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-white focus:px-4 focus:py-2 focus:font-semibold">
           {lang === "ko" ? "본문으로 건너뛰기" : "Skip to content"}

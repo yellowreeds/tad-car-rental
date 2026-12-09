@@ -29,7 +29,8 @@
     "availableOnly": "Available cars only",
     "show": "Filters",
     "origin": "Domestic / imported",
-    "kind": "Commercial type"
+    "kind": "Commercial type",
+    "sortDefault": "Recommended"
   },
   "fuel": {
     "gasoline": "Gasoline",
