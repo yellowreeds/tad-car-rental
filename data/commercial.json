@@ -48,19 +48,19 @@
       "en": "Prima"
     },
     "trim": {
-      "ko": "카고 25톤",
-      "en": "Cargo 25t"
+      "ko": "트랙터 6x4",
+      "en": "Tractor 6x4"
     },
     "year": 2022,
     "mileageKm": 142000,
     "fuel": "diesel",
-    "vehicleType": "truck",
-    "tonnage": 25,
+    "vehicleType": "tractor",
+    "tonnage": 40,
     "cargoBox": {
-      "ko": "카고 (윙바디)",
-      "en": "Cargo (wing body)"
+      "ko": "트랙터 헤드",
+      "en": "Tractor unit"
     },
-    "axles": 4,
+    "axles": 3,
     "monthlyFeeKrw": 1850000,
     "salePriceKrw": 98000000,
     "status": "available",
@@ -121,17 +121,17 @@
       "en": "FH"
     },
     "trim": {
-      "ko": "트랙터 6x2",
-      "en": "Tractor 6x2"
+      "ko": "탑차 6x2",
+      "en": "Box truck 6x2"
     },
     "year": 2020,
     "mileageKm": 480000,
     "fuel": "diesel",
-    "vehicleType": "tractor",
-    "tonnage": 44,
+    "vehicleType": "truck",
+    "tonnage": 14,
     "cargoBox": {
-      "ko": "트랙터 헤드",
-      "en": "Tractor unit"
+      "ko": "탑차 (박스)",
+      "en": "Box body"
     },
     "axles": 3,
     "monthlyFeeKrw": 2300000,
