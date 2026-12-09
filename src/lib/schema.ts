@@ -135,6 +135,7 @@ export const termsSchema = z.object({
   documents: z.object({ individual: z.array(localized), business: z.array(localized) }),
 });
 
+export type Photo = z.infer<typeof photoSchema>;
 export type Car = z.infer<typeof carSchema>;
 export type NewModel = z.infer<typeof modelSchema>;
 export type CommercialVehicle = z.infer<typeof commercialSchema>;
@@ -146,7 +147,11 @@ export const feeBands = ["300000", "400000", "500000", "700000"] as const;
 
 const opt = <T extends z.ZodTypeAny>(t: T) => t.optional().catch(undefined);
 
+export const origins = ["domestic", "imported"] as const;
+
 export const filtersSchema = z.object({
+  category: opt(z.enum(categories)),
+  origin: opt(z.enum(origins)),
   q: opt(z.string().trim().max(50)),
   brand: opt(z.string().trim().max(30)),
   status: opt(carSchema.shape.status),

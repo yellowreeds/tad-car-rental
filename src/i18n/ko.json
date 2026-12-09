@@ -5,7 +5,10 @@
   },
   "nav": {
     "cars": "차량",
-    "record": "차량 이력"
+    "record": "차량 이력",
+    "new": "신차",
+    "used": "중고차",
+    "commercial": "상용차"
   },
   "cta": {
     "consult": "상담신청"
@@ -54,7 +57,8 @@
   "status": {
     "available": "대여 가능",
     "rented": "대여중",
-    "maintenance": "정비중"
+    "maintenance": "정비중",
+    "sold": "판매 완료"
   },
   "card": {
     "perMonth": "월",
@@ -63,12 +67,18 @@
     "accident": "사고 {n}건",
     "panel": "판금·교환 {n}건",
     "won": "원",
-    "photoNote": "참고 사진"
+    "photoNote": "참고 사진",
+    "from": "부터",
+    "delivery": "예상 출고 {n}주",
+    "trims": "트림 {n}종",
+    "tonnage": "{t}톤",
+    "salePrice": "매매가"
   },
   "results": {
     "title": "전체 차량",
     "count": "총 {count}대",
-    "empty": "조건에 맞는 차량이 없습니다."
+    "empty": "조건에 맞는 차량이 없습니다.",
+    "emptyCall": "찾으시는 차량이 없으면 전화로 문의해 주세요."
   },
   "record": {
     "title": "문의하기 전에 차량 이력을 확인하세요",
@@ -375,5 +385,27 @@
     "top": "맨 위로",
     "emptyRecent": "본 차량이 없습니다.",
     "emptySaved": "담은 차량이 없습니다."
+  },
+  "category": {
+    "new": "신차",
+    "used": "중고차",
+    "commercial": "상용차"
+  },
+  "origin": {
+    "domestic": "국산차",
+    "imported": "수입차"
+  },
+  "vehicleType": {
+    "truck": "트럭",
+    "tractor": "트랙터",
+    "bus": "버스",
+    "special": "특장차"
+  },
+  "picker": {
+    "title": "원하는 차량으로 빠르게 견적까지!",
+    "category": "차량 구분",
+    "origin": "국산차 또는 수입차",
+    "brandPrompt": "찾으시는 차량의 브랜드를 선택해주세요.",
+    "commercialTile": "상용차(특장)"
   }
 }

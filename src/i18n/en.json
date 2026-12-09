@@ -5,7 +5,10 @@
   },
   "nav": {
     "cars": "Cars",
-    "record": "Vehicle record"
+    "record": "Vehicle record",
+    "new": "New cars",
+    "used": "Used cars",
+    "commercial": "Commercial"
   },
   "cta": {
     "consult": "Request a consultation"
@@ -54,7 +57,8 @@
   "status": {
     "available": "Available",
     "rented": "Rented",
-    "maintenance": "In maintenance"
+    "maintenance": "In maintenance",
+    "sold": "Sold"
   },
   "card": {
     "perMonth": "month",
@@ -63,12 +67,18 @@
     "accident": "{n} accident record",
     "panel": "{n} panel repair or replacement",
     "won": "KRW",
-    "photoNote": "Model photo"
+    "photoNote": "Model photo",
+    "from": "from",
+    "delivery": "Delivery in about {n} weeks",
+    "trims": "{n} trims",
+    "tonnage": "{t} t",
+    "salePrice": "Sale price"
   },
   "results": {
     "title": "All cars",
     "count": "{count} cars",
-    "empty": "No cars match your search."
+    "empty": "No cars match your search.",
+    "emptyCall": "Not finding it? Call us and we will look for it."
   },
   "record": {
     "title": "See the full record before you call",
@@ -375,5 +385,27 @@
     "top": "Back to top",
     "emptyRecent": "No cars viewed yet.",
     "emptySaved": "No saved cars yet."
+  },
+  "category": {
+    "new": "New cars",
+    "used": "Used cars",
+    "commercial": "Commercial"
+  },
+  "origin": {
+    "domestic": "Domestic",
+    "imported": "Imported"
+  },
+  "vehicleType": {
+    "truck": "Truck",
+    "tractor": "Tractor",
+    "bus": "Bus",
+    "special": "Special-purpose"
+  },
+  "picker": {
+    "title": "From the car you want to a quote, fast",
+    "category": "Type of car",
+    "origin": "Domestic or imported",
+    "brandPrompt": "Choose the brand you are looking for.",
+    "commercialTile": "Commercial vehicles"
   }
 }

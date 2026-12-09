@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { BrandPicker } from "@/components/brand-picker";
 import { notFound } from "next/navigation";
 import { RecordShowcase } from "@/components/record-showcase";
 import { SiteFooter } from "@/components/site-footer";
@@ -20,7 +21,7 @@ export default async function Landing({ params }: PageProps<"/[lang]">) {
       <main id="main" className="flex-1">
         {/* Hero: the card's blue half, with a real car cut by the magenta ribbon. */}
         <section className="on-dark relative overflow-hidden bg-brand-blue text-white">
-          <div className="mx-auto flex max-w-7xl items-center px-4 py-12 md:min-h-[34rem] md:py-14">
+          <div className="mx-auto flex max-w-7xl items-center px-4 py-12 md:min-h-[34rem] md:pb-28 md:pt-14">
             <div className="relative z-10 max-w-xl">
               <h1 className="text-4xl font-extrabold leading-[1.15] tracking-tight [text-wrap:balance] sm:text-5xl lg:text-[3.5rem]">{l.title}</h1>
               <p className="mt-5 max-w-lg text-lg leading-relaxed text-white/85">{l.subtitle}</p>
@@ -42,6 +43,10 @@ export default async function Landing({ params }: PageProps<"/[lang]">) {
             </>
           )}
         </section>
+
+        <div className="relative z-20 mx-auto -mt-6 max-w-7xl px-4 md:-mt-20">
+          <BrandPicker lang={lang} dict={dict} />
+        </div>
 
         <section className="mx-auto grid max-w-7xl gap-10 px-4 py-20 lg:grid-cols-[5fr_7fr] lg:gap-16">
           <h2 className="text-2xl font-extrabold leading-snug tracking-tight text-brand-ink [text-wrap:balance] sm:text-3xl">{l.aboutTitle}</h2>

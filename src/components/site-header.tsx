@@ -14,7 +14,9 @@ export function SiteHeader({ lang, dict }: { lang: Locale; dict: Dictionary }) {
           <span className="hidden text-sm font-semibold sm:block">{dict.brand.name}</span>
         </Link>
         <nav className="ml-2 hidden gap-6 text-[15px] font-semibold md:flex">
-          <Link href={`/${lang}/cars`} className="hover:underline">{dict.nav.cars}</Link>
+          {(["new", "used", "commercial"] as const).map((c) => (
+            <Link key={c} href={`/${lang}/cars?category=${c}`} className="hover:underline">{dict.category[c]}</Link>
+          ))}
           <Link href={`/${lang}#record`} className="hover:underline">{dict.nav.record}</Link>
         </nav>
         <div className="ml-auto flex items-center gap-4 text-sm">

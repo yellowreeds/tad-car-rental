@@ -2,30 +2,43 @@ import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { CarBrowser } from "@/components/car-browser";
 import { CarCard } from "@/components/car-card";
+import { CategoryTabs } from "@/components/category-tabs";
+import { CommercialCard } from "@/components/commercial-card";
+import { ModelCard } from "@/components/model-card";
 import { PromoBand } from "@/components/promo-band";
 import { RecordShowcase } from "@/components/record-showcase";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { getDictionary, hasLocale, type Dictionary, type Locale } from "@/i18n/dictionaries";
-import { getBrands, getCar, getCars } from "@/lib/data";
+import { getBrands, getCar, getCars, getCommercials, getModels } from "@/lib/data";
 import { filtersSchema } from "@/lib/schema";
 
 async function Browse({ lang, dict, searchParams }: { lang: Locale; dict: Dictionary; searchParams: PageProps<"/[lang]/cars">["searchParams"] }) {
   const filters = filtersSchema.parse(await searchParams);
-  const [cars, brands] = await Promise.all([getCars(filters), getBrands()]);
+  const category = filters.category ?? "used";
+  const brands = await getBrands(category, filters.origin);
+  const title = [dict.category[category], filters.origin && dict.origin[filters.origin]].filter(Boolean).join(" · ");
+  const cards =
+    category === "new"
+      ? (await getModels(filters)).map((m, i) => <ModelCard key={m.id} model={m} lang={lang} dict={dict} priority={i < 3} />)
+      : category === "commercial"
+        ? (await getCommercials(filters)).map((v, i) => <CommercialCard key={v.id} vehicle={v} lang={lang} dict={dict} priority={i < 3} />)
+        : (await getCars(filters)).map((c, i) => <CarCard key={c.id} car={c} lang={lang} dict={dict} priority={i < 3} />);
   return (
     <>
-      <h1 id="cars" className="mb-5 scroll-mt-24 text-2xl font-extrabold tracking-tight text-brand-ink sm:text-3xl">{dict.results.title}</h1>
-      <CarBrowser lang={lang} dict={dict} values={filters} brands={brands} count={cars.length}>
-        <section aria-label={dict.results.title} className="results">
-          {cars.length ? (
-            <ul className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-              {cars.map((c, i) => (
-                <CarCard key={c.id} car={c} lang={lang} dict={dict} priority={i < 3} />
-              ))}
-            </ul>
+      <CategoryTabs lang={lang} dict={dict} current={category} />
+      <h1 id="cars" className="mb-5 scroll-mt-24 text-2xl font-extrabold tracking-tight text-brand-ink sm:text-3xl">{title}</h1>
+      <CarBrowser lang={lang} dict={dict} category={category} values={filters} brands={brands} count={cards.length}>
+        <section aria-label={title} className="results">
+          {cards.length ? (
+            <ul className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">{cards}</ul>
           ) : (
-            <p className="rounded-lg border border-dashed border-input p-12 text-center text-muted-foreground">{dict.results.empty}</p>
+            <div className="rounded-lg border border-dashed border-input p-12 text-center text-muted-foreground">
+              <p>{dict.results.empty}</p>
+              <p className="mt-2">
+                {dict.results.emptyCall} <a href="tel:15226373" className="tnum font-bold text-primary underline">1522-6373</a>
+              </p>
+            </div>
           )}
         </section>
       </CarBrowser>

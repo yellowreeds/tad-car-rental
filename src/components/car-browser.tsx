@@ -4,7 +4,7 @@ import { useRef, useState, useTransition, type ReactNode } from "react";
 import { useRouter } from "next/navigation";
 import { Search, SlidersHorizontal } from "lucide-react";
 import type { Dictionary, Locale } from "@/i18n/dictionaries";
-import { carSchema, feeBands, type Filters } from "@/lib/schema";
+import { carSchema, feeBands, type Category, type Filters } from "@/lib/schema";
 
 const fuels = carSchema.shape.fuel.options;
 const bodyTypes = carSchema.shape.bodyType.options;
@@ -17,8 +17,8 @@ const title = "mb-2 float-left w-full text-sm font-bold text-brand-ink";
 
 // The whole catalogue frame: sidebar filters + search + results (passed in). Filters apply as you change
 // them and keep your place; the URL stays shareable and the form still works without JS.
-export function CarBrowser({ lang, dict, values, brands, count, children }: {
-  lang: Locale; dict: Dictionary; values: Filters; brands: BrandOption[]; count: number; children: ReactNode;
+export function CarBrowser({ lang, dict, category, values, brands, count, children }: {
+  lang: Locale; dict: Dictionary; category: Category; values: Filters; brands: BrandOption[]; count: number; children: ReactNode;
 }) {
   const f = dict.filters;
   const router = useRouter();
@@ -35,6 +35,7 @@ export function CarBrowser({ lang, dict, values, brands, count, children }: {
   };
   const reset = () => {
     form.current?.querySelectorAll<HTMLInputElement | HTMLSelectElement>("input, select").forEach((el) => {
+      if (el instanceof HTMLInputElement && el.type === "hidden") return; // category and origin stay
       if (el instanceof HTMLInputElement && (el.type === "radio" || el.type === "checkbox")) el.checked = el.type === "radio" && el.value === "";
       else el.value = "";
     });
@@ -58,7 +59,9 @@ export function CarBrowser({ lang, dict, values, brands, count, children }: {
       </span>
     </label>
   );
-  const active = Object.values(values).some((v) => v !== undefined);
+  const active = Object.entries(values).some(([k, v]) => k !== "category" && k !== "origin" && v !== undefined);
+  const hasBody = category !== "commercial"; // a truck has no body type or fuel choice
+  const hasStatus = category !== "new"; // a new-car model has no availability
 
   return (
     <form
@@ -76,6 +79,8 @@ export function CarBrowser({ lang, dict, values, brands, count, children }: {
       }}
       className="grid items-start gap-6 lg:grid-cols-[16.5rem_1fr] lg:gap-8"
     >
+      <input type="hidden" name="category" value={category} />
+      {values.origin && <input type="hidden" name="origin" value={values.origin} />}
       <aside className="lg:sticky lg:top-20">
         <button
           type="button"
@@ -92,32 +97,32 @@ export function CarBrowser({ lang, dict, values, brands, count, children }: {
             <div className="clear-both">{radioRow("brand", "", f.all, values.brand)}</div>
             {brands.map((b) => radioRow("brand", b.id, b[lang], values.brand, b.count))}
           </fieldset>
-          <fieldset className={group}>
+          {hasBody && <fieldset className={group}>
             <legend className={title}>{f.bodyType}</legend>
             <div className="clear-both flex flex-wrap gap-1.5">
               {chip("bodyType", "", f.all, values.bodyType ?? "")}
-              {bodyTypes.map((o) => chip("bodyType", o, dict.bodyType[o], values.bodyType))}
+              {bodyTypes.filter((o) => o !== "truck").map((o) => chip("bodyType", o, dict.bodyType[o], values.bodyType))}
             </div>
-          </fieldset>
-          <fieldset className={group}>
+          </fieldset>}
+          {hasBody && <fieldset className={group}>
             <legend className={title}>{f.fuel}</legend>
             <div className="clear-both flex flex-wrap gap-1.5">
               {chip("fuel", "", f.all, values.fuel ?? "")}
               {fuels.map((o) => chip("fuel", o, dict.fuel[o], values.fuel))}
             </div>
-          </fieldset>
+          </fieldset>}
           <fieldset className={group}>
             <legend className={title}>{f.maxFee}</legend>
             <div className="clear-both">{radioRow("maxFee", "", f.all, values.maxFee)}</div>
             {feeBands.map((b) => radioRow("maxFee", b, dict.maxFee[b], values.maxFee))}
           </fieldset>
-          <fieldset className={group}>
+          {hasStatus && <fieldset className={group}>
             <legend className={title}>{f.status}</legend>
             <label className="clear-both flex cursor-pointer items-center gap-2 rounded px-2 py-1.5 text-sm hover:bg-muted">
               <input type="checkbox" name="status" value="available" defaultChecked={values.status === "available"} className="size-4 accent-brand-blue" />
               {f.availableOnly}
             </label>
-          </fieldset>
+          </fieldset>}
           {active && (
             <button type="button" onClick={reset} className="mt-4 h-10 w-full rounded-md border border-input text-sm font-semibold hover:border-brand-blue hover:text-primary">
               {f.reset}
@@ -145,7 +150,7 @@ export function CarBrowser({ lang, dict, values, brands, count, children }: {
             <span className="sr-only">{f.sort}</span>
             <select name="sort" defaultValue={values.sort ?? ""} className="h-10 rounded-md border border-input bg-card px-3 text-sm font-medium hover:border-brand-blue">
               <option value="">{f.sort}</option>
-              {sorts.map((o) => (
+              {sorts.filter((o) => o !== "km-asc" || category !== "new").map((o) => (
                 <option key={o} value={o}>{dict.sort[o]}</option>
               ))}
             </select>
