@@ -44,7 +44,7 @@ export function CarBrowser({ lang, dict, category, values, brands, count, childr
   };
 
   const radioRow = (name: string, value: string, label: string, current?: string | number, n?: number) => (
-    <label key={value} className="flex cursor-pointer items-center justify-between gap-2 rounded px-2 py-1.5 text-sm hover:bg-muted has-checked:bg-secondary has-checked:font-semibold has-checked:text-primary">
+    <label key={value} className="flex cursor-pointer items-center justify-between gap-2 rounded px-2 py-3 text-sm hover:bg-muted has-checked:bg-secondary has-checked:font-semibold has-checked:text-primary">
       <span className="flex items-center gap-2">
         <input type="radio" name={name} value={value} defaultChecked={(current?.toString() ?? "") === value} className="size-4 accent-brand-blue" />
         {label}
@@ -55,7 +55,7 @@ export function CarBrowser({ lang, dict, category, values, brands, count, childr
   const chip = (name: string, value: string, label: string, current?: string) => (
     <label key={value} className="cursor-pointer">
       <input type="radio" name={name} value={value} defaultChecked={current === value} className="peer sr-only" />
-      <span className="block rounded border border-input px-3 py-1.5 text-sm peer-checked:border-brand-blue peer-checked:bg-brand-blue peer-checked:font-semibold peer-checked:text-white peer-focus-visible:outline-3 peer-focus-visible:outline-brand-sky hover:border-brand-blue">
+      <span className="block rounded border border-input px-3 py-3 text-sm peer-checked:border-brand-blue peer-checked:bg-brand-blue peer-checked:font-semibold peer-checked:text-white peer-focus-visible:outline-3 peer-focus-visible:outline-brand-sky hover:border-brand-blue">
         {label}
       </span>
     </label>
@@ -135,13 +135,13 @@ export function CarBrowser({ lang, dict, category, values, brands, count, childr
           </fieldset>
           {hasStatus && <fieldset className={group}>
             <legend className={title}>{f.status}</legend>
-            <label className="clear-both flex cursor-pointer items-center gap-2 rounded px-2 py-1.5 text-sm hover:bg-muted">
+            <label className="clear-both flex cursor-pointer items-center gap-2 rounded px-2 py-3 text-sm hover:bg-muted">
               <input type="checkbox" name="status" value="available" defaultChecked={values.status === "available"} className="size-4 accent-brand-blue" />
               {f.availableOnly}
             </label>
           </fieldset>}
           {active && (
-            <button type="button" onClick={reset} className="mt-4 h-10 w-full rounded-md border border-input text-sm font-semibold hover:border-brand-blue hover:text-primary">
+            <button type="button" onClick={reset} className="mt-4 h-11 w-full rounded-md border border-input text-sm font-semibold hover:border-brand-blue hover:text-primary">
               {f.reset}
             </button>
           )}
@@ -165,7 +165,7 @@ export function CarBrowser({ lang, dict, category, values, brands, count, childr
           <p className="text-sm font-semibold">{dict.results.count.replace("{count}", String(count))}</p>
           <label className="flex items-center gap-2 text-sm">
             <span className="sr-only">{f.sort}</span>
-            <select name="sort" defaultValue={values.sort ?? ""} className="h-10 rounded-md border border-input bg-card px-3 text-sm font-medium hover:border-brand-blue">
+            <select name="sort" defaultValue={values.sort ?? ""} className="h-11 rounded-md border border-input bg-card px-3 text-sm font-medium hover:border-brand-blue">
               <option value="">{f.sort}</option>
               {sorts.filter((o) => o !== "km-asc" || category !== "new").map((o) => (
                 <option key={o} value={o}>{dict.sort[o]}</option>

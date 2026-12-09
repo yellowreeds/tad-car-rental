@@ -11,7 +11,7 @@ export function SiteHeader({ lang, dict }: { lang: Locale; dict: Dictionary }) {
   return (
     <header className="site-header on-dark sticky top-0 z-40 border-b border-white/15 bg-brand-blue text-white">
       <div className="mx-auto flex h-16 max-w-7xl items-center gap-6 px-4">
-        <Link href={`/${lang}`} aria-label={`TAD ${dict.brand.name}`} className="flex items-center gap-3">
+        <Link href={`/${lang}`} aria-label={`TAD ${dict.brand.name}`} className="flex h-11 items-center gap-3">
           <LogoMark light className="h-7" />
           <span className="hidden text-sm font-semibold sm:block">{dict.brand.name}</span>
         </Link>
@@ -22,12 +22,12 @@ export function SiteHeader({ lang, dict }: { lang: Locale; dict: Dictionary }) {
           <Suspense fallback={<span className="w-14" />}>
             <LocaleSwitch lang={lang} label={dict.language} />
           </Suspense>
-          <a href="tel:15226373" className="hidden items-center gap-1.5 font-semibold sm:flex">
+          <a href="tel:15226373" className="hidden h-11 items-center gap-1.5 font-semibold sm:flex">
             <Phone className="size-4" aria-hidden />
             <span className="tnum">1522-6373</span>
           </a>
-          <a href="tel:15226373" className="btn !h-10">{dict.cta.consult}</a>
-          <Suspense fallback={<span className="size-10 md:hidden" />}>
+          <a href="tel:15226373" className="btn !h-11">{dict.cta.consult}</a>
+          <Suspense fallback={<span className="size-11 md:hidden" />}>
             <MobileMenu lang={lang} labels={labels} />
           </Suspense>
         </div>

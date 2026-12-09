@@ -1,13 +1,18 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { BrandPicker } from "@/components/brand-picker";
 import { notFound } from "next/navigation";
 import { RecordShowcase } from "@/components/record-showcase";
-import { SiteFooter } from "@/components/site-footer";
-import { SiteHeader } from "@/components/site-header";
 import { getDictionary, hasLocale } from "@/i18n/dictionaries";
 import { getCar, getCars, getCommercials, getModels } from "@/lib/data";
 import { pickerRows } from "@/lib/picker";
+import { alternates } from "@/lib/seo";
+
+export async function generateMetadata({ params }: PageProps<"/[lang]">): Promise<Metadata> {
+  const { lang } = await params;
+  return { alternates: alternates(lang, "") };
+}
 
 export default async function Landing({ params }: PageProps<"/[lang]">) {
   const { lang } = await params;
@@ -18,7 +23,6 @@ export default async function Landing({ params }: PageProps<"/[lang]">) {
   const carsHref = `/${lang}/cars`;
   return (
     <>
-      <SiteHeader lang={lang} dict={dict} />
       <main id="main" className="flex-1">
         {/* Hero: the card's blue half, with a real car cut by the magenta ribbon. */}
         <section className="on-dark relative overflow-hidden bg-brand-blue text-white">
@@ -73,7 +77,6 @@ export default async function Landing({ params }: PageProps<"/[lang]">) {
           </div>
         </section>
       </main>
-      <SiteFooter lang={lang} dict={dict} />
     </>
   );
 }

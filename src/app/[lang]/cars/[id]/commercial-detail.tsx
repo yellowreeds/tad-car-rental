@@ -7,8 +7,6 @@ import { PriceLine } from "@/components/car-card";
 import { ShareSaveButtons } from "@/components/detail/actions";
 import { QuickMenu, TrackView } from "@/components/detail/quick-menu";
 import { Section } from "@/components/detail/sections";
-import { SiteFooter } from "@/components/site-footer";
-import { SiteHeader } from "@/components/site-header";
 import { fill, getDictionary, type Locale } from "@/i18n/dictionaries";
 import { getCars, getCommercials, getModels, getSimilarCommercials } from "@/lib/data";
 import type { CommercialVehicle } from "@/lib/schema";
@@ -41,9 +39,8 @@ export async function CommercialDetail({ vehicle: v, lang }: { vehicle: Commerci
   );
   return (
     <>
-      <SiteHeader lang={lang} dict={dict} />
       <main id="main" className="mx-auto w-full max-w-7xl flex-1 px-4 pb-28 pt-6 lg:pb-20">
-        <Link href={`/${lang}/cars?category=commercial`} className="text-sm font-semibold text-muted-foreground hover:text-primary">‹ {c.back}</Link>
+        <Link href={`/${lang}/cars?category=commercial`} className="inline-flex min-h-11 items-center text-sm font-semibold text-muted-foreground hover:text-primary">‹ {c.back}</Link>
 
         <div className="mt-4 grid items-start gap-8 lg:grid-cols-[minmax(0,1fr)_22.5rem] xl:gap-10">
           <div className="min-w-0">
@@ -111,7 +108,6 @@ export async function CommercialDetail({ vehicle: v, lang }: { vehicle: Commerci
       </div>
       <QuickMenu lang={lang} cars={[...cars, ...models, ...commercials].map((x) => ({ id: x.id, name: `${x.brand[lang]} ${x.model[lang]}` }))} labels={dict.quick} />
       <TrackView id={v.id} />
-      <SiteFooter lang={lang} dict={dict} />
     </>
   );
 }

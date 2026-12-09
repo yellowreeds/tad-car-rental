@@ -1,6 +1,4 @@
 import { notFound } from "next/navigation";
-import { SiteFooter } from "@/components/site-footer";
-import { SiteHeader } from "@/components/site-header";
 import { getDictionary, hasLocale } from "@/i18n/dictionaries";
 import { getCars, getCommercials, getModels } from "@/lib/data";
 
@@ -11,7 +9,6 @@ export default async function CreditsPage({ params }: PageProps<"/[lang]/credits
   const cars = [...(await getCars()), ...(await getModels()), ...(await getCommercials())].filter((c) => c.photo);
   return (
     <>
-      <SiteHeader lang={lang} dict={dict} />
       <main id="main" className="mx-auto w-full max-w-4xl flex-1 px-4 py-10">
         <h1 className="t-h1 text-brand-ink">{dict.credits.title}</h1>
         <p className="mt-3 text-brand-ink/80">{dict.credits.body}</p>
@@ -28,7 +25,6 @@ export default async function CreditsPage({ params }: PageProps<"/[lang]/credits
           ))}
         </ul>
       </main>
-      <SiteFooter lang={lang} dict={dict} />
     </>
   );
 }

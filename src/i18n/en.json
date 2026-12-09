@@ -101,7 +101,13 @@
     "address": "7-dong 201, 76 Yutongdanji 1-ro, Gangseo-gu, Busan 46721",
     "phone": "Main line",
     "rights": "All rights reserved.",
-    "credits": "Photo credits"
+    "credits": "Photo credits",
+    "vehicles": "Vehicles",
+    "info": "Information",
+    "registration": "Business registration no.",
+    "representative": "Representative",
+    "privacy": "Privacy policy",
+    "terms": "Terms of use"
   },
   "admin": {
     "title": "Fleet overview",
@@ -431,5 +437,11 @@
     "models": "Choose a model.",
     "viewAll": "See all results",
     "none": "No matching vehicles yet. Please call us."
+  },
+  "error": {
+    "title": "Something went wrong",
+    "body": "Please try again in a moment. If it keeps happening, call 1522-6373.",
+    "retry": "Try again",
+    "home": "Home"
   }
 }

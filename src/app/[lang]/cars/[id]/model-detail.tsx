@@ -10,8 +10,6 @@ import { MobileQuoteBar, QuotePanel } from "@/components/detail/quote-panel";
 import { QuickMenu, TrackView } from "@/components/detail/quick-menu";
 import { SectionNav } from "@/components/detail/section-nav";
 import { Packages, Section, SpecSheet } from "@/components/detail/sections";
-import { SiteFooter } from "@/components/site-footer";
-import { SiteHeader } from "@/components/site-header";
 import { fill, getDictionary, type Locale } from "@/i18n/dictionaries";
 import { getCars, getModels, getSimilarModels, getTerms } from "@/lib/data";
 import type { NewModel } from "@/lib/schema";
@@ -25,10 +23,9 @@ export async function ModelDetail({ model, lang }: { model: NewModel; lang: Loca
   const hasPackages = model.packages.length > 0;
   return (
     <>
-      <SiteHeader lang={lang} dict={dict} />
       <ModelQuoteProvider model={model} lang={lang} dict={dict} terms={terms}>
         <main id="main" className="mx-auto w-full max-w-7xl flex-1 px-4 pb-28 pt-6 lg:pb-20">
-          <Link href={`/${lang}/cars?category=new`} className="text-sm font-semibold text-muted-foreground hover:text-primary">‹ {dict.category.new}</Link>
+          <Link href={`/${lang}/cars?category=new`} className="inline-flex min-h-11 items-center text-sm font-semibold text-muted-foreground hover:text-primary">‹ {dict.category.new}</Link>
 
           <div className="mt-4 grid items-start gap-8 lg:grid-cols-[minmax(0,1fr)_22.5rem] xl:gap-10">
             <div className="min-w-0">
@@ -84,7 +81,6 @@ export async function ModelDetail({ model, lang }: { model: NewModel; lang: Loca
       </ModelQuoteProvider>
       <QuickMenu lang={lang} cars={[...cars, ...models].map((c) => ({ id: c.id, name: `${c.brand[lang]} ${c.model[lang]}` }))} labels={dict.quick} />
       <TrackView id={model.id} />
-      <SiteFooter lang={lang} dict={dict} />
     </>
   );
 }

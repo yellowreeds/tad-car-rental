@@ -1,6 +1,7 @@
 // Fetches one real photo per car from Wikimedia Commons, with licence and author.
 // Same method as github.com/trustcarinfo/carapi (MIT): Wikidata model entity -> its image (P18) -> Commons imageinfo.
 // Ids: c = fleet car, n = new-car model, t = commercial vehicle.
+// After fetching new photos, run scripts/blur-photos.mjs (plates and third-party signs, boxes in data/photo-blur.json).
 // Run: node scripts/fetch-car-photos.mjs   (writes public/cars/<id>.jpg and data/photos.json)
 import { mkdir, writeFile, readFile, copyFile } from "node:fs/promises";
 

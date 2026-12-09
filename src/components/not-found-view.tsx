@@ -2,14 +2,14 @@ import Link from "next/link";
 import { LogoMark } from "./logo";
 
 // Shown for unknown pages. The visitor's language is not known here, so it speaks both.
-export function NotFoundView() {
+export function NotFoundView({ bare = false }: { bare?: boolean }) {
   return (
     <>
-      <header className="on-dark border-b border-white/15 bg-brand-blue text-white">
+      {!bare && <header className="on-dark border-b border-white/15 bg-brand-blue text-white">
         <div className="mx-auto flex h-16 max-w-7xl items-center px-4">
           <LogoMark light className="h-7" />
         </div>
-      </header>
+      </header>}
       <main id="main" className="mx-auto flex w-full max-w-3xl flex-1 flex-col justify-center px-4 py-20">
         <p className="tnum text-6xl font-extrabold tracking-tight text-brand-blue">404</p>
         <h1 className="t-h1 mt-4 text-brand-ink">

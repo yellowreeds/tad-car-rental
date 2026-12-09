@@ -62,7 +62,7 @@ export function MobileMenu({ lang, labels }: { lang: Locale; labels: Labels }) {
   }, [open]);
   return (
     <div ref={box} className="md:hidden">
-      <button type="button" aria-expanded={open} aria-controls="mobile-nav" aria-label={labels.menu} onClick={() => setOpen(!open)} className="flex size-10 items-center justify-center rounded-md hover:bg-white/10">
+      <button type="button" aria-expanded={open} aria-controls="mobile-nav" aria-label={labels.menu} onClick={() => setOpen(!open)} className="flex size-11 items-center justify-center rounded-md hover:bg-white/10">
         {open ? <X className="size-6" aria-hidden /> : <Menu className="size-6" aria-hidden />}
       </button>
       {open && (

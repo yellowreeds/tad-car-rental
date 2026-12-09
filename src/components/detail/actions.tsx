@@ -4,7 +4,7 @@ import { useState } from "react";
 import { Heart, Share2 } from "lucide-react";
 import { SAVED, useList, writeList } from "@/lib/local-list";
 
-const btn = "inline-flex h-10 items-center gap-2 rounded-md border border-input px-3 text-sm font-semibold transition-colors hover:border-brand-blue hover:text-primary";
+const btn = "inline-flex h-11 items-center gap-2 rounded-md border border-input px-3 text-sm font-semibold transition-colors hover:border-brand-blue hover:text-primary";
 
 export function ShareSaveButtons({ id, title, labels }: { id: string; title: string; labels: { share: string; copied: string; save: string; saved: string } }) {
   const saved = useList(SAVED).includes(id);

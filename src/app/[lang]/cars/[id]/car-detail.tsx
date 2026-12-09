@@ -13,8 +13,6 @@ import { QuickMenu, TrackView } from "@/components/detail/quick-menu";
 import { SectionNav } from "@/components/detail/section-nav";
 import { BasicInfo, Care, Insurance, Inspection, Options, Section, SpecSheet } from "@/components/detail/sections";
 import { RecordSheet } from "@/components/record-sheet";
-import { SiteFooter } from "@/components/site-footer";
-import { SiteHeader } from "@/components/site-header";
 import { fill, getDictionary, type Locale } from "@/i18n/dictionaries";
 import { conditionSummary } from "@/lib/condition";
 import { getCars, getModels, getSimilarCars, getTerms } from "@/lib/data";
@@ -31,10 +29,9 @@ export async function CarDetail({ car, lang }: { car: Car; lang: Locale }) {
   const name = `${car.brand[lang]} ${car.model[lang]}`;
   return (
     <>
-      <SiteHeader lang={lang} dict={dict} />
       <QuoteProvider item={quotableCar(car)} title={`${name} ${car.trim[lang]} · ${car.plate}`} lang={lang} dict={dict} terms={terms}>
         <main id="main" className="mx-auto w-full max-w-7xl flex-1 px-4 pb-28 pt-6 lg:pb-20">
-          <Link href={`/${lang}/cars`} className="text-sm font-semibold text-muted-foreground hover:text-primary">‹ {d.back}</Link>
+          <Link href={`/${lang}/cars`} className="inline-flex min-h-11 items-center text-sm font-semibold text-muted-foreground hover:text-primary">‹ {d.back}</Link>
 
           <div className="mt-4 grid items-start gap-8 lg:grid-cols-[minmax(0,1fr)_22.5rem] xl:gap-10">
             <div className="min-w-0">
@@ -118,7 +115,6 @@ export async function CarDetail({ car, lang }: { car: Car; lang: Locale }) {
       </QuoteProvider>
       <QuickMenu lang={lang} cars={[...all, ...models].map((c) => ({ id: c.id, name: `${c.brand[lang]} ${c.model[lang]}` }))} labels={dict.quick} />
       <TrackView id={car.id} />
-      <SiteFooter lang={lang} dict={dict} />
     </>
   );
 }

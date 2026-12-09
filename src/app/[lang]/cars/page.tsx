@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { CarBrowser } from "@/components/car-browser";
@@ -7,11 +8,10 @@ import { CommercialCard } from "@/components/commercial-card";
 import { ModelCard } from "@/components/model-card";
 import { PromoBand } from "@/components/promo-band";
 import { RecordShowcase } from "@/components/record-showcase";
-import { SiteFooter } from "@/components/site-footer";
-import { SiteHeader } from "@/components/site-header";
 import { getDictionary, hasLocale, type Dictionary, type Locale } from "@/i18n/dictionaries";
 import { getBrands, getCar, getCars, getCommercials, getModels } from "@/lib/data";
 import { filtersSchema } from "@/lib/schema";
+import { alternates } from "@/lib/seo";
 
 async function Browse({ lang, dict, searchParams }: { lang: Locale; dict: Dictionary; searchParams: PageProps<"/[lang]/cars">["searchParams"] }) {
   const filters = filtersSchema.parse(await searchParams);
@@ -56,19 +56,22 @@ async function Browse({ lang, dict, searchParams }: { lang: Locale; dict: Dictio
   );
 }
 
+export async function generateMetadata({ params }: PageProps<"/[lang]/cars">): Promise<Metadata> {
+  const { lang } = await params;
+  return { alternates: alternates(lang, "/cars") };
+}
+
 export default async function CarsPage({ params, searchParams }: PageProps<"/[lang]/cars">) {
   const { lang } = await params;
   if (!hasLocale(lang)) notFound();
   const dict = getDictionary(lang);
   return (
     <>
-      <SiteHeader lang={lang} dict={dict} />
       <main id="main" className="flex-1">
         <Suspense fallback={<div className="mx-auto max-w-7xl px-4 py-8"><div className="h-96 animate-pulse rounded-lg bg-muted" /></div>}>
           <Browse lang={lang} dict={dict} searchParams={searchParams} />
         </Suspense>
       </main>
-      <SiteFooter lang={lang} dict={dict} />
     </>
   );
 }

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { hasLocale, locales } from "@/i18n/dictionaries";
+import { alternates } from "@/lib/seo";
 import { getCar, getCars, getCommercial, getCommercials, getModel, getModels } from "@/lib/data";
 import { CarDetail } from "./car-detail";
 import { CommercialDetail } from "./commercial-detail";
@@ -18,7 +19,7 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps<"/[lang]/cars/[id]">): Promise<Metadata> {
   const { lang, id } = await params;
   const item = hasLocale(lang) && ((await getCar(id)) ?? (await getModel(id)) ?? (await getCommercial(id)));
-  return item ? { title: `${item.brand[lang]} ${item.model[lang]} · TAD` } : {};
+  return item ? { title: `${item.brand[lang]} ${item.model[lang]} · TAD`, alternates: alternates(lang, `/cars/${id}`) } : {};
 }
 
 // One route for every category: the id says which kind of page to build (c = fleet car, n = new-car model, t = commercial vehicle).
