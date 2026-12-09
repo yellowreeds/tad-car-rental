@@ -2,24 +2,25 @@ import { notFound } from "next/navigation";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { getDictionary, hasLocale } from "@/i18n/dictionaries";
-import { getCars } from "@/lib/data";
+import { getCars, getCommercials } from "@/lib/data";
 
 export default async function AdminPage({ params }: PageProps<"/[lang]/admin">) {
   const { lang } = await params;
   if (!hasLocale(lang)) notFound();
   const dict = getDictionary(lang);
-  const cars = await getCars();
+  // Everything TAD runs on the road: fleet cars and commercial vehicles (new-car models are not physical yet).
+  const cars = [...(await getCars()), ...(await getCommercials())];
   const count = (s: keyof typeof dict.status) => cars.filter((c) => c.status === s).length;
   const stats = [
     [dict.admin.total, cars.length],
-    ...(["available", "rented", "maintenance"] as const).map((s) => [dict.status[s], count(s)] as const),
+    ...(["available", "rented", "maintenance", "sold"] as const).map((s) => [dict.status[s], count(s)] as const),
   ];
   return (
     <>
       <SiteHeader lang={lang} dict={dict} />
       <main id="main" className="mx-auto w-full max-w-7xl flex-1 px-4 py-10">
         <h1 className="text-2xl font-extrabold tracking-tight text-brand-ink sm:text-3xl">{dict.admin.title}</h1>
-        <dl className="mt-6 grid gap-4 sm:grid-cols-4">
+        <dl className="mt-6 grid gap-4 sm:grid-cols-3 lg:grid-cols-5">
           {stats.map(([label, value]) => (
             <div key={label} className="rounded-lg border border-border bg-card p-5">
               <dt className="text-sm font-medium text-muted-foreground">{label}</dt>

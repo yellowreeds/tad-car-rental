@@ -66,6 +66,11 @@ export async function getSimilarModels(model: NewModel, limit = 4) {
   const score = (m: NewModel) => (m.bodyType === model.bodyType ? 2 : 0) + (m.fuel === model.fuel ? 1 : 0) + (m.brand.en === model.brand.en ? 1 : 0);
   return allModels.filter((m) => m.id !== model.id).sort((a, b) => score(b) - score(a)).slice(0, limit);
 }
+// Other commercial vehicles, closest first: same type, same brand.
+export async function getSimilarCommercials(v: CommercialVehicle, limit = 4) {
+  const score = (x: CommercialVehicle) => (x.vehicleType === v.vehicleType ? 2 : 0) + (x.brand.en === v.brand.en ? 1 : 0);
+  return allCommercial.filter((x) => x.id !== v.id).sort((a, b) => score(b) - score(a)).slice(0, limit);
+}
 export async function getCommercial(id: string) {
   return allCommercial.find((v) => v.id === id);
 }

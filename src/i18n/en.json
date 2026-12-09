@@ -221,7 +221,8 @@
     "notice": {
       "rented": "This car is currently rented.",
       "maintenance": "This car is in maintenance.",
-      "similar": "See similar cars"
+      "similar": "See similar cars",
+      "sold": "This vehicle has been sold."
     },
     "specSheet": {
       "title": "Specification sheet",
@@ -257,6 +258,16 @@
       "note": "A quote for a new car that has not been delivered yet, so there is no inspection or insurance history.",
       "deliveryNote": "Delivery time depends on the maker.",
       "similar": "Other new cars"
+    },
+    "commercial": {
+      "type": "Type",
+      "tonnage": "Capacity",
+      "tonnageValue": "{t} t",
+      "cargoBox": "Cargo body",
+      "axles": "Axles",
+      "axlesValue": "{n}",
+      "similar": "Other commercial vehicles",
+      "back": "Commercial"
     }
   },
   "promo": {

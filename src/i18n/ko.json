@@ -221,7 +221,8 @@
     "notice": {
       "rented": "현재 대여중인 차량입니다.",
       "maintenance": "현재 정비중인 차량입니다.",
-      "similar": "유사차량 보기"
+      "similar": "유사차량 보기",
+      "sold": "이미 판매된 차량입니다."
     },
     "specSheet": {
       "title": "사양정보",
@@ -257,6 +258,16 @@
       "note": "출고 전인 신차 견적입니다. 개별 차량의 성능점검·보험 이력은 없습니다.",
       "deliveryNote": "출고 시기는 제조사 상황에 따라 달라질 수 있습니다.",
       "similar": "다른 신차"
+    },
+    "commercial": {
+      "type": "차종",
+      "tonnage": "적재량",
+      "tonnageValue": "{t}톤",
+      "cargoBox": "적재함",
+      "axles": "축 수",
+      "axlesValue": "{n}축",
+      "similar": "다른 상용차",
+      "back": "상용차"
     }
   },
   "promo": {
