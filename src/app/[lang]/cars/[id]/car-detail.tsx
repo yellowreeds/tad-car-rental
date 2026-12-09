@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { ViewTransition } from "react";
 import Link from "next/link";
 import { CarArt } from "@/components/car-art";
 import { CarCard, statusStyle } from "@/components/car-card";
@@ -17,6 +18,7 @@ import { SiteHeader } from "@/components/site-header";
 import { fill, getDictionary, type Locale } from "@/i18n/dictionaries";
 import { conditionSummary } from "@/lib/condition";
 import { getCars, getModels, getSimilarCars, getTerms } from "@/lib/data";
+import { currency } from "@/lib/money";
 import { quotableCar } from "@/lib/quote";
 import type { Car } from "@/lib/schema";
 
@@ -41,14 +43,15 @@ export async function CarDetail({ car, lang }: { car: Car; lang: Locale }) {
                   <div className="min-w-0">
                     <span className={`rounded px-2.5 py-1 text-xs font-bold ${statusStyle[car.status]}`}>{dict.status[car.status]}</span>
                     <p className="mt-3 text-sm font-medium text-muted-foreground">{car.brand[lang]} · {car.year}</p>
-                    <h1 className="mt-1 text-2xl font-extrabold leading-tight tracking-tight text-brand-ink sm:text-3xl">{car.model[lang]}</h1>
+                    <h1 className="t-h1 mt-1 text-brand-ink">{car.model[lang]}</h1>
                     <p className="text-muted-foreground">{car.trim[lang]}</p>
                   </div>
                   <p className="tnum text-right">
                     <span className="block text-xs text-muted-foreground">{d.listedFee}</span>
                     <span className="text-sm font-semibold">{dict.card.perMonth} </span>
+                    <span className="text-sm font-semibold">{currency(lang).before}</span>
                     <span className="text-3xl font-extrabold tracking-tight text-primary">{n(car.monthlyFeeKrw)}</span>
-                    <span className="text-sm font-semibold"> {dict.card.won}</span>
+                    <span className="text-sm font-semibold">{currency(lang).after}</span>
                   </p>
                 </div>
                 <div className="mt-4 flex flex-wrap items-center gap-2 text-xs font-semibold">
@@ -69,6 +72,7 @@ export async function CarDetail({ car, lang }: { car: Car; lang: Locale }) {
               </header>
 
               <figure className="mt-6">
+                <ViewTransition name={`v-${car.id}`} share="morph" default="none">
                 <div className="relative aspect-[16/10] overflow-hidden rounded-lg border border-border bg-muted">
                   {car.photo ? (
                     <Image src={car.photo.file} alt={name} fill priority sizes="(min-width:1024px) 60vw, 100vw" className="object-cover" />
@@ -76,6 +80,7 @@ export async function CarDetail({ car, lang }: { car: Car; lang: Locale }) {
                     <CarArt car={car} className="absolute inset-0 m-auto w-4/5" />
                   )}
                 </div>
+              </ViewTransition>
                 {car.photo && (
                   <figcaption className="mt-2 text-xs leading-relaxed text-muted-foreground">
                     {dict.photo.note} {dict.photo.credit}: {car.photo.attribution}.{" "}
@@ -103,7 +108,7 @@ export async function CarDetail({ car, lang }: { car: Car; lang: Locale }) {
           <div className="mt-6">
             <Section id="similar" title={d.similar.title}>
               <ul className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
-                {similar.map((c) => <CarCard key={c.id} car={c} lang={lang} dict={dict} />)}
+                {similar.map((c, i) => <CarCard key={c.id} car={c} lang={lang} dict={dict} index={i} />)}
               </ul>
             </Section>
           </div>

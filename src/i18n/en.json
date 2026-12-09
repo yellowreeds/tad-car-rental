@@ -64,12 +64,11 @@
     "sold": "Sold"
   },
   "card": {
-    "perMonth": "month",
+    "perMonth": "Monthly",
     "km": "{km} km",
     "noAccident": "No accidents",
     "accident": "{n} accident record",
     "panel": "{n} panel repair or replacement",
-    "won": "KRW",
     "photoNote": "Model photo",
     "from": "from",
     "delivery": "Delivery in about {n} weeks",

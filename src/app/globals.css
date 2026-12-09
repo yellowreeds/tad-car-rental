@@ -5,6 +5,27 @@
 
 @custom-variant dark (&:is(.dark *));
 
+/* Type scale: one role per size. 12px is the floor; body is 16px at 1.7 for Hangul. Large sizes scale with the screen. */
+@theme {
+  --text-xs: 0.75rem;
+  --text-xs--line-height: 1.5;
+  --text-sm: 0.875rem;
+  --text-sm--line-height: 1.6;
+  --text-base: 1rem;
+  --text-base--line-height: 1.7;
+  --text-lg: 1.125rem;
+  --text-lg--line-height: 1.6;
+  --text-xl: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+  --text-xl--line-height: 1.35;
+  --text-2xl: clamp(1.5rem, 1.2rem + 1.1vw, 2rem);
+  --text-2xl--line-height: 1.25;
+  --text-3xl: clamp(1.875rem, 1.4rem + 1.8vw, 2.75rem);
+  --text-3xl--line-height: 1.15;
+  --text-4xl: clamp(2.25rem, 1.5rem + 3.2vw, 3.75rem);
+  --text-4xl--line-height: 1.08;
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -148,7 +169,16 @@
 .on-dark :focus-visible { outline-color: #fff; }
 html { scrollbar-color: var(--brand-blue) #fff; }
 html:lang(ko) { word-break: keep-all; }
-body { letter-spacing: -0.01em; }
+body { letter-spacing: -0.01em; font-size: var(--text-base); line-height: var(--text-base--line-height); }
+h1, h2, h3, h4 { text-wrap: balance; }
+p { text-wrap: pretty; }
+
+/* Heading and display roles. Use these instead of one-off sizes; weight and tracking tighten as size grows. */
+@utility t-display { font-size: var(--text-4xl); line-height: var(--text-4xl--line-height); font-weight: 800; letter-spacing: -0.04em; text-wrap: balance; }
+@utility t-h1 { font-size: var(--text-3xl); line-height: var(--text-3xl--line-height); font-weight: 800; letter-spacing: -0.035em; text-wrap: balance; }
+@utility t-h2 { font-size: var(--text-2xl); line-height: var(--text-2xl--line-height); font-weight: 800; letter-spacing: -0.03em; text-wrap: balance; }
+@utility t-h3 { font-size: var(--text-xl); line-height: var(--text-xl--line-height); font-weight: 700; letter-spacing: -0.025em; text-wrap: balance; }
+@utility t-card { font-size: var(--text-lg); line-height: 1.4; font-weight: 700; letter-spacing: -0.02em; }
 .tnum { font-variant-numeric: tabular-nums; }
 
 /* One action style: a flat, slightly rounded button. */
@@ -162,14 +192,53 @@ body { letter-spacing: -0.01em; }
 .results { transition: opacity .2s ease; }
 form[data-pending] .results { opacity: .45; }
 
+/* ---- Motion ----
+   Content is always visible by default; every animation below is an enhancement that needs motion allowed.
+   Entrances ease out (fast start, soft landing); small feedback is 150ms, a panel is 250 to 300ms, one authored entrance is ~900ms. */
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+@keyframes ribbon-wipe { from { clip-path: polygon(100% 0, 100% 0, 100% 100%, 100% 100%); } to { clip-path: polygon(18% 0, 100% 0, 100% 100%, 0 100%); } }
+@keyframes photo-wipe { from { clip-path: polygon(100% 0, 100% 0, 100% 100%, 100% 100%); opacity: .4; } to { clip-path: polygon(22% 0, 100% 0, 100% 100%, 4% 100%); opacity: 1; } }
+@keyframes header-lift { to { box-shadow: 0 10px 30px -14px rgb(10 14 60 / .6); } }
+
+.hero-ribbon { clip-path: polygon(18% 0, 100% 0, 100% 100%, 0 100%); }
+.hero-photo { clip-path: polygon(22% 0, 100% 0, 100% 100%, 4% 100%); }
+
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
+  /* On load, and again whenever a list re-renders: --i staggers siblings, capped so a long list never waits. */
+  .rise { animation: rise .7s var(--ease-out-expo) both; animation-delay: calc(min(var(--i, 0), 8) * 70ms); }
+  /* The one authored moment: the brand ribbon cuts in, then the photo opens behind it. */
+  .hero-ribbon { animation: ribbon-wipe .9s var(--ease-out-expo) .15s both; }
+  .hero-photo { animation: photo-wipe 1.1s var(--ease-out-expo) .3s both; }
+  /* Scroll-driven where the browser can, so no script and nothing hidden when it can't. */
+  @supports (animation-timeline: view()) {
+    .reveal { animation: rise linear both; animation-timeline: view(); animation-range: entry 0% entry 45%; }
+  }
+  @supports (animation-timeline: scroll()) {
+    .site-header { animation: header-lift linear both; animation-timeline: scroll(root); animation-range: 0 96px; }
+  }
+  .btn { transition: background-color .15s, transform .2s var(--ease-out-expo); }
+  /* Dialogs fade and settle instead of snapping open. */
+  dialog.printable { opacity: 0; transform: translateY(14px) scale(.985); transition: opacity .25s var(--ease-out-expo), transform .25s var(--ease-out-expo), overlay .25s allow-discrete, display .25s allow-discrete; }
+  dialog.printable[open] { opacity: 1; transform: none; }
+  dialog.printable::backdrop { background: rgb(10 14 60 / 0); transition: background-color .25s, overlay .25s allow-discrete, display .25s allow-discrete; }
+  dialog.printable[open]::backdrop { background: rgb(10 14 60 / .55); }
+  @starting-style {
+    dialog.printable[open] { opacity: 0; transform: translateY(14px) scale(.985); }
+    dialog.printable[open]::backdrop { background: rgb(10 14 60 / 0); }
+  }
+  /* Page changes crossfade; a car's photo morphs from the list card into the detail page. */
+  ::view-transition-old(root) { animation: .18s ease-in both fade-out; }
+  ::view-transition-new(root) { animation: .32s var(--ease-out-expo) both fade-in; }
+  ::view-transition-group(.morph) { animation-duration: .45s; animation-timing-function: var(--ease-out-expo); }
 }
+@keyframes fade-in { from { opacity: 0; } }
+@keyframes fade-out { to { opacity: 0; } }
 
 /* Quote sheet and inspection record print on their own. */
 @media print {
   body * { visibility: hidden; }
-  dialog.printable[open], dialog.printable[open] * { visibility: visible; }
+  dialog.printable[open], dialog.printable[open] * { visibility: visible; opacity: 1; transform: none; }
   dialog.printable[open] { position: absolute; inset: 0; margin: 0; width: 100%; max-width: none; max-height: none; }
   .no-print { display: none !important; }
 }

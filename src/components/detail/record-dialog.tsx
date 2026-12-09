@@ -19,7 +19,7 @@ export function RecordDialog({ labels, children }: { labels: { open: string; tit
       >
         <div className="p-6 sm:p-8">
           <div className="flex items-start justify-between gap-4">
-            <h2 id="record-title" className="text-xl font-extrabold tracking-tight sm:text-2xl">{labels.title}</h2>
+            <h2 id="record-title" className="t-h3">{labels.title}</h2>
             <div className="no-print flex shrink-0 gap-2">
               <button type="button" onClick={() => window.print()} className="h-10 rounded-md border border-input px-3 text-sm font-semibold hover:border-brand-blue">{labels.print}</button>
               <button type="button" onClick={() => ref.current?.close()} className="h-10 rounded-md px-3 text-sm font-semibold text-muted-foreground hover:text-primary">{labels.close}</button>

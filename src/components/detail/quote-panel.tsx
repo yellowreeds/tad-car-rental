@@ -1,11 +1,12 @@
 "use client";
 
 import { fill } from "@/i18n/dictionaries";
+import { won } from "@/lib/money";
+import { AnimatedNumber } from "../animated-number";
 import { productOptions, quote, termOptions } from "@/lib/quote";
 import { ChoiceGroup } from "./choice-group";
 import { useQuote } from "./quote-context";
 
-const won = (v: number, lang: string) => `₩${v.toLocaleString(lang)}`;
 
 // Amazoncar's sticky right-hand panel: rent/lease, the fee for every period, and "check quote".
 export function QuotePanel() {
@@ -30,7 +31,7 @@ export function QuotePanel() {
                     <input type="radio" name="panel-term" checked={input.termMonths === t} onChange={() => set({ termMonths: t })} className="peer sr-only" />
                     <span className="tnum flex items-center justify-between rounded-md border border-input px-4 py-3 transition-colors hover:border-brand-blue peer-checked:border-brand-blue peer-checked:bg-secondary peer-checked:font-bold peer-checked:[&>span:last-child]:text-primary peer-focus-visible:outline-3 peer-focus-visible:outline-brand-sky">
                       <span>{fill(q.months, { n: t })}</span>
-                      <span>{won(quote(item, { ...input, termMonths: t }).monthlyKrw, lang)}</span>
+                      <AnimatedNumber value={quote(item, { ...input, termMonths: t }).monthlyKrw} format={(v) => won(v, lang)} />
                     </span>
                   </label>
                 </li>
@@ -58,7 +59,7 @@ export function MobileQuoteBar() {
   return (
     <div className="fixed inset-x-0 bottom-0 z-30 border-t border-border bg-card px-4 py-3 lg:hidden">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4">
-        <p className="tnum text-lg font-extrabold text-primary">{dict.card.perMonth} {result.monthlyKrw.toLocaleString(lang)}{dict.card.won}</p>
+        <p className="tnum text-lg font-extrabold text-primary">{dict.card.perMonth} <AnimatedNumber value={result.monthlyKrw} format={(v) => won(v, lang)} /></p>
         <button type="button" onClick={() => setOpen(true)} className="btn !h-11">{dict.quote.check}</button>
       </div>
     </div>

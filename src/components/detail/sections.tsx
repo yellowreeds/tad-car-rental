@@ -1,5 +1,6 @@
 import { Camera, CarFront, CreditCard, Flame, Gauge, MonitorUp, Navigation, Radar, Repeat, Sun, Waves, Wind, type LucideIcon } from "lucide-react";
 import { fill, type Dictionary, type Locale } from "@/i18n/dictionaries";
+import { won } from "@/lib/money";
 import { optionIds, panelIds, type Car } from "@/lib/schema";
 import { HintToggle } from "./hint-toggle";
 import { InspectionRecord } from "./inspection-record";
@@ -10,7 +11,7 @@ export function Section({ id, title, hint, children }: { id: string; title: stri
   return (
     <section id={id} aria-labelledby={`${id}-h`} className="scroll-mt-36 border-t border-border py-10 first:border-0 first:pt-0">
       <div className="mb-5 flex flex-wrap items-center gap-2">
-        <h2 id={`${id}-h`} className="text-xl font-extrabold tracking-tight text-brand-ink">{title}</h2>
+        <h2 id={`${id}-h`} className="t-h3 text-brand-ink">{title}</h2>
         {hint && <HintToggle label={hint.label} text={hint.text} />}
       </div>
       {children}
@@ -37,7 +38,7 @@ export function BasicInfo({ car, lang, dict }: P) {
     [d.labels.color, car.color[lang]],
     [d.labels.interiorColor, car.spec.interiorColor[lang]],
     [d.labels.location, car.location.region[lang]],
-    [d.labels.priceNew, `₩${n(car.priceNewKrw)}`],
+    [d.labels.priceNew, won(car.priceNewKrw, lang)],
   ];
   return (
     <Section id="basic" title={d.specs}>
@@ -92,7 +93,7 @@ export function Packages({ packages, lang, dict }: { packages: Car["packages"]; 
       <h3 className="mb-2 font-bold text-brand-ink">{fill(dict.detail.packagesTitle, { amount: packages.reduce((t, p) => t + p.priceKrw, 0).toLocaleString(lang) })}</h3>
       <ul className="divide-y divide-border rounded-md border border-border">
         {packages.map((p) => (
-          <li key={p.en} className="flex justify-between gap-4 px-4 py-3 text-sm"><span>{p[lang]}</span><span className="tnum font-semibold">₩{p.priceKrw.toLocaleString(lang)}</span></li>
+          <li key={p.en} className="flex justify-between gap-4 px-4 py-3 text-sm"><span>{p[lang]}</span><span className="tnum font-semibold">{won(p.priceKrw, lang)}</span></li>
         ))}
       </ul>
     </div>

@@ -20,10 +20,10 @@ async function Browse({ lang, dict, searchParams }: { lang: Locale; dict: Dictio
   const title = [dict.category[category], filters.origin && dict.origin[filters.origin]].filter(Boolean).join(" · ");
   const cards =
     category === "new"
-      ? (await getModels(filters)).map((m, i) => <ModelCard key={m.id} model={m} lang={lang} dict={dict} priority={i < 3} />)
+      ? (await getModels(filters)).map((m, i) => <ModelCard key={m.id} model={m} lang={lang} dict={dict} priority={i < 3} index={i} />)
       : category === "commercial"
-        ? (await getCommercials(filters)).map((v, i) => <CommercialCard key={v.id} vehicle={v} lang={lang} dict={dict} priority={i < 3} />)
-        : (await getCars(filters)).map((c, i) => <CarCard key={c.id} car={c} lang={lang} dict={dict} priority={i < 3} />);
+        ? (await getCommercials(filters)).map((v, i) => <CommercialCard key={v.id} vehicle={v} lang={lang} dict={dict} priority={i < 3} index={i} />)
+        : (await getCars(filters)).map((c, i) => <CarCard key={c.id} car={c} lang={lang} dict={dict} priority={i < 3} index={i} />);
   // The history banner and record sample are about used cars, so only that category shows them.
   const sample = category === "used" ? await getCar("c001") : undefined;
   return (
@@ -35,7 +35,7 @@ async function Browse({ lang, dict, searchParams }: { lang: Locale; dict: Dictio
       )}
       <div className="mx-auto max-w-7xl px-4 pb-16 pt-8">
         <CategoryTabs lang={lang} dict={dict} current={category} />
-        <h1 id="cars" className="mb-5 scroll-mt-24 text-2xl font-extrabold tracking-tight text-brand-ink sm:text-3xl">{title}</h1>
+        <h1 id="cars" className="mb-5 scroll-mt-24 t-h2 text-brand-ink">{title}</h1>
         <CarBrowser lang={lang} dict={dict} category={category} values={filters} brands={brands} count={cards.length}>
           <section aria-label={title} className="results">
             {cards.length ? (

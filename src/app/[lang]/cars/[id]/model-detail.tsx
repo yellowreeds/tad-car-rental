@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { ViewTransition } from "react";
 import Link from "next/link";
 import { ModelCard } from "@/components/model-card";
 import { ShareSaveButtons } from "@/components/detail/actions";
@@ -36,7 +37,7 @@ export async function ModelDetail({ model, lang }: { model: NewModel; lang: Loca
                   <div className="min-w-0">
                     <span className="rounded bg-brand-blue px-2.5 py-1 text-xs font-bold text-white">{fill(dict.card.delivery, { n: model.deliveryWeeks })}</span>
                     <p className="mt-3 text-sm font-medium text-muted-foreground">{model.brand[lang]} · {model.year}</p>
-                    <h1 className="mt-1 text-2xl font-extrabold leading-tight tracking-tight text-brand-ink sm:text-3xl">{model.model[lang]}</h1>
+                    <h1 className="t-h1 mt-1 text-brand-ink">{model.model[lang]}</h1>
                     <TrimSelect trims={model.trims} lang={lang} label={d.model.trim} />
                   </div>
                   <TrimFee lang={lang} dict={dict} />
@@ -46,9 +47,11 @@ export async function ModelDetail({ model, lang }: { model: NewModel; lang: Loca
               </header>
 
               <figure className="mt-6">
+                <ViewTransition name={`v-${model.id}`} share="morph" default="none">
                 <div className="relative aspect-[16/10] overflow-hidden rounded-lg border border-border bg-muted">
                   {model.photo && <Image src={model.photo.file} alt={name} fill priority sizes="(min-width:1024px) 60vw, 100vw" className="object-cover" />}
                 </div>
+              </ViewTransition>
                 {model.photo && (
                   <figcaption className="mt-2 text-xs leading-relaxed text-muted-foreground">
                     {dict.photo.note} {dict.photo.credit}: {model.photo.attribution}.{" "}
@@ -71,7 +74,7 @@ export async function ModelDetail({ model, lang }: { model: NewModel; lang: Loca
           <div className="mt-6">
             <Section id="similar" title={d.model.similar}>
               <ul className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
-                {similar.map((m) => <ModelCard key={m.id} model={m} lang={lang} dict={dict} />)}
+                {similar.map((m, i) => <ModelCard key={m.id} model={m} lang={lang} dict={dict} index={i} />)}
               </ul>
             </Section>
           </div>

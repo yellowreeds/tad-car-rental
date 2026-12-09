@@ -23,10 +23,10 @@ export default async function Landing({ params }: PageProps<"/[lang]">) {
         {/* Hero: the card's blue half, with a real car cut by the magenta ribbon. */}
         <section className="on-dark relative overflow-hidden bg-brand-blue text-white">
           <div className="mx-auto flex max-w-7xl items-center px-4 py-12 md:min-h-[34rem] md:pb-28 md:pt-14">
-            <div className="relative z-10 max-w-xl">
-              <h1 className="text-4xl font-extrabold leading-[1.15] tracking-tight [text-wrap:balance] sm:text-5xl lg:text-[3.5rem]">{l.title}</h1>
-              <p className="mt-5 max-w-lg text-lg leading-relaxed text-white/85">{l.subtitle}</p>
-              <div className="mt-8 flex flex-wrap gap-3">
+            <div className="relative z-10 max-w-2xl">
+              <h1 className="t-display rise">{l.title}</h1>
+              <p className="rise mt-6 max-w-xl text-lg leading-relaxed text-white/85" style={{ "--i": 1 } as React.CSSProperties}>{l.subtitle}</p>
+              <div className="rise mt-8 flex flex-wrap gap-3" style={{ "--i": 2 } as React.CSSProperties}>
                 <Link href={carsHref} className="btn !h-12 !px-7">{l.browse}</Link>
                 <a href="tel:15226373" className="btn btn-ghost !h-12 !px-7 tnum">{l.call}</a>
               </div>
@@ -34,8 +34,8 @@ export default async function Landing({ params }: PageProps<"/[lang]">) {
           </div>
           {hero?.photo && (
             <>
-              <div aria-hidden className="absolute inset-y-0 right-0 hidden w-[52%] bg-brand-magenta [clip-path:polygon(18%_0,100%_0,100%_100%,0_100%)] md:block" />
-              <div className="absolute inset-y-0 right-0 hidden w-[52%] [clip-path:polygon(22%_0,100%_0,100%_100%,4%_100%)] md:block">
+              <div aria-hidden className="hero-ribbon absolute inset-y-0 right-0 hidden w-[52%] bg-brand-magenta md:block" />
+              <div className="hero-photo absolute inset-y-0 right-0 hidden w-[52%] md:block">
                 <Image src={hero.photo.file} alt={`${hero.brand[lang]} ${hero.model[lang]}`} fill priority sizes="52vw" className="object-cover object-[55%_50%]" />
               </div>
               <div className="relative aspect-[16/10] border-t-8 border-brand-magenta md:hidden">
@@ -45,12 +45,12 @@ export default async function Landing({ params }: PageProps<"/[lang]">) {
           )}
         </section>
 
-        <div className="relative z-20 mx-auto -mt-6 max-w-7xl px-4 md:-mt-20">
+        <div className="rise relative z-20 mx-auto -mt-6 max-w-7xl px-4 md:-mt-20" style={{ "--i": 3 } as React.CSSProperties}>
           <BrandPicker lang={lang} dict={dict} rows={pickerRows(cars, models, commercial)} />
         </div>
 
-        <section className="mx-auto grid max-w-7xl gap-10 px-4 py-20 lg:grid-cols-[5fr_7fr] lg:gap-16">
-          <h2 className="text-2xl font-extrabold leading-snug tracking-tight text-brand-ink [text-wrap:balance] sm:text-3xl">{l.aboutTitle}</h2>
+        <section className="reveal mx-auto grid max-w-7xl gap-10 px-4 py-20 lg:grid-cols-[5fr_7fr] lg:gap-16">
+          <h2 className="t-h2 text-brand-ink">{l.aboutTitle}</h2>
           <dl className="divide-y divide-border border-y border-border">
             {l.facts.map((f) => (
               <div key={f.t} className="grid gap-1 py-5 sm:grid-cols-[13rem_1fr] sm:gap-6">
@@ -63,10 +63,10 @@ export default async function Landing({ params }: PageProps<"/[lang]">) {
 
         {sample && <RecordShowcase car={sample} lang={lang} dict={dict} cta={{ href: carsHref, label: l.browse }} />}
 
-        <section className="border-t border-border">
+        <section className="reveal border-t border-border">
           <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-6 px-4 py-16 sm:flex-row sm:items-center">
             <div>
-              <h2 className="text-2xl font-extrabold tracking-tight text-brand-ink sm:text-3xl">{l.ctaTitle}</h2>
+              <h2 className="t-h2 text-brand-ink">{l.ctaTitle}</h2>
               <p className="mt-2 max-w-xl text-brand-ink/80">{l.ctaBody}</p>
             </div>
             <Link href={carsHref} className="btn !h-12 shrink-0 !px-8">{l.browse}</Link>

@@ -3,7 +3,9 @@
 import { createContext, useContext, useMemo, useState, type ReactNode } from "react";
 import type { Dictionary, Locale } from "@/i18n/dictionaries";
 import { fill } from "@/i18n/dictionaries";
+import { currency } from "@/lib/money";
 import type { NewModel, Terms } from "@/lib/schema";
+import { AnimatedNumber } from "../animated-number";
 import { QuoteProvider } from "./quote-context";
 
 const TrimCtx = createContext<{ trim: NewModel["trims"][number]; setId: (id: string) => void } | null>(null);
@@ -47,8 +49,9 @@ export function TrimFee({ lang, dict }: { lang: Locale; dict: Dictionary }) {
     <p className="tnum text-right">
       <span className="block text-xs text-muted-foreground">{fill(dict.detail.model.listedFee, { trim: trim.name[lang] })}</span>
       <span className="text-sm font-semibold">{dict.card.perMonth} </span>
-      <span className="text-3xl font-extrabold tracking-tight text-primary">{trim.monthlyFeeKrw.toLocaleString(lang)}</span>
-      <span className="text-sm font-semibold"> {dict.card.won}</span>
+      <span className="text-sm font-semibold">{currency(lang).before}</span>
+      <span className="text-3xl font-extrabold tracking-tight text-primary"><AnimatedNumber value={trim.monthlyFeeKrw} format={(v) => v.toLocaleString(lang)} /></span>
+      <span className="text-sm font-semibold">{currency(lang).after}</span>
     </p>
   );
 }

@@ -23,7 +23,7 @@ export default async function AdminPage({ params }: PageProps<"/[lang]/admin">) 
     <>
       <SiteHeader lang={lang} dict={dict} />
       <main id="main" className="mx-auto w-full max-w-7xl flex-1 px-4 py-10">
-        <h1 className="text-2xl font-extrabold tracking-tight text-brand-ink sm:text-3xl">{dict.admin.title}</h1>
+        <h1 className="t-h1 text-brand-ink">{dict.admin.title}</h1>
         <dl className="mt-6 grid gap-4 sm:grid-cols-3 lg:grid-cols-5">
           {stats.map(([label, value]) => (
             <div key={label} className="rounded-lg border border-border bg-card p-5">

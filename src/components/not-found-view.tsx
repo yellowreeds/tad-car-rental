@@ -12,7 +12,7 @@ export function NotFoundView() {
       </header>
       <main id="main" className="mx-auto flex w-full max-w-3xl flex-1 flex-col justify-center px-4 py-20">
         <p className="tnum text-6xl font-extrabold tracking-tight text-brand-blue">404</p>
-        <h1 className="mt-4 text-3xl font-extrabold leading-snug tracking-tight text-brand-ink [text-wrap:balance] sm:text-4xl">
+        <h1 className="t-h1 mt-4 text-brand-ink">
           페이지를 찾을 수 없습니다
         </h1>
         <p className="mt-2 text-lg text-brand-ink/80">Page not found</p>

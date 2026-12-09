@@ -33,12 +33,12 @@ const desktop = "hover:underline underline-offset-8 decoration-2";
 const desktopActive = "underline";
 
 export function StaticNav({ lang, labels }: { lang: Locale; labels: Labels }) {
-  return <nav className="ml-2 hidden gap-6 text-[15px] font-semibold md:flex">{links(lang, labels, undefined, desktop, desktopActive)}</nav>;
+  return <nav className="ml-2 hidden gap-6 text-base font-semibold md:flex">{links(lang, labels, undefined, desktop, desktopActive)}</nav>;
 }
 
 export function HeaderNav({ lang, labels }: { lang: Locale; labels: Labels }) {
   const active = useActiveCategory(lang);
-  return <nav className="ml-2 hidden gap-6 text-[15px] font-semibold md:flex">{links(lang, labels, active, desktop, desktopActive)}</nav>;
+  return <nav className="ml-2 hidden gap-6 text-base font-semibold md:flex">{links(lang, labels, active, desktop, desktopActive)}</nav>;
 }
 
 // Phones: a menu button that opens the same links under the header. Closes on navigation, Escape or an outside tap.
@@ -66,7 +66,7 @@ export function MobileMenu({ lang, labels }: { lang: Locale; labels: Labels }) {
         {open ? <X className="size-6" aria-hidden /> : <Menu className="size-6" aria-hidden />}
       </button>
       {open && (
-        <nav id="mobile-nav" className="absolute inset-x-0 top-full border-b border-white/15 bg-brand-deep px-4 pb-3 pt-1 shadow-lg">
+        <nav id="mobile-nav" className="animate-in fade-in slide-in-from-top-2 absolute inset-x-0 top-full duration-200 border-b border-white/15 bg-brand-deep px-4 pb-3 pt-1 shadow-lg">
           <div className="mx-auto flex max-w-7xl flex-col">
             {links(lang, labels, active, "flex h-12 items-center border-b border-white/10 text-base font-semibold last:border-0", "text-white underline decoration-2 underline-offset-8")}
           </div>

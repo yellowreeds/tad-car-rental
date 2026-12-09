@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import { fill } from "@/i18n/dictionaries";
+import { won as formatWon } from "@/lib/money";
 import { useQuote } from "./quote-context";
 
 // "Check quote": the full price breakdown for the chosen conditions, printable as a quote sheet.
@@ -15,7 +16,7 @@ export function QuoteDialog() {
     if (!open && d.open) d.close();
   }, [open]);
   const q = dict.quote;
-  const won = (v: number) => `₩${v.toLocaleString(lang)}`;
+  const won = (v: number) => formatWon(v, lang);
   const rows: [string, string][] = [
     [q.summary.price, won(item.priceNewKrw)],
     [q.summary.product, q.product[input.product]],
@@ -35,7 +36,7 @@ export function QuoteDialog() {
       className="printable m-auto w-[min(34rem,calc(100vw-2rem))] rounded-lg border-0 bg-card p-0 text-brand-ink backdrop:bg-black/50"
     >
       <div className="p-6">
-        <h2 id="quote-title" className="text-xl font-extrabold tracking-tight">{q.title}</h2>
+        <h2 id="quote-title" className="t-h3">{q.title}</h2>
         <p className="mt-1 text-sm text-muted-foreground">{q.summary.car}: {title}</p>
         <dl className="tnum mt-5 divide-y divide-border border-y border-border">
           {rows.map(([k, v]) => (

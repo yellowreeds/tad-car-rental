@@ -33,8 +33,8 @@ export function QuickMenu({ lang, cars, labels }: { lang: Locale; cars: Item[]; 
   const tab = (key: "recent" | "saved", Icon: typeof Clock, label: string, n: number) => (
     <button type="button" aria-expanded={open === key} aria-label={label} onClick={() => setOpen(open === key ? null : key)} className="relative flex size-12 flex-col items-center justify-center rounded-md text-brand-ink hover:bg-secondary">
       <Icon className="size-5" aria-hidden />
-      <span className="mt-0.5 text-[10px] font-semibold">{label}</span>
-      {n > 0 && <span className="tnum absolute right-0 top-0 min-w-4 rounded-full bg-brand-magenta px-1 text-center text-[10px] font-bold text-white">{n}</span>}
+      <span className="mt-0.5 text-xs font-semibold">{label}</span>
+      {n > 0 && <span className="tnum absolute right-0 top-0 min-w-4 rounded-full bg-brand-magenta px-1 text-center text-xs font-bold text-white">{n}</span>}
     </button>
   );
   return (
@@ -58,7 +58,7 @@ export function QuickMenu({ lang, cars, labels }: { lang: Locale; cars: Item[]; 
         {tab("saved", Heart, labels.saved, saved.filter((id) => byId.has(id)).length)}
         <button type="button" aria-label={labels.top} onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })} className="flex size-12 flex-col items-center justify-center rounded-md text-brand-ink hover:bg-secondary">
           <ArrowUp className="size-5" aria-hidden />
-          <span className="mt-0.5 text-[10px] font-semibold">TOP</span>
+          <span className="mt-0.5 text-xs font-semibold">TOP</span>
         </button>
       </div>
     </aside>

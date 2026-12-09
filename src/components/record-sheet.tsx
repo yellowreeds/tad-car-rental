@@ -1,3 +1,4 @@
+import { won } from "@/lib/money";
 import { CarFront, ClipboardList, ShieldCheck, TriangleAlert, Wrench } from "lucide-react";
 import type { Dictionary, Locale } from "@/i18n/dictionaries";
 import type { Car } from "@/lib/schema";
@@ -28,7 +29,7 @@ export function RecordSheet({ car, lang, dict, caption }: { car: Car; lang: Loca
                   {h.description[lang]}
                   {h.parts && <span className="mt-0.5 block text-sm text-brand-ink/80">{h.parts.map((p) => p[lang]).join(" · ")}</span>}
                 </span>
-                <span className="tnum col-span-2 font-semibold sm:col-span-1 sm:text-right">{h.costKrw ? `₩${h.costKrw.toLocaleString(lang)}` : "—"}</span>
+                <span className="tnum col-span-2 font-semibold sm:col-span-1 sm:text-right">{h.costKrw ? won(h.costKrw, lang) : "—"}</span>
               </li>
             );
           })}

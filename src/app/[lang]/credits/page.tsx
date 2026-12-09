@@ -13,7 +13,7 @@ export default async function CreditsPage({ params }: PageProps<"/[lang]/credits
     <>
       <SiteHeader lang={lang} dict={dict} />
       <main id="main" className="mx-auto w-full max-w-4xl flex-1 px-4 py-10">
-        <h1 className="text-2xl font-extrabold tracking-tight text-brand-ink sm:text-3xl">{dict.credits.title}</h1>
+        <h1 className="t-h1 text-brand-ink">{dict.credits.title}</h1>
         <p className="mt-3 text-brand-ink/80">{dict.credits.body}</p>
         <ul className="mt-8 divide-y divide-border border-y border-border">
           {cars.map((c) => (

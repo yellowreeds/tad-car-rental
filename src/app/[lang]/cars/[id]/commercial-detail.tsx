@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { ViewTransition } from "react";
 import Link from "next/link";
 import { CommercialCard } from "@/components/commercial-card";
 import { statusStyle } from "@/components/car-card";
@@ -34,8 +35,8 @@ export async function CommercialDetail({ vehicle: v, lang }: { vehicle: Commerci
   ];
   const prices = (
     <div className="space-y-1">
-      {v.monthlyFeeKrw !== undefined && <PriceLine prefix={dict.card.perMonth} value={n(v.monthlyFeeKrw)} suffix={dict.card.won} />}
-      {v.salePriceKrw !== undefined && <PriceLine prefix="" value={n(v.salePriceKrw)} suffix={dict.card.won} label={dict.card.salePrice} />}
+      {v.monthlyFeeKrw !== undefined && <PriceLine prefix={dict.card.perMonth} value={v.monthlyFeeKrw} lang={lang} />}
+      {v.salePriceKrw !== undefined && <PriceLine prefix="" value={v.salePriceKrw} lang={lang} label={dict.card.salePrice} />}
     </div>
   );
   return (
@@ -49,7 +50,7 @@ export async function CommercialDetail({ vehicle: v, lang }: { vehicle: Commerci
             <header>
               <span className={`rounded px-2.5 py-1 text-xs font-bold ${statusStyle[v.status]}`}>{dict.status[v.status]}</span>
               <p className="mt-3 text-sm font-medium text-muted-foreground">{v.brand[lang]} · {v.year}</p>
-              <h1 className="mt-1 text-2xl font-extrabold leading-tight tracking-tight text-brand-ink sm:text-3xl">{v.model[lang]}</h1>
+              <h1 className="t-h1 mt-1 text-brand-ink">{v.model[lang]}</h1>
               <p className="text-muted-foreground">{v.trim[lang]}</p>
               <div className="mt-4"><ShareSaveButtons id={v.id} title={name} labels={d.actions} /></div>
               {v.status !== "available" && (
@@ -60,9 +61,11 @@ export async function CommercialDetail({ vehicle: v, lang }: { vehicle: Commerci
             </header>
 
             <figure className="mt-6">
-              <div className="relative aspect-[16/10] overflow-hidden rounded-lg border border-border bg-muted">
+              <ViewTransition name={`v-${v.id}`} share="morph" default="none">
+                <div className="relative aspect-[16/10] overflow-hidden rounded-lg border border-border bg-muted">
                 {v.photo && <Image src={v.photo.file} alt={name} fill priority sizes="(min-width:1024px) 60vw, 100vw" className="object-cover" />}
               </div>
+              </ViewTransition>
               {v.photo && (
                 <figcaption className="mt-2 text-xs leading-relaxed text-muted-foreground">
                   {dict.photo.note} {dict.photo.credit}: {v.photo.attribution}.{" "}
@@ -95,7 +98,7 @@ export async function CommercialDetail({ vehicle: v, lang }: { vehicle: Commerci
         <div className="mt-6">
           <Section id="similar" title={c.similar}>
             <ul className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
-              {similar.map((x) => <CommercialCard key={x.id} vehicle={x} lang={lang} dict={dict} />)}
+              {similar.map((x, i) => <CommercialCard key={x.id} vehicle={x} lang={lang} dict={dict} index={i} />)}
             </ul>
           </Section>
         </div>
