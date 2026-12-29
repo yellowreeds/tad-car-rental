@@ -25,7 +25,7 @@ export async function ModelDetail({ model, lang }: { model: NewModel; lang: Loca
     <>
       <ModelQuoteProvider model={model} lang={lang} dict={dict} terms={terms}>
         <main id="main" className="mx-auto w-full max-w-7xl flex-1 px-4 pb-28 pt-6 lg:pb-20">
-          <Link href={`/${lang}/cars?category=new`} className="inline-flex min-h-11 items-center text-sm font-semibold text-muted-foreground hover:text-primary">‹ {dict.category.new}</Link>
+          <Link href={`/${lang}/cars?category=new`} className="inline-flex min-h-11 items-center text-sm font-semibold text-muted-foreground hover:text-primary">‹ {dict.path.new}</Link>
 
           <div className="mt-4 grid items-start gap-8 lg:grid-cols-[minmax(0,1fr)_22.5rem] xl:gap-10">
             <div className="min-w-0">

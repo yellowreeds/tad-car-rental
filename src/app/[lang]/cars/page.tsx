@@ -5,6 +5,7 @@ import { CarBrowser } from "@/components/car-browser";
 import { CarCard } from "@/components/car-card";
 import { CategoryTabs } from "@/components/category-tabs";
 import { CommercialCard } from "@/components/commercial-card";
+import { ConsultButton } from "@/components/quick-quote";
 import { ModelCard } from "@/components/model-card";
 import { PromoBand } from "@/components/promo-band";
 import { RecordShowcase } from "@/components/record-showcase";
@@ -17,7 +18,7 @@ async function Browse({ lang, dict, searchParams }: { lang: Locale; dict: Dictio
   const filters = filtersSchema.parse(await searchParams);
   const category = filters.category ?? "used";
   const brands = await getBrands(category, filters.origin);
-  const title = [dict.category[category], filters.origin && dict.origin[filters.origin]].filter(Boolean).join(" · ");
+  const title = [dict.path[category], filters.origin && dict.origin[filters.origin]].filter(Boolean).join(" · ");
   const cards =
     category === "new"
       ? (await getModels(filters)).map((m, i) => <ModelCard key={m.id} model={m} lang={lang} dict={dict} priority={i < 3} index={i} />)
@@ -36,6 +37,12 @@ async function Browse({ lang, dict, searchParams }: { lang: Locale; dict: Dictio
       <div className="mx-auto max-w-7xl px-4 pb-16 pt-8">
         <CategoryTabs lang={lang} dict={dict} current={category} />
         <h1 id="cars" className="mb-5 scroll-mt-24 t-h2 text-brand-ink">{title}</h1>
+        {category === "commercial" && (
+          <div className="mb-6 flex flex-wrap items-center justify-between gap-4 rounded-lg bg-brand-cream p-5">
+            <p className="max-w-2xl text-brand-ink/90">{dict.results.commercialNote}</p>
+            <ConsultButton kind="commercial" className="btn shrink-0">{dict.picker.consult}</ConsultButton>
+          </div>
+        )}
         <CarBrowser lang={lang} dict={dict} category={category} values={filters} brands={brands} count={cards.length}>
           <section aria-label={title} className="results">
             {cards.length ? (

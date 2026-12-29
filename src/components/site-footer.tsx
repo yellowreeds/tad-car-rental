@@ -29,7 +29,7 @@ export function SiteFooter({ lang, dict }: { lang: Locale; dict: Dictionary }) {
           <p className="mb-2 text-sm font-bold text-white">{f.vehicles}</p>
           <ul>
             {categories.map((c) => (
-              <li key={c}><Link href={`/${lang}/cars?category=${c}`} className={link}>{dict.category[c]}</Link></li>
+              <li key={c}><Link href={`/${lang}/cars?category=${c}`} className={link}>{dict.path[c]}</Link></li>
             ))}
             <li><Link href={`/${lang}#record`} className={link}>{dict.nav.record}</Link></li>
           </ul>

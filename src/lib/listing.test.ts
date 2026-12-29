@@ -23,11 +23,12 @@ test("max fee drops sale-only vehicles", () => {
   assert.equal(matches({ maxFee: 400000 }, row), true);
 });
 
-test("sorting puts sale-only vehicles last when sorted by fee", () => {
-  const rows = commercial.map((c) => ({ ...c, fee: (c as { monthlyFeeKrw?: number }).monthlyFeeKrw }));
-  const out = select(rows, { sort: "fee-asc" }, (c) => c);
-  const saleOnly = rows.filter((c) => c.fee === undefined).length;
-  assert.ok(saleOnly > 0 && out.slice(-saleOnly).every((c) => c.fee === undefined));
+test("commercial vehicles sort by price", () => {
+  const rows = commercial.map((c) => ({ ...c, price: c.salePriceKrw }));
+  const asc = select(rows, { sort: "price-asc" }, (c) => c).map((c) => c.price);
+  assert.deepEqual(asc, [...asc].sort((a, b) => a - b));
+  const desc = select(rows, { sort: "price-desc" }, (c) => c).map((c) => c.price);
+  assert.deepEqual(desc, [...desc].sort((a, b) => b - a));
 });
 
 test("a new-car model is priced from its cheapest trim", () => {

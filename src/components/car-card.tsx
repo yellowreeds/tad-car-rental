@@ -83,7 +83,7 @@ export function CarCard({ car, lang, dict, priority = false, index = 0, as: H = 
       <H className="mt-0.5 t-card text-brand-ink">{car.model[lang]}</H>
       <p className="truncate text-sm text-muted-foreground">{car.trim[lang]}</p>
       <p className="mt-2.5 text-sm text-brand-ink/85">
-        {fill(c.km, { km: n(car.mileageKm) })} <span aria-hidden className="text-border">|</span> {dict.fuel[car.fuel]} <span aria-hidden className="text-border">|</span> {car.location.region[lang]}
+        {fill(c.km, { km: n(car.mileageKm) })} <span aria-hidden className="text-border">|</span> {dict.fuel[car.fuel]}
       </p>
       <ul className="mb-4 mt-3 flex flex-wrap gap-1.5 text-xs font-semibold">
         {accidents === 0 ? (

@@ -7,7 +7,8 @@ import { ArrowUpRight, Check } from "lucide-react";
 import type { Dictionary, Locale } from "@/i18n/dictionaries";
 import { won } from "@/lib/money";
 import { pickerBrands, pickerFuels, pickerKinds, pickRows, type PickerRow } from "@/lib/picker";
-import { categories, origins, type Category } from "@/lib/schema";
+import { origins, type Category } from "@/lib/schema";
+import { ConsultButton } from "./quick-quote";
 
 type Origin = (typeof origins)[number];
 
@@ -21,12 +22,13 @@ const tileBase = "flex h-16 w-full items-center justify-center rounded-lg border
 function Segmented<T extends string>({ label, value, options, onChange, className = "" }: {
   label: string; value: T; options: { value: T; label: string }[]; onChange: (v: T) => void; className?: string;
 }) {
-  const i = Math.max(0, options.findIndex((o) => o.value === value));
+  const found = options.findIndex((o) => o.value === value);
+  const i = Math.max(0, found);
   return (
     <div role="group" aria-label={label} className={`relative grid h-12 rounded-lg bg-muted p-1 ${className}`} style={{ gridTemplateColumns: `repeat(${options.length}, 1fr)` }}>
       <span
         aria-hidden
-        className="absolute inset-y-1 left-1 rounded-md bg-brand-blue shadow-sm transition-transform duration-300 ease-out motion-reduce:transition-none"
+        className={`absolute inset-y-1 left-1 rounded-md bg-brand-blue shadow-sm transition-[transform,opacity] duration-300 ease-out motion-reduce:transition-none ${found < 0 ? "opacity-0" : ""}`}
         style={{ width: `calc((100% - 0.5rem) / ${options.length})`, transform: `translateX(${i * 100}%)`, transitionTimingFunction: "var(--ease-out-expo)" }}
       />
       {options.map((o) => (
@@ -68,7 +70,7 @@ function Stepper({ label, steps, current }: { label: string; steps: string[]; cu
 // Nothing is fetched: the rows come from the server once and are filtered here.
 export function BrandPicker({ lang, dict, rows }: { lang: Locale; dict: Dictionary; rows: PickerRow[] }) {
   const p = dict.picker;
-  const [category, setCategory] = useState<Category>("used");
+  const [category, setCategory] = useState<Category>("new");
   const [origin, setOrigin] = useState<Origin>("domestic");
   const [fuel, setFuel] = useState<string>();
   const [brand, setBrand] = useState<string>();
@@ -76,6 +78,7 @@ export function BrandPicker({ lang, dict, rows }: { lang: Locale; dict: Dictiona
   const commercial = category === "commercial";
   const tiles = commercial ? pickerBrands.commercial : pickerBrands[origin];
   const fuels = commercial ? pickerFuels.commercial : pickerFuels.car;
+  const pickPath = (c: Category) => { setCategory(c); setBrand(undefined); setFuel(undefined); setKind(undefined); };
   const toggle = <T,>(cur: T | undefined, v: T, set: (v: T | undefined) => void) => set(cur === v ? undefined : v);
 
   const found = pickRows(rows, { category, origin, fuel, brand, kind });
@@ -110,15 +113,26 @@ export function BrandPicker({ lang, dict, rows }: { lang: Locale; dict: Dictiona
         <Stepper label={p.stepsLabel} steps={p.steps} current={chosen ? 2 : 1} />
       </div>
 
-      <div className="flex flex-wrap items-start gap-x-10 gap-y-5 border-t border-border py-6">
+      <div className="flex flex-wrap items-start gap-x-8 gap-y-5 border-t border-border py-6">
         {field(p.category, (
-          <Segmented
-            label={p.category}
-            value={category}
-            options={categories.map((c) => ({ value: c, label: dict.category[c] }))}
-            onChange={(c) => { setCategory(c); setBrand(undefined); setFuel(undefined); setKind(undefined); }}
-            className="w-full min-w-[19rem] sm:w-[24rem]"
-          />
+          <div className="flex flex-wrap items-stretch gap-3">
+            <Segmented
+              label={p.category}
+              value={category}
+              options={(["new", "used"] as const).map((c) => ({ value: c as Category, label: dict.path[c] }))}
+              onChange={(c) => pickPath(c)}
+              className="w-full sm:w-[22rem]"
+            />
+            <span aria-hidden className="hidden w-px bg-border sm:block" />
+            <button
+              type="button"
+              aria-pressed={commercial}
+              onClick={() => pickPath("commercial")}
+              className={`h-12 w-full rounded-lg border-2 px-5 text-sm font-bold transition-[background-color,color,transform] duration-150 active:scale-[.97] sm:w-auto ${commercial ? "border-brand-magenta bg-brand-magenta text-white" : "border-brand-magenta text-brand-magenta hover:bg-brand-magenta/10"}`}
+            >
+              {dict.path.commercial}
+            </button>
+          </div>
         ))}
         {!commercial && field(p.origin, (
           <Segmented
@@ -141,6 +155,12 @@ export function BrandPicker({ lang, dict, rows }: { lang: Locale; dict: Dictiona
         ))}
       </div>
 
+      {commercial && (
+        <div className="mb-6 flex flex-wrap items-center justify-between gap-4 rounded-lg bg-brand-cream p-4">
+          <p className="max-w-xl text-sm font-semibold text-brand-ink">{p.commercialNote}</p>
+          <ConsultButton kind="commercial" className="btn shrink-0">{p.consult}</ConsultButton>
+        </div>
+      )}
       <div className="border-t border-border pt-6">
         <p className="mb-4 text-base font-bold text-brand-ink">{p.brandPrompt}</p>
         <ul className="grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-8">
@@ -152,14 +172,6 @@ export function BrandPicker({ lang, dict, rows }: { lang: Locale; dict: Dictiona
               <button type="button" aria-pressed={brand === b.id} onClick={() => toggle(brand, b.id, setBrand)} className={`${tileBase} ${brand === b.id ? "border-brand-blue bg-brand-blue text-white shadow-md" : "border-border bg-white text-brand-ink hover:-translate-y-0.5 hover:border-brand-blue hover:text-brand-blue hover:shadow-sm"}`}>{b[lang]}</button>
             </li>
           ))}
-          {origin === "domestic" && !commercial && (
-            <li>
-              <Link href={`/${lang}/cars?category=commercial`} className={`${tileBase} gap-1 border-transparent bg-brand-cream text-brand-ink hover:bg-secondary hover:text-brand-blue`}>
-                {p.commercialTile}
-                <ArrowUpRight className="size-4 shrink-0" aria-hidden />
-              </Link>
-            </li>
-          )}
         </ul>
       </div>
 

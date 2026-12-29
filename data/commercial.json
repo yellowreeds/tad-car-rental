@@ -24,7 +24,6 @@
       "en": "Cargo (super long)"
     },
     "axles": 2,
-    "monthlyFeeKrw": 342000,
     "salePriceKrw": 19800000,
     "status": "available",
     "location": {
@@ -61,7 +60,6 @@
       "en": "Tractor unit"
     },
     "axles": 3,
-    "monthlyFeeKrw": 1850000,
     "salePriceKrw": 98000000,
     "status": "available",
     "location": {
@@ -134,9 +132,8 @@
       "en": "Box body"
     },
     "axles": 3,
-    "monthlyFeeKrw": 2300000,
     "salePriceKrw": 118000000,
-    "status": "rented",
+    "status": "sold",
     "location": {
       "region": {
         "ko": "양산",
@@ -171,7 +168,6 @@
       "en": "Box body (wing)"
     },
     "axles": 2,
-    "monthlyFeeKrw": 520000,
     "salePriceKrw": 32000000,
     "status": "available",
     "location": {
@@ -208,9 +204,8 @@
       "en": "Dump body"
     },
     "axles": 3,
-    "monthlyFeeKrw": 690000,
     "salePriceKrw": 41000000,
-    "status": "rented",
+    "status": "sold",
     "location": {
       "region": {
         "ko": "김해",
@@ -281,7 +276,6 @@
       "en": "Tractor unit"
     },
     "axles": 3,
-    "monthlyFeeKrw": 2100000,
     "salePriceKrw": 96000000,
     "status": "available",
     "location": {
@@ -318,7 +312,6 @@
       "en": "Cargo (long)"
     },
     "axles": 2,
-    "monthlyFeeKrw": 480000,
     "salePriceKrw": 38000000,
     "status": "available",
     "location": {
@@ -390,9 +383,8 @@
       "en": "Passenger (25 seats)"
     },
     "axles": 2,
-    "monthlyFeeKrw": 1350000,
     "salePriceKrw": 56000000,
-    "status": "rented",
+    "status": "sold",
     "location": {
       "region": {
         "ko": "김해",

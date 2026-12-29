@@ -9,7 +9,8 @@ import { carSchema, commercialSchema, feeBands, origins, type Category, type Fil
 const fuels = carSchema.shape.fuel.options;
 const bodyTypes = carSchema.shape.bodyType.options;
 const kinds = commercialSchema.shape.vehicleType.options;
-const sorts = ["fee-asc", "fee-desc", "year-desc", "km-asc"] as const;
+const rentalSorts = ["fee-asc", "fee-desc", "year-desc", "km-asc"] as const;
+const priceSorts = ["price-asc", "price-desc", "year-desc", "km-asc"] as const;
 
 export type BrandOption = { id: string; ko: string; en: string; count: number };
 
@@ -128,16 +129,16 @@ export function CarBrowser({ lang, dict, category, values, brands, count, childr
               {fuels.map((o) => chip("fuel", o, dict.fuel[o], values.fuel))}
             </div>
           </fieldset>}
-          <fieldset className={group}>
+          {category !== "commercial" && <fieldset className={group}>
             <legend className={title}>{f.maxFee}</legend>
             <div className="clear-both">{radioRow("maxFee", "", f.all, values.maxFee)}</div>
             {feeBands.map((b) => radioRow("maxFee", b, dict.maxFee[b], values.maxFee))}
-          </fieldset>
+          </fieldset>}
           {hasStatus && <fieldset className={group}>
-            <legend className={title}>{f.status}</legend>
+            <legend className={title}>{category === "commercial" ? f.statusCommercial : f.status}</legend>
             <label className="clear-both flex cursor-pointer items-center gap-2 rounded px-2 py-3 text-sm hover:bg-muted">
               <input type="checkbox" name="status" value="available" defaultChecked={values.status === "available"} className="size-4 accent-brand-blue" />
-              {f.availableOnly}
+              {category === "commercial" ? f.availableOnlyCommercial : f.availableOnly}
             </label>
           </fieldset>}
           {active && (
@@ -167,7 +168,7 @@ export function CarBrowser({ lang, dict, category, values, brands, count, childr
             <span className="sr-only">{f.sort}</span>
             <select name="sort" defaultValue={values.sort ?? ""} className="h-11 rounded-md border border-input bg-card px-3 text-sm font-medium hover:border-brand-blue">
               <option value="">{f.sortDefault}</option>
-              {sorts.filter((o) => o !== "km-asc" || category !== "new").map((o) => (
+              {(category === "commercial" ? priceSorts : rentalSorts).filter((o) => o !== "km-asc" || category !== "new").map((o) => (
                 <option key={o} value={o}>{dict.sort[o]}</option>
               ))}
             </select>
