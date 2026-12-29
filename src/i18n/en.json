@@ -497,6 +497,7 @@
       "name": "Please enter your name.",
       "phone": "Please check your phone number.",
       "consent": "Your consent is required."
-    }
+    },
+    "again": "Start over"
   }
 }

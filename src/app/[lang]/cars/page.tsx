@@ -46,7 +46,7 @@ async function Browse({ lang, dict, searchParams }: { lang: Locale; dict: Dictio
         <CarBrowser lang={lang} dict={dict} category={category} values={filters} brands={brands} count={cards.length}>
           <section aria-label={title} className="results">
             {cards.length ? (
-              <ul className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">{cards}</ul>
+              <ul className="grid gap-4 sm:grid-cols-2 2xl:grid-cols-3">{cards}</ul>
             ) : (
               <div className="rounded-lg border border-dashed border-input p-12 text-center text-muted-foreground">
                 <p>{dict.results.empty}</p>

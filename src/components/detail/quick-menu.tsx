@@ -38,7 +38,7 @@ export function QuickMenu({ lang, cars, labels }: { lang: Locale; cars: Item[]; 
     </button>
   );
   return (
-    <aside aria-label={labels.open} className="fixed right-4 top-1/2 z-30 hidden -translate-y-1/2 min-[1440px]:block">
+    <aside aria-label={labels.open} className="fixed right-[22.5rem] top-1/2 z-30 hidden -translate-y-1/2 min-[1900px]:block">
       {open && (
         <div className="absolute right-full top-0 mr-2 w-64 rounded-lg border border-border bg-card p-3 shadow-lg">
           <p className="mb-2 text-sm font-bold">{open === "saved" ? labels.saved : labels.recent}</p>
