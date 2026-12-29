@@ -492,12 +492,14 @@
       "used": "Used car rental",
       "commercial": "Commercial financing"
     },
-    "draftNote": "This is a preview. Nothing is sent yet, so if it is urgent please call 1522-6373.",
     "errors": {
       "name": "Please enter your name.",
-      "phone": "Please check your phone number.",
+      "phone": "Enter an 11-digit mobile number. (010-0000-0000)",
       "consent": "Your consent is required."
     },
-    "again": "Start over"
+    "sentTitle": "Your request has been received",
+    "sentBody": "{name}, our agent will contact you shortly.",
+    "sentWait": "Please wait a moment.",
+    "sentOk": "OK"
   }
 }
