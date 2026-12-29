@@ -93,7 +93,7 @@ export const modelSchema = z.object({
   photo: photoSchema.optional(),
 });
 
-// Commercial vehicle: one specific vehicle, rented (monthly fee) and/or sold (sale price).
+// Commercial vehicle: one specific vehicle bought with installment financing (할부/론). It is never rented, so there is no monthly fee.
 export const commercialSchema = z
   .object({
     id: z.string(),
@@ -108,13 +108,11 @@ export const commercialSchema = z
     tonnage: z.number().optional(), // payload in tons; a bus has none
     cargoBox: localized,
     axles: z.number().int(),
-    monthlyFeeKrw: z.number().int().optional(),
-    salePriceKrw: z.number().int().optional(),
-    status: z.enum(["available", "rented", "sold"]),
+    salePriceKrw: z.number().int(),
+    status: z.enum(["available", "sold"]),
     location: placeSchema,
     photo: photoSchema.optional(),
-  })
-  .refine((v) => v.monthlyFeeKrw !== undefined || v.salePriceKrw !== undefined, "needs a monthly fee or a sale price");
+  });
 
 export const categories = ["new", "used", "commercial"] as const;
 export type Category = (typeof categories)[number];
@@ -159,7 +157,7 @@ export const filtersSchema = z.object({
   bodyType: opt(carSchema.shape.bodyType),
   vehicleType: opt(commercialSchema.shape.vehicleType),
   maxFee: opt(z.enum(feeBands).transform(Number)),
-  sort: opt(z.enum(["fee-asc", "fee-desc", "year-desc", "km-asc"])),
+  sort: opt(z.enum(["fee-asc", "fee-desc", "price-asc", "price-desc", "year-desc", "km-asc"])),
 });
 
 export type Filters = z.infer<typeof filtersSchema>;

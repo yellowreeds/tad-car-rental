@@ -34,8 +34,10 @@ test("every brand in the data has an origin", () => {
   for (const r of [...cars, ...models, ...commercial]) assert.ok(brandOrigin[r.brand.en], r.brand.en);
 });
 
-test("a commercial vehicle needs a monthly fee or a sale price", () => {
-  const { monthlyFeeKrw, salePriceKrw, ...bare } = commercial[0];
+test("a commercial vehicle has a price and no monthly fee (it is financed, not rented)", () => {
+  const { salePriceKrw, ...bare } = commercial[0];
   assert.equal(commercialSchema.safeParse(bare).success, false);
   assert.equal(commercialSchema.safeParse({ ...bare, salePriceKrw: 1 }).success, true);
+  assert.equal(commercialSchema.safeParse({ ...bare, salePriceKrw: 1, status: "rented" }).success, false);
+  for (const v of commercial) assert.equal("monthlyFeeKrw" in v, false, v.id);
 });

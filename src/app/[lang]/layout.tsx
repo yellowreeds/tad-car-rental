@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { Suspense } from "react";
+import { QuickQuote } from "@/components/quick-quote";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { pretendard } from "@/app/fonts";
@@ -39,6 +41,9 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
         <SiteHeader lang={lang} dict={getDictionary(lang)} />
         {children}
         <SiteFooter lang={lang} dict={getDictionary(lang)} />
+        <Suspense>
+          <QuickQuote lang={lang} dict={getDictionary(lang)} />
+        </Suspense>
       </body>
     </html>
   );

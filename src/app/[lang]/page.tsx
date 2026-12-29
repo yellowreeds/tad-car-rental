@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { BrandPicker } from "@/components/brand-picker";
+import { ConsultButton } from "@/components/quick-quote";
 import { notFound } from "next/navigation";
 import { RecordShowcase } from "@/components/record-showcase";
 import { getDictionary, hasLocale } from "@/i18n/dictionaries";
@@ -33,6 +34,7 @@ export default async function Landing({ params }: PageProps<"/[lang]">) {
               <div className="rise mt-8 flex flex-wrap gap-3" style={{ "--i": 2 } as React.CSSProperties}>
                 <Link href={carsHref} className="btn !h-12 !px-7">{l.browse}</Link>
                 <a href="tel:15226373" className="btn btn-ghost !h-12 !px-7 tnum">{l.call}</a>
+                <ConsultButton kind="commercial" className="btn btn-ghost !h-12 !px-7">{dict.picker.consult}</ConsultButton>
               </div>
             </div>
           </div>

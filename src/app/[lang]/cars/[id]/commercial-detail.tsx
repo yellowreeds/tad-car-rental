@@ -5,6 +5,7 @@ import { CommercialCard } from "@/components/commercial-card";
 import { statusStyle } from "@/components/car-card";
 import { PriceLine } from "@/components/car-card";
 import { ShareSaveButtons } from "@/components/detail/actions";
+import { ConsultButton } from "@/components/quick-quote";
 import { QuickMenu, TrackView } from "@/components/detail/quick-menu";
 import { Section } from "@/components/detail/sections";
 import { fill, getDictionary, type Locale } from "@/i18n/dictionaries";
@@ -31,12 +32,7 @@ export async function CommercialDetail({ vehicle: v, lang }: { vehicle: Commerci
     [d.labels.fuel, dict.fuel[v.fuel]],
     [d.labels.location, v.location.region[lang]],
   ];
-  const prices = (
-    <div className="space-y-1">
-      {v.monthlyFeeKrw !== undefined && <PriceLine prefix={dict.card.perMonth} value={v.monthlyFeeKrw} lang={lang} />}
-      {v.salePriceKrw !== undefined && <PriceLine prefix="" value={v.salePriceKrw} lang={lang} label={dict.card.salePrice} />}
-    </div>
-  );
+  const price = <PriceLine prefix="" value={v.salePriceKrw} lang={lang} label={dict.card.salePrice} />;
   return (
     <>
       <main id="main" className="mx-auto w-full max-w-7xl flex-1 px-4 pb-28 pt-6 lg:pb-20">
@@ -45,7 +41,7 @@ export async function CommercialDetail({ vehicle: v, lang }: { vehicle: Commerci
         <div className="mt-4 grid items-start gap-8 lg:grid-cols-[minmax(0,1fr)_22.5rem] xl:gap-10">
           <div className="min-w-0">
             <header>
-              <span className={`rounded px-2.5 py-1 text-xs font-bold ${statusStyle[v.status]}`}>{dict.status[v.status]}</span>
+              <span className={`rounded px-2.5 py-1 text-xs font-bold ${statusStyle[v.status]}`}>{dict.commercialStatus[v.status]}</span>
               <p className="mt-3 text-sm font-medium text-muted-foreground">{v.brand[lang]} · {v.year}</p>
               <h1 className="t-h1 mt-1 text-brand-ink">{v.model[lang]}</h1>
               <p className="text-muted-foreground">{v.trim[lang]}</p>
@@ -85,10 +81,11 @@ export async function CommercialDetail({ vehicle: v, lang }: { vehicle: Commerci
             </div>
           </div>
 
-          <aside aria-label={dict.cta.consult} className="hidden rounded-lg border border-border bg-card p-5 lg:sticky lg:top-24 lg:block">
-            {prices}
-            <a href="tel:15226373" className="btn mt-5 w-full !h-12">{dict.cta.consult} · <span className="tnum">1522-6373</span></a>
-            <p className="mt-3 text-xs leading-relaxed text-muted-foreground">{dict.quote.estimate}</p>
+          <aside aria-label={c.consult} className="hidden rounded-lg border border-border bg-card p-5 lg:sticky lg:top-24 lg:block">
+            {price}
+            <p className="mt-3 text-sm leading-relaxed text-brand-ink/80">{c.financing}</p>
+            <ConsultButton kind="commercial" className="btn mt-5 w-full !h-12">{c.consult}</ConsultButton>
+            <a href="tel:15226373" className="mt-2 flex min-h-11 items-center justify-center text-sm font-semibold text-primary hover:underline">{dict.cta.consult} · <span className="tnum">1522-6373</span></a>
           </aside>
         </div>
 
@@ -102,8 +99,8 @@ export async function CommercialDetail({ vehicle: v, lang }: { vehicle: Commerci
       </main>
       <div className="fixed inset-x-0 bottom-0 z-30 border-t border-border bg-card px-4 py-3 lg:hidden">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4">
-          {prices}
-          <a href="tel:15226373" className="btn !h-11 shrink-0">{dict.cta.consult}</a>
+          {price}
+          <ConsultButton kind="commercial" className="btn !h-11 shrink-0">{c.consult}</ConsultButton>
         </div>
       </div>
       <QuickMenu lang={lang} cars={[...cars, ...models, ...commercials].map((x) => ({ id: x.id, name: `${x.brand[lang]} ${x.model[lang]}` }))} labels={dict.quick} />

@@ -12,7 +12,7 @@ const order: Category[] = ["new", "used", "commercial"];
 const ID_PREFIX: Record<string, Category> = { c: "used", n: "new", t: "commercial" };
 
 // Which category the visitor is in: the list says so in its URL, a detail page in its id.
-function useActiveCategory(lang: Locale): Category | undefined {
+export function useActiveCategory(lang: Locale): Category | undefined {
   const rest = usePathname().replace(`/${lang}`, "");
   const sp = useSearchParams();
   if (rest === "/cars") return (order as string[]).includes(sp.get("category") ?? "") ? (sp.get("category") as Category) : "used";
@@ -20,9 +20,15 @@ function useActiveCategory(lang: Locale): Category | undefined {
   return m ? ID_PREFIX[m[1]] : undefined;
 }
 
+// Commercial vehicles are financed, not rented, so that link is drawn as its own chip.
 const links = (lang: Locale, labels: Labels, active: Category | undefined, className: string, activeClass: string) => [
   ...order.map((c) => (
-    <Link key={c} href={`/${lang}/cars?category=${c}`} aria-current={c === active ? "page" : undefined} className={`${className} ${c === active ? activeClass : ""}`}>
+    <Link
+      key={c}
+      href={`/${lang}/cars?category=${c}`}
+      aria-current={c === active ? "page" : undefined}
+      className={`${className} ${c === "commercial" ? "rounded-md bg-white/15 px-3 hover:no-underline hover:bg-white/25" : ""} ${c === active ? (c === "commercial" ? "!bg-brand-magenta text-white" : activeClass) : ""}`}
+    >
       {labels.category[c]}
     </Link>
   )),

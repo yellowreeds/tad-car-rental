@@ -9,7 +9,8 @@ export type Row = {
   bodyType?: string;
   kind?: string; // commercial vehicle type
   status?: string;
-  fee?: number; // monthly fee; undefined when the vehicle is sale-only
+  fee?: number; // monthly fee; commercial vehicles are financed, so they have none
+  price?: number; // purchase price (commercial vehicles)
   km?: number;
 };
 
@@ -34,6 +35,8 @@ const byFee = (a: Row, b: Row) => (a.fee ?? Infinity) - (b.fee ?? Infinity);
 const sorters: Record<NonNullable<Filters["sort"]>, (a: Row, b: Row) => number> = {
   "fee-asc": byFee,
   "fee-desc": (a, b) => (b.fee ?? -1) - (a.fee ?? -1),
+  "price-asc": (a, b) => (a.price ?? Infinity) - (b.price ?? Infinity),
+  "price-desc": (a, b) => (b.price ?? -1) - (a.price ?? -1),
   "year-desc": (a, b) => b.year - a.year,
   "km-asc": (a, b) => (a.km ?? Infinity) - (b.km ?? Infinity),
 };

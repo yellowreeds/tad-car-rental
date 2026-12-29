@@ -54,7 +54,7 @@ export function pickerRows(cars: Car[], models: NewModel[], commercial: Commerci
   return [
     ...cars.map((c) => ({ ...base(c, "used"), fee: c.monthlyFeeKrw })),
     ...models.map((m) => ({ ...base(m, "new"), fee: lowestFee(m) })),
-    ...commercial.map((v) => ({ ...base(v, "commercial"), kind: v.vehicleType, fee: v.monthlyFeeKrw, salePrice: v.salePriceKrw })),
+    ...commercial.map((v) => ({ ...base(v, "commercial"), kind: v.vehicleType, salePrice: v.salePriceKrw })),
   ];
 }
 
