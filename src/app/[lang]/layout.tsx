@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
-import { QuickQuoteMobile, QuickQuoteRail } from "@/components/quick-quote";
+import { QuickQuoteFloat, QuickQuoteMobile } from "@/components/quick-quote";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { pretendard } from "@/app/fonts";
@@ -34,18 +34,15 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
   if (!hasLocale(lang)) notFound();
   return (
     <html lang={lang} data-scroll-behavior="smooth" className={`${pretendard.variable} h-full antialiased`}>
-      <body className="min-h-full font-sans xl:grid xl:grid-cols-[minmax(0,1fr)_21rem]">
+      <body className="min-h-full flex flex-col font-sans">
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-white focus:px-4 focus:py-2 focus:font-semibold">
           {lang === "ko" ? "본문으로 건너뛰기" : "Skip to content"}
         </a>
-        {/* On wide screens the quick-quote form is a column on the right; the whole page (header and footer too) fits in the rest. */}
-        <div className="site-col flex min-h-screen min-w-0 flex-col">
-          <SiteHeader lang={lang} dict={getDictionary(lang)} />
-          <div className="flex flex-1 flex-col">{children}</div>
-          <SiteFooter lang={lang} dict={getDictionary(lang)} />
-        </div>
+        <SiteHeader lang={lang} dict={getDictionary(lang)} />
+        {children}
+        <SiteFooter lang={lang} dict={getDictionary(lang)} />
         <Suspense>
-          <QuickQuoteRail lang={lang} dict={getDictionary(lang)} />
+          <QuickQuoteFloat lang={lang} dict={getDictionary(lang)} />
         </Suspense>
         <Suspense>
           <QuickQuoteMobile lang={lang} dict={getDictionary(lang)} />

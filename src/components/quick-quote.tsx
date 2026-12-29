@@ -1,13 +1,13 @@
 "use client";
 
 import { useEffect, useId, useRef, useState, type FormEvent, type ReactNode } from "react";
-import { MessageSquareText, Phone, X } from "lucide-react";
+import { ChevronDown, MessageSquareText, Phone, X } from "lucide-react";
 import { useActiveCategory } from "@/components/header-nav";
 import type { Dictionary, Locale } from "@/i18n/dictionaries";
 import { categories, type Category } from "@/lib/schema";
 
 const EVENT = "tad:quote";
-const WIDE = "(min-width: 1280px)"; // from here the form sits open in the right rail; below it, a button opens it
+const WIDE = "(min-width: 1280px)"; // from here the form floats open on the right; below it, a button opens it
 
 // Any "ask us" button can send the visitor to the quick-quote form with one kind of enquiry chosen.
 export function ConsultButton({ kind, className, children }: { kind: Category; className?: string; children: ReactNode }) {
@@ -105,24 +105,32 @@ function useKind(lang: Locale, onRequest: () => void) {
   return { kind: picked ?? active ?? "new", setPicked, n };
 }
 
-// Wide screens: the form is always open in a column on the right of every page.
-export function QuickQuoteRail({ lang, dict }: { lang: Locale; dict: Dictionary }) {
+// Wide screens: the form floats on the right, fixed in place and open from the start. Its header folds it away if it is in the way.
+export function QuickQuoteFloat({ lang, dict }: { lang: Locale; dict: Dictionary }) {
   const q = dict.quickQuote;
-  const box = useRef<HTMLDivElement>(null);
+  const [open, setOpen] = useState(true);
   const [focus, setFocus] = useState(0);
+  const id = useId();
   const { kind, setPicked, n } = useKind(lang, () => {
     if (!matchMedia(WIDE).matches) return;
-    box.current?.querySelector<HTMLInputElement>("input[name=name]")?.focus();
+    setOpen(true);
     setFocus((x) => x + 1);
   });
   return (
-    <aside aria-label={q.title} className="no-print hidden border-l border-border bg-muted/60 xl:block">
-      <div ref={box} className="sticky top-0 max-h-screen overflow-y-auto p-6">
-        <h2 className="t-h3 text-brand-ink">{q.title}</h2>
-        <p className="mb-5 mt-1 text-sm text-muted-foreground">{q.lead}</p>
-        <div className="rounded-xl border border-border bg-card p-5 shadow-sm">
-          <QuoteForm key={n} dict={dict} kind={kind} onKind={setPicked} autoFocus={focus > 0} />
-        </div>
+    <aside aria-label={q.title} className="no-print fixed right-6 top-24 z-40 hidden w-72 xl:block">
+      <div className="max-h-[calc(100vh-7.5rem)] overflow-y-auto rounded-xl border border-border bg-card shadow-[0_24px_48px_-16px_rgb(21_31_107/0.4)]">
+        <button type="button" aria-expanded={open} aria-controls={`${id}-body`} onClick={() => setOpen(!open)} className="flex w-full items-center justify-between gap-3 px-5 py-4 text-left">
+          <span>
+            <span className="t-h3 block text-brand-ink">{q.title}</span>
+            {open && <span className="mt-1 block text-sm font-normal text-muted-foreground">{q.lead}</span>}
+          </span>
+          <ChevronDown className={`size-5 shrink-0 text-muted-foreground transition-transform duration-200 ${open ? "" : "-rotate-90"}`} aria-hidden />
+        </button>
+        {open && (
+          <div id={`${id}-body`} className="animate-in fade-in px-5 pb-5 duration-200">
+            <QuoteForm key={n} dict={dict} kind={kind} onKind={setPicked} autoFocus={focus > 0} />
+          </div>
+        )}
       </div>
     </aside>
   );

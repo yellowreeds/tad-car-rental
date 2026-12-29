@@ -140,8 +140,6 @@ form[data-pending] .results { opacity: .45; }
 @keyframes header-lift { to { box-shadow: 0 10px 30px -14px rgb(10 14 60 / .6); } }
 
 .site-header { view-transition-name: site-header; }
-/* With the quote column on the right, the page is narrower than its max width: give its edges more room. */
-@media (min-width: 1280px) { .site-col .max-w-7xl { padding-inline: 2rem; } }
 .hero-ribbon { clip-path: polygon(18% 0, 100% 0, 100% 100%, 0 100%); }
 .hero-photo { clip-path: polygon(22% 0, 100% 0, 100% 100%, 4% 100%); }
 
